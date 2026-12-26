@@ -2252,7 +2252,7 @@ Description: Graphical MPD client for Xfce
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: xfwl4
-Version: 4.21.4-1.0.1
+Version: 4.21.4-1.0.2
 Architecture: amd64
 Maintainer: Soplos Linux <info@soplos.org>
 Installed-Size: 18272
@@ -2261,11 +2261,11 @@ Recommends: libgl1-mesa-dri, xfce4-screensaver
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/x/xfwl4/xfwl4_4.21.4-1.0.1_amd64.deb
-Size: 4722104
-SHA256: 9cc270c6d9704acd5e514dcbce414818c482f517bff03bc221ef23172820987c
-SHA1: 4cf67c09bc2d9854fb0cf31e08a1e1ff87501236
-MD5sum: 3245fd99f2e2917636c8fcd516a0fded
+Filename: pool/main/x/xfwl4/xfwl4_4.21.4-1.0.2_amd64.deb
+Size: 4721728
+SHA256: e10cc2bd43ff724fb0493d0b2091abea83b6357e85ddaaec5ba3e0121cf2a7da
+SHA1: 9223c238d73f7ecf3d9a185920c71c1c2557b68a
+MD5sum: 94dffd62081879d87d92fed755457e42
 Description: Wayland compositor for Xfce
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
