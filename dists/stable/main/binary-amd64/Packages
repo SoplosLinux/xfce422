@@ -1186,6 +1186,27 @@ MD5sum: 66447f74e12bb48158e213aa25ce8363
 Description: Additional plugins for the tumbler thumbnailing service
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
+Package: xdg-desktop-portal-wlr
+Version: 0.8.5-1.0.1
+Architecture: amd64
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 163
+Depends: libc6 (>= 2.34), libdrm2 (>= 2.4.113), libgbm1 (>= 21.3.0~rc1), libinih1 (>= 40), libpipewire-0.3-0t64 (>= 0.3.34), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), xdg-desktop-portal, pipewire
+Recommends: slurp | wofi | bemenu
+Provides: xdg-desktop-portal-backend
+Multi-Arch: foreign
+Homepage: https://github.com/emersion/xdg-desktop-portal-wlr
+Priority: optional
+Section: x11
+Filename: pool/main/x/xdg-desktop-portal-wlr/xdg-desktop-portal-wlr_0.8.5-1.0.1_amd64.deb
+Size: 55452
+SHA256: e32efa831fc08141ab2fc00a020290a4f25d9a4238afa48578be49f00e0da1f3
+SHA1: 1eb8e96d0488da0d631c87cdc90078da12bcb633
+MD5sum: 3e385ffe61d8ba658fa9fe4e8f062900
+Description: xdg-desktop-portal backend for wlroots
+ Support for the screenshot, screencast, and possibly remote-desktop
+ xdg-desktop-portal interfaces for wlroots based compositors.
+
 Package: xfburn
 Version: 0.8.1-0.1
 Architecture: amd64
