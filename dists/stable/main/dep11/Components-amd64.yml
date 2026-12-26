@@ -1,0 +1,1980 @@
+---
+File: DEP-11
+Version: '1.0'
+Origin: "Xfce 4.22"
+MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/xfce422/main/media"
+Time: 20261226T013303
+---
+Type: desktop-application
+ID: "org.xfce.Catfish"
+Package: "catfish"
+Name:
+  C: "Catfish"
+  af: "Catfish"
+  ar: "Catfish"
+  ast: "Catfish"
+  be-Cyrl: "Catfish"
+  bg: "Catfish"
+  ca: "Catfish"
+  cs: "Catfish"
+  da: "Catfish"
+  de: "Catfish"
+  el: "Catfish"
+  en-AU: "Catfish"
+  en-GB: "Catfish"
+  eo: "Catfish"
+  es: "Catfish"
+  et: "Catfish"
+  eu: "Catfish"
+  fi: "Catfish"
+  fr: "Catfish"
+  gl: "Catfish"
+  he: "שפמנון"
+  hr: "Catfish"
+  hu: "Catfish"
+  hy-AM: "Catfish"
+  hye: "Catfish"
+  id: "Catfish"
+  ie: "Catfish"
+  is: "Catfish"
+  it: "Catfish"
+  ja: "Catfish"
+  ka: "Catfish"
+  kab: "Catfish"
+  kk-Cyrl: "Catfish"
+  ko: "메기"
+  lo: "Catfish"
+  lt: "Catfish"
+  lv: "Catfish"
+  ml: "ക്യാറ്റ്ഫിഷ്"
+  ms: "Catfish"
+  nb: "Catfish"
+  nl: "Catfish"
+  nn: "Catfish"
+  oc: "Catfish"
+  pl: "Catfish"
+  pt: "Catfish"
+  pt-BR: "Catfish"
+  ro: "Catfish"
+  ru: "Catfish"
+  si: "කැට් ෆිෂ්"
+  sk: "Catfish"
+  sl: "Catfish"
+  sq: "Catfish"
+  sr-Cyrl: "Сом"
+  sv: "Catfish"
+  th: "Catfish"
+  tr: "Catfish"
+  ug: "Catfish"
+  uk: "Catfish"
+  vi: "Catfish"
+  zh-Hans-CN: "Catfish"
+  zh-Hant-TW: "Catfish"
+Summary:
+  C: "Versatile file searching tool"
+  ar: "أداة البحث عن مختلف أنواع الملفات"
+  ast: "Ferramienta de gueta de ficheros afayadiza"
+  be-Cyrl: "Універсальны інструмент для пошуку"
+  bg: "Гъвкав инструмент за търсене на файлове"
+  ca: "Eina versàtil de cerca de fitxers"
+  cs: "Všestranný nástroj pro vyhledávání souborů"
+  da: "Alsidigt filsøgningsværktøj"
+  de: "Vielseitiges Dateisuchwerkzeug"
+  el: "Ευέλικτο εργαλείο αναζήτησης αρχείων"
+  en-AU: "Versatile file searching tool"
+  en-GB: "Versatile file searching tool"
+  es: "Herramienta versátil de búsqueda de archivos"
+  et: "Mitmekülgne töövahend failide otsimiseks"
+  eu: "Fitxategiak bilatzeko tresna moldakorra"
+  fi: "Monipuolinen tiedostonhakutyökalu"
+  fr: "Outil de recherche de fichiers polyvalent."
+  gl: "Ferramenta de busca de ficheiros versátil"
+  he: "כלי חיפוש קבצים רב שימושי"
+  hr: "Svestrani alat za pronalazak datoteka"
+  hu: "Sokoldalú fájlkereső eszköz"
+  hy-AM: "Նիշերի բազմակողմանի որոնման գործիք"
+  hye: "Նիշերի բազմակողմանի որոնման գործիք"
+  id: "Alat pencari yang serba guna"
+  ie: "Un utensile versatil por serchar files"
+  is: "Fjölhæft tól til leitar að skrám"
+  it: "Strumento versatile per la ricerca dei file"
+  ja: "多機能なファイル検索ツール"
+  ka: "მძლავრი ფაილების ძებნის პროგრამა"
+  kk-Cyrl: "Файл іздеуге арналған икемді сайман"
+  ko: "다양한 검색 도구"
+  lo: "ເຄື່ອງມືຄົ້ນຫາໄຟລ໌ທີ່ຫຼາກຫຼາຍຄວາມສາມາດ"
+  lt: "Universalus failų paieškos įrankis"
+  lv: "Daudzpusīgs datņu meklēšanas rīks"
+  ms: "Alat menggelintar fail yang serba boleh"
+  nb: "Allsidig verktøy for filsøk"
+  nl: "Flexibel gereedschap voor het zoeken van bestanden"
+  nn: "Allsidig filsøkeverktøy"
+  oc: "Aisina versatila de recèrca de fichièrs"
+  pl: "Wszechstronne narzędzie wyszukiwania plików"
+  pt: "Ferramenta versátil de pesquisa de ficheiros"
+  pt-BR: "Ferramenta de busca de arquivos versátil"
+  ro: "Instrument versatil de căutare a fișierelor"
+  ru: "Гибкий инструмент поиска файлов"
+  sk: "Všestranný nástroj na vyhľadávanie súborov"
+  sl: "Vsestransko orodje za iskanje datotek"
+  sq: "Mjet i zhdërvjellët kërkimesh"
+  sr-Cyrl: "Свестрани прибор за претрагу датотека"
+  sv: "Mångsidigt sökverktyg"
+  th: "เครื่องมือค้นหาแฟ้มที่เก่งรอบด้าน"
+  tr: "Çok yönlü dosya arama aracı"
+  ug: "كۆپ ئىقتىدارلىق ھۆججەت ئىزدەش قورالى"
+  uk: "Гнучкий інструмент пошуку файлів"
+  vi: "Công cụ tìm kiếm tệp đa năng"
+  zh-Hans-CN: "多功能文件搜索工具"
+  zh-Hant-TW: "多功能的檔案搜尋工具"
+Description:
+  C: "<p>Catfish is a small, fast, and powerful file search utility. Featuring a minimal interface with an emphasis on results, it helps users find the files they need without a file manager. With powerful filters such as modification date, file type, and file contents, users will no longer be dependent on the file manager or organization skills.</p>"
+  ar: "<p>كاتفيش هو أداة بحث عن الملفات, صغيرة وسريعة وقوية. تتميز واجهة البرنامج بالبساطة و الحد الأدنى مع التركيز على النتائج ، فإنه يساعد المستخدمين على العثور على الملفات التي يحتاجونها دون مدير الملفات. مع مرشحات قوية مثل تاريخ التعديل ونوع الملف ومحتويات الملف ، لن يعتمد المستخدمون بعد الآن على مدير الملفات.</p>"
+  ast: "<p>Catfish ye una utilidá de gueta pequeña, celerina ya potente. Ufre una interfaz mínima ya enfótase nos resultaos. Aida a los usuarios a atopar los archivos que precisen ensin un xestor de ficheros. Tien poderoses capacidaes de filtriáu (Sigún fecha d'edición, triba de ficheru, conteníu…). Los usuarios ya nun van ser dependientes del xestor de ficheros o de la so capacidá d'axeitamientu.</p>"
+  be-Cyrl: "<p>Catfish - невялічкая, хуткая і магутная праграма для пошуку файлаў. Дзякуючы мінімальнаму інтэрфейсу з акцэнтам на выніках, дапамагае карыстальнікам зручна знаходзіць неабходныя файлы. З магутнымі фільтрамі (дата мадыфікацыі, тып файла, змесціва файла) карыстальнікі больш не будуць залежаць ад кіраўніка файлаў.</p>"
+  bg: "<p>Catfish е малък, бърз и мощен инструмент за търсене на файлове. Отличаващ се с минимален интерфейс и с акцент върху резултатите, той помага на потребителите да намират файловете, от които се нуждаят, без файлов мениджър. С мощни филтри, като например, търсене по дата на промяна, тип файл и съдържание на файла, потребителите вече няма да бъдат зависими от файловия мениджър или организационни умения.</p>"
+  ca: "<p>Catfish és una utilitat de cerca de fitxers petita, ràpida i potent. Amb una interfície mínima que destaca els resultats, ajuda els usuaris a trobar els fitxers que necessiten sense recórrer al gestor de fitxers. Amb filtres potents, com ara el de data de modificació, el de tipus de fitxer i el de contingut dels fitxers, els usuaris ja no depenen del gestor de fitxers ni de les seves habilitats d'organització.</p>"
+  cs: "<p>Catfish je malý, rychlý a výkonný nástroj pro vyhledávání souborů. Má jednoduché rozhraní zaměřené na výsledky a pomáhá najít potřebné soubory bez otevírání správce souborů. Díky pokročilým filtrům, jako je datum změny, typ souboru nebo obsah souboru, uživatel nemusí spoléhat na správce souborů ani na vlastní systém organizace souborů.</p>"
+  da: "<p>Catfish er et lille, hurtigt og kraftfuldt filsøgningsredskab. Med en minimal grænseflade med vægt på resultater hjælper den brugere med at finde de filer de har brug for uden en filhåndtering. Med kraftfulde filtre såsom ændringsdato, filtype og filindhold, behøver brugere ikke længere at være afhængig af filhåndteringen eller organiseringsværdigheder.</p>"
+  de: "<p>Catfish ist ein kleines, schnelles und leistungsfähiges Suchprogramm. Die kleine Benutzeroberfläche stellt die Suchergebnisse in den Vordergrund und hilft dem Benutzer, die Dateien die er sucht, zu finden, ohne eine Dateiverwaltung zu verwenden. Durch nützliche Filter wie etwa Änderungsdatum, Dateityp oder die Volltextsuche werden Benutzer unabhängiger von der Dateiverwaltung und ihrem Organisationstalent.</p>"
+  el: "<p>Το Catfish είναι μικρή, γρήγορη και ισχυρή εφαρμογή αναζήτησης αρχείων. Με την απλή του σχεδίαση και την έμφαση στα αποτελέσματα, βοηθά τους χρήστες να βρουν τα αρχεία που χρειάζονται χωρίς κάποιο διαχειριστή αρχείων. Με ισχυρά φίλτρα όπως, η ημερομηνία τροποποίησης, ο τύπος αρχείου και τα περιεχόμενα του αρχείου, οι χρήστες δεν θα εξαρτώνται πλέον από τον διαχειριστή αρχείων ή από τις οργανωτικές τους ικανότητες.</p>"
+  en-AU: "<p>Catfish is a small, fast, and powerful file search utility. Featuring a minimal interface with an emphasis on results, it helps users find the files they need without a file manager. With powerful filters such as modification date, file type, and file contents, users will no longer be dependent on the file manager or organization skills.</p>"
+  en-GB: "<p>Catfish is a small, fast, and powerful file search utility. Featuring a minimal interface with an emphasis on results, it helps users find the files they need without a file manager. With powerful filters such as modification date, file type, and file contents, users will no longer be dependent on the file manager or organisation skills.</p>"
+  es: "<p>Catfish es una utilidad de búsqueda de archivos pequeña, rápida y potente. Con una interfaz mínima que destaca los resultados, ayuda al usuario a encontrar los archivos que necesita sin recurrir al gestor de archivos. Con unos filtros potentes, como el de fecha de modificación, el de tipo de archivo y el de contenido del archivo, el usuario ya no dependerá del gestor de archivos ni de sus habilidades de organización.</p>"
+  et: "<p>Catfish on väike, kiire ja võimas otsingutarvik. Kasutades lakoonilist liidest on rõhk eelkõige otsingutulemustel ja see võimaldab kasutajatel leida faile ilma failihaldurit kasutamata. Kasutades detailseid filtreid nagu muutmise kuupäev, faili tüüp ja faili sisu, ei ole kasutajad enam sõltuvad failihaldurist oma sisu haldamisel.</p>"
+  eu: "<p>Catfish fitxategiak bilatzeko tresna txikia, azkarra eta ahaltsua da. Emaitzetan oinarritutako interfaze minimoarekin, erabiltzaileei behar dituzten fitxategiak aurkitzen laguntzen die fitxategi-kudeatzailerik gabe. Aldaketa-data, fitxategi mota eta fitxategien edukia bezalako iragazki ahaltsuei esker, erabiltzaileek ez dute jada fitxategi-kudeatzailearen edo antolatzeko trebetasunen menpe egon beharko.</p>"
+  fi: "<p>Catfish on pieni, nopea ja tehokas tiedostonhakutyökalu. Sen minimaalinen käyttöliittymä painottuu hakutuloksiin ja auttaa käyttäjiä löytämään tarvitsemansa tiedostot ilman tiedostonhallintasovellusta. Tehokkaiden suodattimien (kuten muokkauspäivämäärä, tiedostotyyppi ja tiedoston sisältö) ansiosta käyttäjät eivät tule olemaan enää riippuvaisia tiedostonhallintasovelluksesta tai omista organisointitaidoistaan.</p>"
+  fr: "<p>Catfish est un petit utilitaire de recherche de fichiers, rapide et puissant. Doté d’une interface minimaliste orientée résultats, il aide l’utilisateur à trouver les fichiers dont il a besoin sans gestionnaire de fichiers. Avec des filtres puissants tels que la date de modification, le type de fichier ou son contenu, l’utilisateur n’est plus dépendant d’un gestionnaire de fichiers ou de ses capacités d’organisation.</p>"
+  gl: "<p>O Catfish é unha utilidade de busca de ficheiros pequena, rápida e potente. Cunha interface mínima que realza os resultados, axuda a atopar os ficheiros sen precisar dun xestor de ficheiros. Con filtros potentes, como data de modificación, tipo de ficheiro e contido dos ficheiros, non hai que depender máis do xestor de ficheiros ou das habilidades organizativas.</p>"
+  he: "<p>שפמנון היא תוכנה קטנה, מהירה ועוצמתית לחיפוש קבצים. עם ממשק מינימלי בדגש על תוצאות, היא עוזרת למשתמשים למצוא את הקבצים שהם צריכים ללא מנהל קבצים. עם מסננים עוצמתיים כמו תאריך עדכון, סוג קובץ ותכולת קובץ, משתמשים כבר לא יהיו תלויים במנהל הקבצים או ביכולות ארגון.</p>"
+  hr: "<p>Catfish je mali, brzi i moćni alat za pretraživanje datoteka. Minimalističkim prikazom s naglaskom na rezultate pretrage, pomaže korisnicima pronaći datoteke bez upravitelja datoteka. S moćnim filterima datuma modifikacije, vrste i sadržaja datoteke, korisnici više neće biti ovisni o upravitelju datotekama ili organizacijskim sposobnostima.</p>"
+  hu: "<p>A Catfish egy kis, gyors és hatékony fájlkereső segédprogram. Minimális felületet ad, amely az eredményre koncentrál, segít a felhasználóknak fájlkezelő nélkül megtalálni a fájlokat. A hatékony szűrőkkel, mint a módosítás dátuma, fájltípus és a fájl tartalma, a felhasználók többé nem függenek a fájlkezelőtől vagy a rendszerezési képességeiktől.</p>"
+  hy-AM: "<p>Catfish֊ը փոքր, արագ եւ հզոր որոնման գործիք է։ Նուազագոյն միջերեսի եւ արդիւնքների ստացման շեշտադրութեամբ, այն թոյլ է տալիս գտնել նիշեր առանց նիշքի միջամտութեան։ Հզոր զտիչների, (փոփոխման ամսաթիւը, նիշի տիպը, բովանդակութիւնը) շնորհիւ աւգտատէրերն այլեւս չեն ունենայ կախուածութիւն նիշային համակարգից։</p>"
+  hye: "<p>Catfish֊ը փոքր, արագ եւ հզոր որոնման գործիք է։ Նուազագոյն միջերեսի եւ արդիւնքների ստացման շեշտադրութեամբ, այն թոյլ է տալիս գտնել նիշեր առանց նիշքի միջամտութեան։ Հզոր զտիչների, (փոփոխման ամսաթիւը, նիշի տիպը, բովանդակութիւնը) շնորհիւ աւգտատէրերն այլեւս չեն ունենայ կախուածութիւն նիշային համակարգից։</p>"
+  id: "<p>Catfish adalah peralatan pencari berkas yang kecil, cepat, dan mantap. Menggunakan antarmuka yang minimal dengan penekanan pada hasil, ia membantu pengguna menemukan berkas yang mereka inginkan tanpa memerlukan sebuah manajer berkas. Dengan filter yang mantap seperti tanggal modifikasi, tipe berkas, dan isi berkas, pengguna tidak lagi bergantung pada manajer berkas atau keterampilan dalam mengatur berkas.</p>"
+  ie: "<p>Catfish es un litt, rapid e potent utensile de trovar files. Con su interfacie minimalistic que emfasa sur resultate, it assiste usatores trovar li files que ili besona, sin un gerente de files. Con potent filtres quam un date de modification, un tip de file e contenete de file, usatores es ne plu dependent del gerente de files o su habilitás organisational.</p>"
+  is: "<p>Catfish er lítið, hraðvirkt og öflugt leitarverkfæri. Með lágmarksviðmóti sem leggur áherslu á leitarniðurstöðurnar, getur það hjálpað notendum að finna skrár án þess að nota skráastjóra. Með öflugum síum á borð við breytingadagsetningu, skráategund og innihald skráa, þurfa notendur ekki að reiða sig eins mikið á skráastjóra eða skipulagshæfileika sína.</p>"
+  it: "<p>Catfish è un piccolo, veloce e potente strumento per la ricerca dei file. Con la sua interfaccia minimale e l'enfasi sui risultati, aiuta gli utenti a trovare i file di cui hanno bisogno senza un gestore di file. Grazie agli utilissimi filtri come la data di modifica, il tipo di file e il contenuto del file, gli utenti non saranno più dipendenti dal gestore dei file o da capacità organizzative.</p>"
+  ja: "<p>Catfishは軽量で速いにもかかわらず強力なファイル検索ユーティリティーです。インターフェースは検索結果に重点を起いた最小限な構成となっており、ユーザーがファイルマネージャーを使わずにフィルを見つけることを助けます。ファイルの変更日、ファイルタイプ、ファイルの内容といった強力なフィルターがあることによって、ユーザーはファイルマネージャーやファイルの整理スキルに頼る必要がなくなります。</p>"
+  kk-Cyrl: "<p>Catfish — файл іздеуге арналған шағын, жылдам әрі қуатты утилита. Оның ықшам интерфейсі іздеу нәтижелеріне баса назар аударады. Файлдарды өзгертілген күні, түрі және мазмұны бойынша сүзуге болады. Осылайша файл басқарушысын ашпай-ақ, файлдардың қалай реттелгеніне қарамастан, керегін оңай табасыз.</p>"
+  ko: "<p>메기는 작고 빠르며 강력한 기능을 보유한 파일 검색 유틸리티입니다. 간단한 인터페이스를 사용하여 결과에 중점을 두었으며, 파일 관리자 없이 필요한 파일들을 찾는데 도움을 줍니다. 수정 일시, 파일 형식, 파일 내용, 사용자와 같은 필터는 더 이상 파일관리자 또는 조직 기술에 의존할 필요가 없습니다.</p>"
+  lo: "<p>Catfish ແມ່ນເຄື່ອງມືຄົ້ນຫາໄຟລ໌ທີ່ມີຂະໜາດນ້ອຍ, ໄວ ແລະ ຊົງພະລັງ. ດ້ວຍໜ້າຕ່າງທີ່ລຽບງ່າຍທີ່ເນັ້ນໃສ່ຜົນການຄົ້ນຫາ, ມັນຊ່ວຍໃຫ້ຜູ້ໃຊ້ຊອກຫາໄຟລ໌ທີ່ຕ້ອງການໄດ້ໂດຍບໍ່ຕ້ອງຜ່ານໂປຣແກຣມຈັດການໄຟລ໌. ດ້ວຍລະບົບກັ່ນຕອງທີ່ຊົງພະລັງ ເຊັ່ນ: ວັນທີແກ້ໄຂ, ປະເພດໄຟລ໌ ແລະ ເນື້ອໃນໄຟລ໌, ຜູ້ໃຊ້ຈະບໍ່ຈຳເປັນຕ້ອງເພິ່ງພາໂປຣແກຣມຈັດການໄຟລ໌ ຫຼື ທັກສະການຈັດລະບຽບໄຟລ໌ອີກຕໍ່ໄປ.</p>"
+  lt: "<p>Catfish yra maža, greita ir galinga failų paieškos paslaugų programa. Minimalios sąsajos, kurioje visas dėmesys sutelkiamas į rezultatus, dėka, programa padeda naudotojams, be failų tvarkytuvės pagalbos, rasti ieškomus failus. Galingų filtrų, tokių kaip keitimo data, failo tipas ir failo turinys, dėka, naudotojai daugiau nebus priklausomi nuo failų tvarkytuvės ar organizuotumo įgūdžių.</p>"
+  lv: "<p>Catfish ir mazs, ātrs un jaudīgs datņu meklēšanas rīks. Tam ir minimāla, uz rezultātiem vērsta saskarne, un tas palīdz atrast vajadzīgās datnes bez datņu pārvaldnieka. Ar jaudīgiem filtriem, piemēram, pēc izmaiņu datuma, datnes tipa un datnes satura, vairs nav jāpaļaujas uz datņu pārvaldnieku vai prasmi kārtot datnes.</p>"
+  ms: "<p>Catfish merupakan sebuah utiliti gelintar fail yang kecil, pantas tetapi hebat. Difiturkan dengan antaramuka minimal dengan penumpuan pada keputusan. Ia dapat membantu pengguna mencari fail yang diperlukan tanpa bantuan pengurus fail. Dengan penapis yang hebat seperti tarikh diubahsuai, jenis fail, dan kandungan fail, pengguna tidak lagi bergantung kepada pengurus fail atau kemahiran pengurusan fail.</p>"
+  nb: "<p>Catfish er et lite, raskt og kraftig filsøkeverktøy. Det har minimalt grensesnitt med fokus på resultater, det hjelper brukere til å finne de filene de trenger uten en filbehandler. Med kraftige filtere som endringsdato, filtype og filinnhold slipper brukeren å ha spesielt gode ferdigheter i filhåndtering og organisering.</p>"
+  nl: "<p>Catfish is een klein, snel, en krachtig hulpmiddel voor het (door)zoeken van bestanden. Met een minimale gebruikersschil die de nadruk legt op resultaten, helpt het gebruikers om de bestanden te vinden die ze nodig hebben, zonder een bestandbeheerder. Met krachtige filters zoals wijzigingsdatum, bestandtype en bestandinhoud, zijn gebruikers niet langer afhankelijk van de bestandbeheerder of van organisatorische vaardigheden.</p>"
+  nn: "<p>Catfish er eit lite, raskt og kraftig filsøkeverktøy. Med eit minimalt grensesnitt som legg vekt på resultat, hjelper det brukaren å finna filene dei treng utan ein filutforskar. Med nyttige filter som endringsdato, filtype og filinnhald, så er brukaren ikkje lenger avhengig av filutforskarar eller orden i systemet.</p>"
+  oc: "<p>Catfish es un utilitari de recèrca de fichièrs pichon, rapid e poderós. Amb una interfàcia minimalista que met l'accent suls resultats, ajuda los utilizaires a trobar los fichièrs que lor cal sens gestionari de fichièrs. Amb de filtres poderoses coma la data de modificacion, lo tipe de fichièr e lo contengut del fichièr, los utilizaires dependràn pas mai del gestionari de fichièrs o de las competéncias d'organizacion.</p>"
+  pl: "<p>Catfish to małe, szybkie i potężne narzędzie do wyszukiwania plików. Ma minimalistyczny interfejs z naciskiem na wyniki, pomaga użytkownikom znaleźć potrzebne pliki bez menedżera plików. Dzięki potężnym filtrom, takim jak data modyfikacji, typ pliku oraz jego zawartość, użytkownicy nie będą już zależni od menedżera plików lub umiejętności organizacyjnych.</p>"
+  pt: "<p>O Catfish é um pequeno, rápido, e poderoso utilitário de pesquisa de ficheiros. Com uma interface minimalista e com ênfase nos resultados, o que ajuda os utilizadores a encontrar os ficheiros que necessitam sem um gestor de ficheiros. Com poderosos filtros tal como data de modificação, tipo de ficheiro e conteúdo dos ficheiros, os utilizadores não serão mais dependentes do gestor de ficheiros ou de habilidades de organização.</p>"
+  pt-BR: "<p>Catfish é um pequeno, rápido e poderoso utilitário de busca de arquivos. Com uma interface minimalista, com ênfase em resultados, que ajuda os usuários a encontrar os arquivos que necessitam sem um gerenciador de arquivos. Com poderosos filtros, tais como data de modificação, tipo de arquivo e conteúdo dos arquivos, os usuários não serão mais dependentes do gerenciador de arquivos ou habilidades de organização.</p>"
+  ro: "<p>Catfish este un instrument de căutare a fișierelor mic, rapid și eficient. Dispunând de o interfață minimă cu accent pe rezultate, acesta ajută utilizatorii să găsească fișierele de care au nevoie fără un gestionar de fișiere. Cu filtre eficiente, cum ar fi data modificării, tipul de fișier și conținutul fișierului, utilizatorii nu vor mai fi dependenți de gestionarul de fișiere sau de abilitățile de organizare.</p>"
+  ru: "<p>Catfish — это небольшое, быстрое и мощное приложение поиска файлов. Упрощённый интерфейс, заточенный на результат, помогает пользователям находить нужные файлы. С такими мощными фильтрами, как: дата изменения, тип и содержимое файла пользователь более не зависит от проводника и организационных навыков.</p>"
+  sk: "<p>Catfish je malý, rýchly a výkonný nástroj na vyhľadávanie súborov. Obsahuje minimalistické rozhranie s dôrazom na výsledok. Pomáha používateľom nájsť súbory, ktoré potrebujú, bez použitia správcu súborov. S výkonnými filtrami ako je dátum zmeny, typ súboru a obsah súboru už používatelia nie sú závislí na správcovi súborov alebo organizačných skúsenostiach.</p>"
+  sl: "<p>Catfish je majhno, hitro in zmogljivo iskalno orodje. Ponaša se z minimalnim vmesnikom, s poudarkom na rezultatih. Uporabnikom pomaga najti kar rabijo, brez upravljalnika datotek. S pomočjo zmogljivih filtrov, kot so datum spremembe, vrsta in vsebina datotek, uporabniki niso več odvisni od upravljalnika datotek ali organizacijskih veščin.</p>"
+  sq: "<p>Catfish është një mjet i vockël kërkimi kartelash, i shpejtë dhe i fuqishëm. Me një ndërfaqe minimale dhe me theksin te përfundimet, ai i ndihmon përdoruesit të gjejnë kartelat që u duhen, pa përgjegjës kartelash. Me filtra të fuqishëm, të tillë si ai për datën e modifikimit, për llojin e kartelave, dhe lëndën e kartelave, përdoruesit s’do të jenë më të varur nga përgjegjësi i kartelave apo aftësi organizative.</p>"
+  sr-Cyrl: "<p>Сом је мали, брз и моћан прибор за претрагу датотека. Будући да има мало сучеље са нагласком на налазе претраге, помаже корисницима да пронађу датотеке без помоћи управника датотека. Са његовим моћним условима као што су време измене, врста датотека и садржај датотека, корисници неће више зависити од уређивачких вештина управника датотека.</p>"
+  sv: "<p>Catfish är ett litet, snabbt och kraftfullt filsökverktyg. Med ett minimalt gränssnitt med betoning på resultat, hjälper det användare att hitta de filer som de behöver utan en filhanterare. Med kraftfulla filter som ändringsdatum, filtyp och filinnehåll, är användare inte längre beroende av filhanteraren eller organisationsförmåga.</p>"
+  th: "<p>Catfish เป็นเครื่องมือค้นหาแฟ้มที่เล็ก เร็ว และทรงพลัง ด้วยส่วนติดต่อที่กะทัดรัดและเน้นที่ผลการค้นหา ช่วยให้ผู้ใช้หาแฟ้มที่ต้องการได้โดยไม่ต้องใช้โปรแกรมจัดการแฟ้มเลย และด้วยตัวกรองที่มีประสิทธิภาพอย่างเช่นเวลาที่แก้ไข ชนิดแฟ้ม และเนื้อหาแฟ้ม ผู้ใช้จะไม่ต้องพึ่งพาโปรแกรมจัดการแฟ้มหรือทักษะการจัดการแฟ้มอีกเลย</p>"
+  tr: "<p>Catfish küçük, hızlı ve güçlü dosya arama programıdır. Sonuç odaklı ve minimal arayüz ile kullanıcıların gereksindikleri dosyaları dosya yöneticisi olmadan bulmalarına yardımcı olur. Değiştirme tarihi, dosya türü ve dosya içeriği gibi güçlü süzgeçlerle kullanıcılar artık dosya yöneticisi veya düzenleme becerilerine bağımlı kalmayacaklardır.</p>"
+  ug: "<p>Catfish چاققان، تېز، كۈچلۈك ھۆججەت ئىزدەش قورالى. ئىزدەش نەتىجىسىنى گەۋدىلەندۈرىدىغان كىچىك كۆرۈنۈشنى ئالاھىدە تەڭشىگەن بولۇپ، ئىشلەتكۈچى ھۆججەت باشقۇرغۇچنى ئىشلەتمەيمۇ ئىزدىمەكچى بولغان ھۆججەتنى تاپالايدۇ. ھۆججەتنىڭ چېسلا، تۈرى ۋە مەزمۇنى قاتارلىقلار بويىچە سۈزىدىغان كۈچلۈك ئىقتىدارى بار، ئىشلەتكۈچىنىڭ باشقا ھۆججەت باشقۇرغۇچ ياكى تەشكىللەش ماھارىتىگە ئىگە بولۇشى زۆرۈر ئەمەس.</p>"
+  uk: "<p>Catfish це невелика, швидка і потужна програма пошуку файлів. Мінімалістичний інтерфейс, заточений на результат, допомагає користувачам знаходити потрібні файли. З такими потужними фільтрами, як: дата зміни, тип і вміст файлу користувач більш не залежить від файлового менеджера і організаційних навичок.</p>"
+  vi: "<p>Catfish là tiện ích tìm kiếm tệp nhỏ gọn, nhanh và mạnh mẽ. Với giao diện tối giản tập trung vào kết quả, nó giúp người dùng tìm thấy các tệp họ cần mà không cần trình quản lý tệp. Với các bộ lọc mạnh mẽ như ngày sửa đổi, loại tệp và nội dung tệp, người dùng sẽ không còn phụ thuộc vào trình quản lý tệp hay kỹ năng tổ chức.</p>"
+  zh-Hans-CN: "<p>Catfish是一款小巧、快速、强大的文件搜索工具。特别设置一个突出显示搜索结果的小界面，可以帮助用户不必使用文件管理器就可以找到想要的文件。诸如修改日期、文件类型和文件内容等强大的过滤功能，用户则不必依赖文件管理器或者其它文件管理技能。</p>"
+  zh-Hant-TW: "<p>Catfish 是一個輕巧、快速且強大的檔案搜尋工具程式。有著簡潔的介面，並在結果處會加以強調，其協助使用者不用檔案管理員就可以找到他們需要的檔案。因為有強大的過濾器，如修改日期、檔案類型與檔案內容，使用者將不需要依賴檔案管理員或收納技巧。</p>"
+ProjectLicense: "GPL-2.0+"
+Url:
+  homepage: "https://docs.xfce.org/apps/catfish/start"
+  bugtracker: "https://gitlab.xfce.org/apps/catfish/-/work_items"
+  help: "https://docs.xfce.org/apps/catfish/start"
+Icon:
+  cached:
+    - name: "org.xfce.catfish.png"
+      width: 48
+      height: 48
+    - name: "org.xfce.catfish.png"
+      width: 64
+      height: 64
+    - name: "org.xfce.catfish.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "catfish/icons/48x48/org.xfce.catfish.png"
+      width: 48
+      height: 48
+    - url: "catfish/icons/64x64/org.xfce.catfish.png"
+      width: 64
+      height: 64
+    - url: "catfish/icons/128x128/org.xfce.catfish.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "org.xfce.Catfish.desktop"
+Provides:
+  binaries:
+    - "catfish"
+Releases:
+  - version: "4.20.0"
+    type: stable
+    unix-timestamp: 1735084800
+  - version: "4.18.0"
+    type: stable
+    unix-timestamp: 1691280000
+  - version: "4.16.4"
+    type: stable
+    unix-timestamp: 1658016000
+    description:
+      C: "<p>This release improves keyboard shortcuts, desktop environment integration, file manager support, and general look and feel. It also features several bug fixes for non-Xfce users.</p>"
+  - version: "4.16.3"
+    type: stable
+    unix-timestamp: 1632614400
+    description:
+      C: "<p>This release improves file manager support, zip file support, and handling selected files. It also improves keyboard shortcuts for starting a search or selecting a new search path.</p>"
+  - version: "4.16.2"
+    type: stable
+    unix-timestamp: 1627689600
+    description:
+      C: "<p>This release improves file manager support, zip file support, and handling selected files. It also improves keyboard shortcuts for starting a search or selecting a new search path.</p>"
+  - version: "4.16.1"
+    type: stable
+    unix-timestamp: 1626739200
+    description:
+      C: "<p>This release expands fulltext search to support more file types and adds support for searching within compressed files. Searching file contents and the preferred view is now preserved across sessions.</p>"
+  - version: "4.16.0"
+    type: stable
+    unix-timestamp: 1610064000
+    description:
+      C: "<p>This release expands fulltext search to support more encodings and match all keywords instead of matching any.</p>"
+  - version: "4.15.0"
+    type: stable
+    unix-timestamp: 1603584000
+    description:
+      C: "<p>This release better integrates with the Xfce desktop, better supports the Zeitgeist datahub, and includes many bugfixes and usability improvements.</p>"
+  - version: "1.4.13"
+    type: stable
+    unix-timestamp: 1578960000
+    description:
+      C: "<p>This release resolves packaging errors for Debian and includes optimized assets.</p>"
+  - version: "1.4.12"
+    type: stable
+    unix-timestamp: 1577836800
+    description:
+      C: "<p>This release adds support for running under Wayland and features refreshed dialogs with simplified controls.</p>"
+  - version: "1.4.11"
+    type: stable
+    unix-timestamp: 1576886400
+    description:
+      C: "<p>This release addresses some startup errors as well as various issues with traversing symbolic links.</p>"
+  - version: "1.4.10"
+    type: stable
+    unix-timestamp: 1568332800
+    description:
+      C: "<p>This release includes many appearance improvements, introduces a new preferences dialog, and improves search results and performance.</p>"
+  - version: "1.4.9"
+    type: stable
+    unix-timestamp: 1565481600
+    description:
+      C: "<p>This release features performance improvements by excluding uncommon search directories.</p>"
+  - version: "1.4.8"
+    type: stable
+    unix-timestamp: 1564185600
+    description:
+      C: "<p>This release features better desktop integration, support for OpenBSD and Wayland, and improved translation support.</p>"
+  - version: "1.4.7"
+    type: stable
+    unix-timestamp: 1548547200
+    description:
+      C: "<p>This release features improved performance, better desktop integration, and a number of long-standing bugs. Quoted search strings are now correctly processed. Files can be dragged into other applications. Thumbnails are only generated when requested by the user.</p>"
+  - version: "1.4.6"
+    type: stable
+    unix-timestamp: 1531612800
+    description:
+      C: "<p>This release features several improvements to thumbnail processing and numerous bug fixes. Icon previews have been improved and will now match other applications. Items displayed at the bottom of the results window are now accessible with all desktop themes.</p>"
+  - version: "1.4.5"
+    type: stable
+    unix-timestamp: 1523404800
+    description:
+      C: "<p>This is a minor translations-only release.</p>"
+  - version: "1.4.4"
+    type: stable
+    unix-timestamp: 1517011200
+    description:
+      C: "<p>This release features several performance improvements and numerous translation updates.</p>"
+  - version: "1.4.2"
+    type: stable
+    unix-timestamp: 1459382400
+    description:
+      C: "<p>This release now displays all file timestamps according to timezone instead of Universal Coordinated Time (UTC).</p>"
+  - version: "1.4.1"
+    type: stable
+    unix-timestamp: 1456272000
+    description:
+      C: "<p>This release fixes several bugs related to the results window. Files are once again removed from the results list when deleted. Middle- and right-click functionality has been restored. Date range filters are now applied according to timezone instead of Universal Coordinated Time (UTC).</p>"
+  - version: "1.4.0"
+    type: stable
+    unix-timestamp: 1455840000
+    description:
+      C: "<p>This release includes a significant interface refresh, improves search speed, and fixes several bugs. The workflow has been improved, utilizing some of the latest features of the GTK+ toolkit, including optional headerbars and popover widgets. Password handling has been improved with the integration of PolicyKit when available.</p>"
+  - version: "1.2.2"
+    type: stable
+    unix-timestamp: 1411257600
+    description:
+      C: "<p>This release fixes two new bugs and includes updated translations.</p>"
+  - version: "1.2.1"
+    type: stable
+    unix-timestamp: 1408406400
+    description:
+      C: "<p>This release fixes a regression where the application is unable to start on some systems.</p>"
+  - version: "1.2.0"
+    type: stable
+    unix-timestamp: 1408147200
+    description:
+      C: "<p>This release fixes a regression where multiple search terms were no longer supported. An InfoBar is now displayed when the search database is outdated, and the dialogs used to update the database have been improved.</p>"
+  - version: "1.0.3"
+    type: stable
+    unix-timestamp: 1407542400
+    description:
+      C: "<p>This release fixes two issues where locate would not be properly executed and improves handling of missing symbolic icons.</p>"
+  - version: "1.0.2"
+    type: stable
+    unix-timestamp: 1394323200
+    description:
+      C: "<p>This stable release improved the reliability of the password dialog, cleaned up unused code, and fixed potential issues with the list and item selection.</p>"
+  - version: "1.0.1"
+    type: stable
+    unix-timestamp: 1393459200
+    description:
+      C: "<p>This release fixed a potential security issue with program startup and fixed a regression with selecting multiple items.</p>"
+  - version: "1.0.0"
+    type: stable
+    unix-timestamp: 1391472000
+    description:
+      C: "<p>The first release in the 1.0.x series introduced a refreshed interface and fixed a number of long-standing bugs. Improvements to the default permissions eliminated a number of warnings when packaging for distributions. Accessibility was enhanced as all strings have been made translatable and keyboard accelerators have been improved.</p>"
+---
+Type: desktop-application
+ID: "org.xfce.mousepad"
+Package: "mousepad"
+Name:
+  C: "Mousepad"
+  ar: "ماوس باد"
+  ast: "Mousepad"
+  be-Cyrl: "Mousepad"
+  bg: "Mousepad"
+  ca: "Mousepad"
+  cs: "Mousepad"
+  da: "Mousepad"
+  de: "Mousepad"
+  el: "Mousepad"
+  en-AU: "Mousepad"
+  en-GB: "Mousepad"
+  es: "Mousepad"
+  et: "Mousepad"
+  eu: "Mousepad"
+  fi: "Mousepad"
+  fr: "Mousepad"
+  gl: "Mousepad"
+  he: "Mousepad"
+  hr: "Mousepad"
+  hu: "Mousepad"
+  hy-AM: "Mousepad"
+  hye: "Mousepad"
+  id: "Mousepad"
+  ie: "Mousepad"
+  is: "Mousepad"
+  it: "Mousepad"
+  ja: "Mousepad"
+  ka: "თაგუნას ხალიჩა"
+  kk-Cyrl: "Mousepad"
+  ko: "마우스패드"
+  la: "Mousepad"
+  lo: "Mousepad"
+  lt: "Mousepad"
+  lv: "Mousepad"
+  ms: "Mousepad"
+  nb: "Mousepad"
+  nl: "Mousepad"
+  nn: "Mousepad"
+  oc: "Mousepad"
+  pl: "Mousepad"
+  pt: "Mousepad"
+  pt-BR: "Mousepad"
+  ro: "Mousepad"
+  ru: "Mousepad"
+  sk: "Mousepad"
+  sl: "Mousepad"
+  sq: "Mousepad"
+  sr-Cyrl: "Мишоловка"
+  sv: "Mousepad"
+  th: "Mousepad"
+  tr: "Mousepad"
+  ug: "Mousepad"
+  uk: "Mousepad"
+  vi: "Mousepad"
+  zh-Hans-CN: "Mousepad"
+  zh-Hant-TW: "Mousepad"
+Summary:
+  C: "Mousepad is a simple text editor for the Xfce desktop environment"
+  ar: "ماوس باد هو محرر نصوص بسيط لبيئة سطح المكتب أكسفس"
+  bg: "Mousepad е опростен текстов редактор за графичната среда Xfce"
+  ca: "El Mousepad és un editor de text sencill per a l'entorn d'escriptori Xfce"
+  cs: "Mousepad je jednoduchý textový editor pro desktopové prostředí Xfce"
+  da: "Mousepad er et simpelt tekstredigeringsprogram til Xfce-skrivebordsmiljøet."
+  de: "Mousepad ist ein einfacher Texteditor für die Xfce-Desktopumgebung"
+  el: "Το Mousepad είναι ένας απλός επεξεργαστής κειμένου για το περιβάλλον εργασίας Xfce"
+  en-GB: "Mousepad is a simple text editor for the Xfce desktop environment"
+  es: "Mousepad es editor de texto sencillo para el entorno de escritorio Xfce."
+  et: "Mousepad on lihtne tekstiredaktor Xfce töölauakeskkonna jaoks"
+  eu: "Mousepad Xfce mahaigain-ingurunerako testu-editore sinplea da"
+  fi: "Mousepad on yksinkertainen tekstieditori Xfce-työpöytäympäristölle"
+  fr: "Mousepad est un éditeur de texte simple pour l’environnement de bureau Xfce."
+  gl: "O Mousepad é un editor de texto sinxelo para o contorno de escritorio Xfce."
+  he: "Mousepad הוא עורך טקסט פשוט לסביבת שולחן עבודה Xfce"
+  hr: "Mousepad je jednostavni uređivač teksta za Xfce radno okruženje."
+  hu: "A Mousepad egy egyszerű szövegszerkesztő az Xfce asztali környezethez."
+  id: "Mousepad adalah sebuah penyunting teks sederhana untuk lingkungan desktop Xfce"
+  it: "Mousepad è un semplice editor di testo per l'ambiente grafico Xfce"
+  ja: "Mousepad は Xfce デスクトップ環境向けのシンプルなテキストエディターです。"
+  kk-Cyrl: "Mousepad — Xfce жұмыс үстелі ортасына арналған қарапайым мәтін өңдегіші"
+  ko: "마우스패드는 xfce 데스트톱 환경용 단순 텍스트 편집기입니다."
+  la: "Mousepad est simplex ēditōrium textūs prō ambitū mēnsae Xfce"
+  lo: "Mousepad ແມ່ນໂປຣແກຣມແກ້ໄຂຂໍ້ຄວາມແບບງ່າຍດາຍສຳລັບສະພາບແວດລ້ອມເດັສທັອບ Xfce"
+  lt: "Mousepad yra paprastas tekstų redaktorius, skirtas Xfce darbalaukio aplinkai"
+  lv: "Mousepad ir vienkāršs teksta redaktors Xfce darbvirsmas videi"
+  nb: "Mousepad er et enkelt skriveprogram for skrivebordsmiljøet Xfce"
+  nl: "Mousepad is een eenvoudige tekstbewerker voor de werkomgeving Xfce"
+  oc: "Mousepad es un editor de tèxte simple per l'environament de burèu Xfce"
+  pl: "Umożliwia szybkie edytowanie tekstu w środowisku graficznym Xfce"
+  pt: "O Mousepad é um editor de texto simples para o ambiente de trabalho Xfce"
+  pt-BR: "Mousepad é um editor de texto simples para o ambiente de trabalho Xfce"
+  ro: "Mousepad este un editor de text simplu pentru mediul grafic de birou Xfce"
+  ru: "Mousepad — простой текстовый редактор для окружения рабочего стола Xfce"
+  sk: "Mousepad je jednoduchý textový editor pre pracovné prostredie Xfce"
+  sl: "Mousepad je preprost urejevalnik besedila za Xfce namizno okolje"
+  sq: "Mousepad është një përpunues i shpejtë tekstesh për mjedisin desktop Xfce."
+  sr-Cyrl: "Мишоловка је једноставан уредник писања за радно окружење ИксФЦЕ"
+  sv: "Mousepad är en enkel textredigerare för Xfce-skrivbordsmiljön."
+  th: "Mousepad เป็นเครื่องมือแก้ไขข้อความที่เรียบง่ายของเดสก์ท็อป Xfce"
+  tr: "Mousepad, Xfce masaüstü ortamı için basit bir metin düzenleyicidir"
+  ug: "Mousepad بولسا Xfce ئۈستەلئۈستى مۇھىتىدىكى ئاددىي تېكىست تەھرىرلىگۈچ"
+  uk: "Mousepad — простий текстовий редактор для стільничного середовища Xfce"
+  vi: "Mousepad là trình soạn thảo văn bản đơn giản cho môi trường Xfce"
+  zh-Hans-CN: "Mousepad 是 Xfce 桌面环境下的一款简单文本编辑器。"
+  zh-Hant-TW: "Mousepad 是 Xfce 桌面環境的簡潔文字編輯器"
+Description:
+  C: "<p>Mousepad aims to be an easy-to-use and fast editor. Our target is an editor for quickly editing text files, not a development environment or an editor with a huge bunch of plugins.</p><p>On the other hand we try to use the latest GTK features available, which means that if GTK adds something new in a major release that is useful for the editor, we will likely bump the GTK dependency and integrate this new feature in Mousepad.</p>"
+  be-Cyrl: "<p>Mousepad імкнецца быць зручным і хуткім. Нашай мэтай ёсць стварэнне рэдактара для хуткага рэдагавання тэкставых файлаў, а не працоўнага асяроддзя ці рэдактара з мноствам убудоў.</p>"
+  bg: "<p>Mousepad има за цел да бъде лесен за използване и бърз редактор. Нашата цел е редактор за бързо редактиране на текстови файлове, а не среда за разработка или редактор с огромен куп приставки.</p><p>От друга страна, ние се опитваме да използваме най -новите налични функции на GTK, което означава, че ако GTK добави нещо ново в голямо издание, което е полезно за редактора, вероятно ще преодолеем GTK зависимостта и ще интегрираме тази нова функция в Mousepad.</p>"
+  ca: "<p>Mousepad vol ser un editor fàcil d’utilitzar i ràpid. El nostre objectiu és un editor per editar ràpidament fitxers de text, no un entorn de desenvolupament o un editor amb una gran quantitat de connectors.</p><p>D’altra banda, intentem fer servir les darreres funcions de GTK disponibles, cosa que significa que si el GTK afegeix alguna cosa nova en una versió important que sigui útil per a l’editor, probablement toparem amb la dependència de GTK i integrem aquesta nova funció al Mousepad.</p>"
+  cs: "<p>Mousepad má za cíl být snadno použitelným a rychlým editorem. Naším cílem je editor pro rychlou úpravu souborů, ne vývojářské prostředí nebo editor s obrovským množstvím zásuvných modulů.</p><p>Na druhou stranu se pokoušíme užívat nejnovější dostupné funkce GTK, což znamená, že pokud GTK přidá v novém vydání něco nového, co by mohlo být užitečné pro editor, pravděpodobně povýšíme závislost GTK a začleníme tuto funkci do Mousepadu.</p>"
+  da: "<p>Mousepad går efter at være et letanvendelig og hurtigt tekstredigeringsprogram. Vores mål er et tekstredigeringsprogram til hurtig redigering af tekstfiler, ikke et udviklingsmiljø eller et tekstredigeringsprogram med en stor bunke plugins.</p><p>På den anden side prøver vi at bruge de seneste GTK-funktionaliteter, hvilket betyder at hvis GTK tilføjer noget nyt i en større udgivelse som er nyttigt i tekstredigeringsprogrammet, så hæver vi sandsynligvis GTK-afhængigheden og integrerer den nye funktionalitet i Mousepad.</p>"
+  de: "<p>Mousepad soll ein einfach zu bedienender und schneller Editor sein. Unser Ziel ist ein Editor zur schnellen Bearbeitung von Textdateien, keine Entwicklungsumgebung oder ein Editor mit einer Vielzahl von Plugins.</p><p>Andererseits versuchen wir, die neuesten verfügbaren GTK-Funktionen zu verwenden, was bedeutet, dass wir, wenn GTK in einer größeren Version etwas Neues hinzufügt, das für den Editor nützlich ist, wahrscheinlich die GTK-Abhängigkeit ausbauen und diese neue Funktion in Mousepad integrieren werden.</p>"
+  el: "<p>Το Mousepad στοχεύει στην απλότητα και τη γρήγορη επεξεργασία κειμένου. Στόχος μας είναι, ένας επεξεργαστής για την γρήγορη επεξεργασία αρχείων κειμένου και όχι ένα περιβάλλον ανάπτυξης ή ένας επεξεργαστής με τεράστιο αριθμό πρόσθετων.</p><p>Από την άλλη προσπαθούμε να χρησιμοποιήσουμε τα τελευταία διαθέσιμα χαρακτηριστικά του GTK που σημαίνει ότι, όταν το GTK προσθέτει κάτι νέο στη κύρια έκδοση του που είναι χρήσιμο για τον επεξεργαστή, πιθανά θα πάρουμε την εξάρτηση και θα την ενσωματώσουμε στο Mousepad.</p>"
+  en-GB: "<p>Mousepad aims to be an easy-to-use and fast editor. Our target is an editor for quickly editing text files, not a development environment or an editor with a huge bunch of plugins.</p><p>On the other hand we try to use the latest GTK features available, which means that if GTK adds something new in a major release that is useful for the editor, we will likely bump the GTK dependency and integrate this new feature in Mousepad.</p>"
+  es: "<p>Mousepad es un editor rápido y fácil de usar. Nuestro objetivo es un programa para la edición rápida de archivos de texto, no un entorno de desarrollo o un editor con una gran cantidad de complementos.</p><p>Por otro lado, intentamos usar las últimas características de GTK disponibles, lo que significa que si GTK añade una función nueva que sea útil para el editor, probablemente modificaremos la dependencia de GTK e integraremos esta nueva característica en Mousepad.</p>"
+  et: "<p>Mousepad soovib olla lihtsalt kasutatav ja kiire tekstiredaktor. Meie eesmärgiks on luua rakendus, millega saaks kiiresti tekstifaile luua ja muuta, kuid mis poleks integreeritud arenduskeskkond või tekstiredaktor tohutu hulga pistikprogrammidega.</p><p>Teisalt me proovime kasutada GTK teekide uusimad võimalusi. See tähendab, et kui järgmises GTK põhiversioonis on midagi asjalikku meie rakenduses kasutamiseks, siis me määrame kompileerimissõltuvuse uuele versioonile ja proovime lisandunud võimalust Mousepadis kasutada.</p>"
+  eu: "<p>Mousepad editore erabilerraz eta azkar bat izan nahi du. Gure helburua testu fitxategiak azkar editatzeko editore bat da, ez garapen ingurumen bat edo plugin gehiegi dituen editore bat.</p><p>Bestalde GTK-ren ezaugarri berrienak erabiltzen saiatzen gara, modu horretan GTK-k argitaratze nagusi batean editorearentzako erabilgarria den zerbait berria argitaratzen badu, ziurrenik GTK menpekotasuna igoko dugu eta ezaugarri berri hori Mousepad-en txertatu.</p>"
+  fa-IR: "<p>Mousepad می‌خواهد یک ویرایشگر سریع برای استفاده آسان باشد. هدف ما یک ویرایشگر برای ویرایش سریع فایل‌های متنی است، نه یک محیط توسعه یا یک ویرایشگر با دسته‌ای از افزونه‌های فراوان.</p>"
+  fi: "<p>Mousepad pyrkii olemaan helppokäyttöinen ja nopea editori. Tavoitteenamme on editori tekstitiedostojen nopeaan muokkaamiseen, ei kehitysympäristö tai editori, jossa on valtava joukko liitännäisiä.</p>"
+  fr: "<p>Mousepad se veut être un éditeur rapide et facile à utiliser. Notre objectif est d’en faire un éditeur pour éditer rapidement des fichiers texte, et non pas un environnement de développement ou un éditeur avec un tas de greffons.</p><p>D’un autre côté nous essayons d’utiliser les dernières fonctionnalités GTK disponibles, ce qui signifie que si GTK ajoute quelque chose de nouveau dans une version majeure qui est utile pour l’éditeur, nous mettrons probablement à jour la dépendance GTK et intégrerons cette nouvelle fonctionnalité dans Mousepad.</p>"
+  gl: "<p>Mousepad pretende ser un editor doado de usar e rápido. O noso obxectivo é un editor para editar rapidamente ficheiros de texto, non un contorno de desenvolvemento ou un editor cun enorme conxunto de engadidos.</p><p>Por outra banda, intentamos usar as últimas funcións de GTK dispoñíbeis, o que significa que se GTK engade algo novo nunha versión importante que é útil para o editor, é probable que engadamos esa dependencia de GTK e integremos esta nova función no Mousepad.</p>"
+  he: "<p>Mousepad שואף להיות עורך מהיר וקל לשימוש. המטרה שלנו היא עורך לעריכה מהירה של קבצי טקסט, לא סביבת פיתוח או עורך עם רשימת תוספים לא נגמרת.</p><p>מצד שני אנו מנסים להשתמש במאפייני GTK העדכניים, המשמעות היא שאם GTK מוסיף משהו חדש בגרסה ראשית שהוא שימושי לעורך, קרוב לודאי שנקפיץ את תלות ה-GTK ונשלב את המאפיין החדש הזה ב-Mousepad.</p>"
+  hr: "<p>Mousepad cilja biti uređivač koji je brz i jednostavan za korištenje. Naš cilj je uređivač za brzo uređivanje, a ne cijelo okruženje za razvoj ili uređivač sa puno priključaka.</p>"
+  hu: "<p>A mousepad egy könnyen használható és gyors szerkesztő szeretne lenni. Célunk egy olyan alkalmazás, mellyel gyorsan lehet szövegfájlokat szerkeszteni, nem pedig egy fejlesztői környezet vagy szerkesztő sok-sok bővítménnyel.</p><p>Másrészt szeretnénk a GTK legújabb képességeit is használni, így ha a GTK egy főbb verzióban a szövegszerkesztő számára valami hasznosat kínál, akkor valószínűleg ehhez igazítjuk a GTK-függőség szintjét és integráljuk ezt az új képességet a Mousepad szerkesztőbe.</p>"
+  hye: "<p>Mousepad- ը նպատակ ունի աւգտագործել պարզ եւ արագ խմբագիր: Մեր թիրախը տեքստային նիշքերն արագ խմբագրելն է, ոչ թէ զարգացման միջավայր կամ ներդրաւների հսկայական խումբ խմբագրելը:</p>"
+  id: "<p>Mousepad adalah penyunting yang cepat dan mudah digunakan. Target kami adalah sebuah penyunting untuk menyunting berkas teks secara cepat, bukan sebuah lingkungan pengembangan atau sebuah penyunting dengan berbagai macam plugin.</p><p>Di sisi lain kami mencoba untuk menggunakan fitur-fitur terbaru GTK, yang berarti jika GTK menambahkan sesuatu yang baru pada sebuah rilis mayor yang berguna untuk penyunting teks, kami mungkin akan menaikkan dependensi GTK dan mengintegrasikan fitur baru ini pada Mousepad.</p>"
+  ie: "<p>Mousepad es intentet quam un facil e rapid redactor. Nor cible es un rapid redactor por textual files, e ne un redactor por developatores o un redactor con grand númere de plugines.</p>"
+  it: "<p>Mousepad mira ad essere un editor facile da usare e veloce. L'obiettivo è quello di consentire una rapida modifica dei file di testo, non di essere un ambiente di sviluppo o un editor pieno di componenti aggiuntivi.</p><p>D'altra parte Mousepad cerca di utilizzare le ultime funzionalità disponibili in GTK. Di conseguenza, quando in un nuovo rilascio di GTK viene aggiunta una nuova caratteristica che può tornare utile per l'editor, è probabile che verrà utilizzata questa nuova versione di GTK per integrarla in Mousepad.</p>"
+  ja: "<p>Mousepad は、使いやすく高速なエディターを目指しています。私たちのターゲットは開発環境や膨大な数のプラグインを持つエディターではなく、テキストファイルをすばやく編集するためのエディターです。</p><p>その一方で、私たちは利用可能な最新の GTK の機能を使うようにしているため、GTK がメジャーリリースでエディターにとって有用な何か新しい機能を追加した場合、私たちはGTKの依存関係を更新し、Mousepad にこの新機能を組み込む可能性があります。</p>"
+  kk-Cyrl: "<p>Mousepad қарапайым әрі жылдам өңдегіш болуға ұмтылады. Мақсатымыз — әзірлеу ортасын немесе плагині көп өңдегішті емес, мәтіндік файлдарды жылдам өңдеуге арналған бағдарламаны жасау.</p><p>GTK кітапханасының соңғы мүмкіндіктерін қолдануға тырысамыз. GTK негізгі шығарылымына өңдегішке пайдалы жаңа мүмкіндік қосылса, оны Mousepad құрамына енгізіп, GTK нұсқасына қойылатын талапты көтеруіміз мүмкін.</p>"
+  ko: "<p>마우스패드는 쉽고 빠른 편집기를 지향합니다. 우리의 지향점은 텍스트 파일을 빠르게 편집하는 편집기를 만들어나가며, 개발 환경이나 다양한 플러그인을 크게 붙여두는 편집기를 만들려는 것이 아닙니다.</p><p>그러나 늘 GTK 최신 기능을 접목하려고 합니다. GTK 주 버전 릴리스에 편집기에 필요한 새로운 무언가를 추가했다면 GTK의 기능에 따라 마우스패드에 새 기능을 넣습니다.</p>"
+  la: "<p>Mousepad ēditōrium celere esse vult, quō facile ūtī possīs. Volumus ēditōrium quō plicās textūs celeriter mūtāre possīs, nōn ambitum prōgrammātiōnis aut ēditōrium cum plūrimis īnsertīs.</p><p>Sed novissimās facultātēs GTK adhibēre conāmur. Sī GTK in novā versiōne maiōre facultātem ēditōriō ūtilem addit, eam verīsimiliter ad Mousepad addēmus. Tum recentiōre versiōne GTK egēbimus.</p>"
+  lo: "<p>Mousepad ມີຈຸດປະສົງເພື່ອເປັນຕົວແກ້ໄຂຂໍ້ຄວາມທີ່ໃຊ້ງ່າຍ ແລະ ໄວ. ເປົ້າໝາຍຂອງພວກເຮົາແມ່ນຕົວແກ້ໄຂສຳລັບການແກ້ໄຂໄຟລ໌ຂໍ້ຄວາມຢ່າງວ່ອງໄວ, ບໍ່ແມ່ນສະພາບແວດລ້ອມສຳລັບການພັດທະນາ ຫຼື ຕົວແກ້ໄຂທີ່ມີປລັກອິນຈຳນວນມະຫາສານ.</p><p>ໃນທາງກົງກັນຂ້າມ, ພວກເຮົາພະຍາຍາມໃຊ້ຄຸນສົມບັດ GTK ຫຼ້າສຸດທີ່ມີຢູ່, ເຊິ່ງໝາຍຄວາມວ່າຖ້າ GTK ເພີ່ມສິ່ງໃໝ່ໆໃນເວີຊັນຫຼັກທີ່ມີປະໂຫຍດຕໍ່ຕົວແກ້ໄຂ, ພວກເຮົາກໍມີແນວໂນ້ມທີ່ຈະອັບເກຣດການຮອງຮັບ GTK ແລະ ຮວມເອົາຄຸນສົມບັດໃໝ່ນີ້ເຂົ້າໃນ Mousepad.</p>"
+  lt: "<p>Mousepad siekia būti lengvu naudoti bei greitu redaktoriumi. Mūsų tikslas - greitam tekstinių failų redagavimui skirtas redaktorius, o ne kūrimo aplinka ar redaktorius su begale įskiepių.</p><p>Kita vertus, bandome naudoti naujausias prieinamas GTK ypatybes, o tai reiškia, kad jeigu GTK savo svarbioje laidoje pridės kažką naujo, kas bus naudinga redaktoriui, mes, greičiausiai, padidinsime GTK priklausomybę ir integruosime šią naują ypatybę į Mousepad.</p>"
+  lv: "<p>Mousepad mērķis ir būt viegli lietojamam un ātram redaktoram. Mēs veidojam redaktoru ātrai teksta datņu rediģēšanai, nevis izstrādes vidi vai redaktoru ar milzīgu spraudņu kaudzi.</p><p>No otras puses, mēs cenšamies izmantot jaunākās pieejamās GTK iespējas, tāpēc, ja GTK nozīmīgā laidienā pievieno ko jaunu, kas redaktoram noderīgs, mēs, visticamāk, palielināsim GTK atkarības versiju un ieviesīsim šo iespēju Mousepad.</p>"
+  ms: "<p>Mousepad mensasarkan penyunting yang mudah-digunakan dan pantas. Kami mahukan sebuah penyunting untuk menyunting fail-fail teks dengan pantas, bukan persekitaran pembangunan atau penyunting yang dilengkapi dengan banyak pemalam.</p>"
+  nb: "<p>Mousepad har som mål å være et enkelt og raskt redigeringsprogram. Mousepad er ment å være et program for rask redigering av tekstfiler, ikke et utviklingsmiljø eller et program med mange tillegg.</p><p>På den andre siden forsøker vi å bruke de nyeste GTK-funksjonalitetene. Hvis GTK legger til noe nytt i en hovedutgivelse som er nyttig for Mousepad vil vi sannsynligvis integrere det og dermed gjøre programmet avhengig av denne GTK-versjonen.</p>"
+  nl: "<p>Mousepad beoogt een makkelijke en snelle tekstbewerker te zijn. Ons doel is een tekstbewerker voor het snel bewerken van teksten, niet een instrument voor ontwikkelaars noch een tekstbewerker met veel invoegsels.</p><p>Aan de andere kant proberen we om de nieuwste GTK-functies te gebruiken, wat betekent dat als GTK iets toevoegt in een belangrijke nieuwe versie dat nuttig is voor de tekstbewerker, we waarschijnlijk de GTK-afhankelijkheid zullen verhogen en deze nieuwe functie in Mousepad zullen integreren.</p>"
+  oc: "<p>Mousepad a per tòca d'èsser un editor simple d'utilizar e rapid. Nòstre objectiu es un editor per modificar rapidament los fichièrs de tèxte, pas un environament de desvolopament o un editor amb una brava molonada d'extensions.</p><p>D'autre latz, ensajam d'utilizar las darrièras foncionalitats GTK disponiblas, çò que significa que se GTK apond quicòm de nòu dins una version màger qu'es util per l'editor, probablament aumentarem la dependéncia GTK e integrarem aquesta foncionalitat novèla dins Mousepad.</p>"
+  pl: "<p>Mousepad ma być łatwym w użyciu i szybkim edytorem. Naszym celem jest edytor do szybkiej edycji plików tekstowych, a nie środowisko programistyczne lub edytor z dużą liczbą wtyczek.</p><p>Z drugiej strony staramy się korzystać z najnowszych dostępnych funkcji GTK, co oznacza, że jeśli GTK doda coś nowego w głównym wydaniu, co będzie użyteczne dla edytora, prawdopodobnie podniesiemy zależność GTK i zintegrujemy tę nową funkcję z programem Mousepad.</p>"
+  pt: "<p>O Mousepad pretende ser um editor rápido e fácil de usar. O nosso objetivo é um editor para editar rapidamente ficheiros de texto, não um ambiente de desenvolvimento ou um editor com um monte de plugins.</p><p>Por outro lado, tentamos utilizar as últimas funcionalidades GTK disponíveis, o que significa que se o GTK acrescentar algo novo num grande lançamento que seja útil para o editor, é provável que saltemos a dependência GTK e integremos esta nova funcionalidade no Mousepad.</p>"
+  pt-BR: "<p>O Mousepad pretende ser um editor rápido e fácil de usar. Nosso objetivo é um editor para edição rápida de arquivos de texto, não um ambiente de desenvolvimento ou um editor com um monte de plugins.</p><p>Por outro lado, tentamos usar os recursos mais recentes do GTK disponíveis, o que significa que se o GTK adicionar algo novo em uma versão principal que seja útil para o editor, provavelmente eliminaremos a dependência do GTK e integraremos esse novo recurso no Mousepad.</p>"
+  ro: "<p>Mousepad își propune să fie un editor ușor de utilizat și rapid. Obiectivul nostru este un editor pentru editarea rapidă a fișierelor text, nu un mediu de dezvoltare sau un editor cu o mulțime de module suplimentare.</p><p>Pe de altă parte, încercăm să folosim cele mai recente caracteristici GTK disponibile, ceea ce înseamnă că, dacă GTK adaugă ceva nou într-o versiune majoră care este util pentru editor, probabil că vom modifica dependența GTK și vom integra această nouă caracteristică în Mousepad.</p>"
+  ru: "<p>Mousepad старается быть простым в использовании и быстрым редактором. Наша цель — это редактор для быстрой правки текстовых файлов, а не среда разработки или редактор с целой кучей плагинов.</p><p>С другой стороны, мы стараемся использовать последние доступные возможности GTK. Это значит, что если GTK добавляет в основной выпуск какую-либо новую функцию, которая полезна для редактора, мы, скорее всего, обновим зависимость GTK и интегрируем эту новую функцию в Mousepad.</p>"
+  sk: "<p>Mousepad si kladie za cieľ byť jednoducho použiteľný a rýchly editor. Našim cieľom je editor na rýchle úpravy textových súborov, nie vývojové prostredie ani editor s veľkým počtom zásuvných modulov.</p><p>Na druhej strane sa pokúšame použiť najnovšie dostupné fičúry GTK, čo znamená, že keď GTK v hlavnom vydaní pridá niečo nové, čo je užitočné pre editor, dosť pravdepodobne zmeníme závislosť GTK a túto novú fičúru v Mousepad integrujeme.</p>"
+  sl: "<p>Mousepad je enostaven in hiter urejevalnik. Namenjen je hitremu urejanju tekstov, ne pa tudi kot razvojno okolje ali nadomestek za z dodatki bogat urejevalnik.</p><p>Po drugi strani skušamo uporabljati zadnje funkcionalnosti, ki jih prinaša Gtk, kar pomeni, da kadar Gtk nekaj doda v glavni izdaji in je to uporabno za naš urejevalnik, bomo verjetno zavrgli odvisnost od GTK in to integrirali neposredno v Mousepad.</p>"
+  sq: "<p>Mousepad-i synon të jetë një përpunuesi i lehtë për t’u përdorur dhe i shpejtë. Objektivi ynë është një përpunues për përpunim të shpejtë kartelash tekst, jo një mjedis zhvillimi apo një përpunues me një thes të stërmadh me shtojca.</p><p>Nga ana tjetër, përpiqemi të përdorim veçoritë më të reja GTK, që do të thotë se, kur GTK-ja shton diçka të re në një hedhje të rëndësishme në qarkullim, e cila është e dobishme për përpunuesin, ka shumë gjasa të përditësojmë varësinë përkatëse GTK dhe ta integrojmë këtë veçori të re në Mousepad.</p>"
+  sr-Cyrl: "<p>Мишоловка стреми да буде уређивач писања лак за употребу. Наш циљ је уредник за брзо уређивање писаних докумената, а не развојно окружење или уређивач са мноштвом прикључака.</p><p>Ипак, покушавамо да користимо најновије доступне могућности ГТК+-а, што значи ако ГТК дода нешто ново у главном издању што је корисно за уредника писања, ми ћемо то вероватно банути у ГТК-ову зависност и укључити ту нову могућност у Мишоловку.</p>"
+  sv: "<p>Mousepad försöker var en lättanvänd och snabb editor. Vår ambition är en editor för snabb redigering av textfiler, inte en utvecklingsmiljö eller en editor med stora mängder insticksprogram.</p><p>Å andra sidan försöker vi använda de senaste Gtk-funktionerna tillgängliga, vilket innebär att om Gtk lägger till något nytt i en stor utgåva som vi kan använda till editorn så kommer vi sannolikt ändra beroendet och integrera den nya funktionen i Mousepad.</p>"
+  th: "<p>Mousepad มุ่งหมายให้เป็นเครื่องมือแก้ไขข้อความที่สะดวกรวดเร็ว โดยมีเป้าหมายที่การแก้ไขแฟ้มข้อความอย่างเร็ว ไม่ใช่เป็นสภาพแวดล้อมสำหรับพัฒนาโปรแกรมหรือมีปลั๊กอินรุงรัง</p><p>ในทางกลับกันเราพยายามใช้คุณสมบัติ GTK ล่าสุดที่มีอยู่ซึ่งหมายความว่าหาก GTK เพิ่มสิ่งใหม่ ๆ ในรุ่นสำคัญที่มีประโยชน์สำหรับตัวแก้ไข เราจะรวมดีเพนเดนซี GTK และผสมผสานคุณสมบัติใหม่ใน Mousepad</p>"
+  tr: "<p>Mousepad, kullanımı kolay ve hızlı düzenleyici olmayı amaçlar. Hedefimiz geliştirme ortamı sunmak veya epey büyük ve sayıca çok eklentili düzenleyici olmaktansa metin dosyalarını hızlıca düzenlemektir.</p><p>Bunun yanında son GTK yeniliklerini kullanmaya çalışıyoruz; yani, GTK büyük güncellemelerle bizim için de yararlı yenilik eklerse, bu yeni özellikleri Mousepad'e eklemek için GTK gereksinim sürümünü artırabiliriz.</p>"
+  ug: "<p>Mousepad ئىشلىتىش ئاسان ۋە تېز تەھرىرلەشنى نىشانلايدۇ. نىشانىمىز تېكىست ھۆججەتنى تېز تەھرىرلەيدىغان تەھرىرلىگۈچ، ئىجادىيەت مۇھىتى ياكى نۇرغۇن قىستۇرمىسى بار تەھرىرلىگۈچ ئەمەس.</p><p>يەنە بىر تەرەپتىن ئەڭ يېڭى GTK ئىقتىدارىنى ئىشلىتىشنى سىناۋاتىمىز، ئەگەر GTK ئاساسىي نەشرىگە تەھرىرلىگۈچكە پايدىلىق ئىقتىدار قوشقان بولسا، GTK نىڭ تايىنىشچانلىقىنى بۆسۈپ ئۆتۈپ ئۇ يېڭى ئىقتىدارنى Mousepad كە توپلاشتۇرىمىز.</p>"
+  uk: "<p>Mousepad має на меті бути простим у користуванні та швидким редактором. Наша ціль — редактор для швидкого редагування текстових файлів, а не середовище розробки чи редактор із величезною купою плагінів.</p><p>З іншого боку, ми намагаємося використовувати найновіші доступні функції GTK, а це означає, що якщо GTK додає щось нове в великому випуску, корисне для редактора, ми, швидше за все, розширимо залежність GTK і інтегруємо цю нову функцію в Mousepad.</p>"
+  vi: "<p>Mousepad hướng tới việc trở thành một trình soạn thảo dễ dùng và nhanh. Mục tiêu là một trình soạn thảo để chỉnh sửa nhanh tệp văn bản, không phải môi trường phát triển hay trình soạn thảo với hàng loạt phần bổ sung.</p><p>Mặt khác, chúng tôi cố gắng dùng các tính năng GTK mới nhất có sẵn, nghĩa là nếu GTK thêm tính năng mới hữu ích trong bản phát hành lớn, chúng tôi có thể sẽ nâng yêu cầu GTK và tích hợp tính năng mới đó vào Mousepad.</p>"
+  zh-Hans-CN: "<p>Mousepad 旨在成为易用和快速的编辑器。 我们的目标是用于快捷编辑文本文件的编辑器，而不是用于开发环境或具有大量插件的编辑器。</p><p>另一方面，我们尝试使用可用的最新 GTK 功能，这意味着，如果 GTK 在主要版本中添加了对编辑器有用的新功能，我们可能会突破 GTK 依赖性并将此新功能集成到 Mousepad 中。</p>"
+  zh-Hant-TW: "<p>Mousepad 致力於成為易用且快速的編輯器。我們的目標是可以快速編輯文字檔的編輯器，不是開發環境或有大量外掛程式的編輯器。</p><p>另一方面，我們試著使用最新的 GTK 功能，這代表了如果 GTK 在新的主要版本中加入了某些可能對編輯器有用的新東西，我們可能會破壞 GTK 的依賴關係來將此功能整合到 Mousepad 中。</p>"
+ProjectLicense: "GPL-2.0+"
+DeveloperName:
+  C: "The Mousepad developers"
+  ar: "مطورو ماوس باد"
+  bg: "Разработчиците на Mousepad"
+  ca: "Els desenvolupadors del Mousepad"
+  cs: "Vývojáři Mousepadu"
+  da: "Mousepad's udviklere"
+  de: "Die Mousepad-Entwickler"
+  el: "Οι προγραμματιστές του Mousepad"
+  en-GB: "The Mousepad developers"
+  es: "Los desarrolladores de Mousepad"
+  et: "Mousepadi arendajad"
+  eu: "Mousepad-en garatzaileak"
+  fi: "Mousepad-kehittäjät"
+  fr: "Les développeurs de Mousepad"
+  gl: "As persoas desenvolvedoras do Mousepad"
+  he: "המפתחים של Mousepad"
+  hu: "az érintőpad fejlesztői"
+  id: "Pengembang Mousepad"
+  it: "Gli sviluppatori di Mousepad"
+  ja: "Mousepad 開発者"
+  kk-Cyrl: "Mousepad әзірлеушілері"
+  ko: "마우스패드 개발 팀"
+  la: "Grex programmātōrum Mousepad"
+  lo: "ນັກພັດທະນາ Mousepad"
+  lt: "Mousepad kūrėjai"
+  lv: "Mousepad izstrādātāji"
+  nb: "Mousepad-utviklerne"
+  nl: "De ontwikkelaars van Mousepad"
+  oc: "Los desvolopaires de Mousepad"
+  pl: "Twórcy programu Mousepad"
+  pt: "Os criadores do Mousepad"
+  pt-BR: "Os desenvolvedores do Mousepad"
+  ro: "Dezvoltatorii de Mousepad"
+  ru: "Разработчики Mousepad"
+  sk: "Vývojári Mousepad"
+  sl: "Mousepad razvijalci"
+  sq: "Zhvilluesit e Mousepad-it"
+  sr-Cyrl: "Програмери Мишоловке"
+  sv: "Mousepad utvecklarna"
+  th: "ทีมผู้พัฒนา Mousepad"
+  tr: "Mousepad geliştiricileri"
+  ug: "‫Mousepad ئىجادكارلىرى"
+  uk: "Розробники Mousepad"
+  vi: "Nhóm phát triển Mousepad"
+  zh-Hans-CN: "Mousepad 开发者"
+  zh-Hant-TW: "Mousepad 開發者"
+Url:
+  homepage: "https://xfce.org"
+  bugtracker: "https://gitlab.xfce.org/apps/mousepad"
+  help: "https://docs.xfce.org/apps/mousepad/start"
+  donation: "https://opencollective.com/xfce/donate"
+  translate: "https://docs.xfce.org/contribute/translate/start"
+  vcs-browser: "https://gitlab.xfce.org/apps/mousepad"
+Icon:
+  cached:
+    - name: "org.xfce.mousepad.png"
+      width: 48
+      height: 48
+    - name: "org.xfce.mousepad.png"
+      width: 64
+      height: 64
+    - name: "org.xfce.mousepad.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "mousepad/icons/48x48/org.xfce.mousepad.png"
+      width: 48
+      height: 48
+    - url: "mousepad/icons/64x64/org.xfce.mousepad.png"
+      width: 64
+      height: 64
+    - url: "mousepad/icons/128x128/org.xfce.mousepad.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "org.xfce.mousepad.desktop"
+Provides:
+  binaries:
+    - "mousepad"
+Releases:
+  - version: "0.7.1"
+    type: stable
+    unix-timestamp: 1797897600
+  - version: "0.7.0"
+    type: stable
+    unix-timestamp: 1772409600
+  - version: "0.6.5"
+    type: stable
+    unix-timestamp: 1743379200
+  - version: "0.6.4"
+    type: stable
+    unix-timestamp: 1742860800
+  - version: "0.6.3"
+    type: stable
+    unix-timestamp: 1729468800
+  - version: "0.6.2"
+    type: stable
+    unix-timestamp: 1707091200
+  - version: "0.6.1"
+    type: stable
+    unix-timestamp: 1683936000
+  - version: "0.6.0"
+    type: stable
+    unix-timestamp: 1675900800
+  - version: "0.5.10"
+    type: stable
+    unix-timestamp: 1657324800
+  - version: "0.5.9"
+    type: stable
+    unix-timestamp: 1648771200
+  - version: "0.5.8"
+    type: stable
+    unix-timestamp: 1637884800
+  - version: "0.5.7"
+    type: stable
+    unix-timestamp: 1632355200
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.xfce.Parole"
+Package: "parole"
+Name:
+  C: "Parole"
+  bg: "Parole"
+  ca: "Parole"
+  cs: "Parole"
+  da: "Parole"
+  de: "Parole"
+  el: "Parole"
+  en-GB: "Parole"
+  es: "Parole"
+  et: "Parole"
+  eu: "Parole"
+  fi: "Parole"
+  fr: "Parole"
+  gl: "Parole"
+  he: "Parole"
+  hr: "Parole"
+  it: "Parole"
+  ja: "Parole"
+  ka: "Parole"
+  kk-Cyrl: "Parole"
+  ko: "빠롤"
+  lo: "Parole"
+  lt: "Parole"
+  lv: "Parole"
+  nb: "Parole"
+  nl: "Parole"
+  oc: "Parole"
+  pl: "Parole"
+  pt: "Parole"
+  pt-BR: "Parole"
+  ro: "Parole"
+  ru: "Parole"
+  sk: "Parole"
+  sl: "Parole"
+  sq: "Parole"
+  sr-Cyrl: "Часноречац"
+  sv: "Parole"
+  th: "Parole"
+  tr: "Parole"
+  ug: "Parole"
+  uk: "Parole"
+  vi: "Parole"
+  zh-Hans-CN: "Parole"
+  zh-Hant-TW: "Parole"
+Summary:
+  C: "Modern and simple media player"
+  bg: "Модерен и опростен мултимедиен плеър"
+  ca: "Reproductor multimèdia modern i senzill"
+  cs: "Moderní a jednoduchý přehrávač médií"
+  da: "Moderne og enkel medieafspiller"
+  de: "Moderner und einfacher Media Player"
+  el: "Σύγχρονη και απλή εφαρμογή αναπαραγωγής πολυμέσων"
+  en-GB: "Modern and simple media player"
+  es: "Reproductor multimedia moderno y sencillo"
+  et: "Moodne ja lihtne meediamängija"
+  eu: "Multimedia erreproduzigailu moderno eta sinplea"
+  fi: "Nykyaikainen ja yksinkertainen mediasoitin"
+  fr: "Lecteur multimédia moderne et simple"
+  gl: "Reprodutor multimedia moderno e sinxelo"
+  he: "נגן מדיה פשוט ומודרני"
+  hr: "Moderan i jednostavan izvođač medija"
+  it: "Lettore musicale moderno e semplice"
+  ja: "モダンでシンプルなメディアプレーヤー"
+  ka: "სუფთა, მარტივი და თანამედროვე მედიადამკვრელი"
+  kk-Cyrl: "Заманауи және қарапайым медиа плеер"
+  ko: "단순한 최신 미디어 재생 프로그램"
+  lo: "ຕົວຫຼິ້ນມີເດຍທີ່ທັນສະໄໝ ແລະ ລຽບງ່າຍ"
+  lt: "Šiuolaikinė ir paprasta medijos leistuvė"
+  lv: "Moderns un vienkāršs multivides atskaņotājs"
+  nb: "Moderne og enkel mediespiller"
+  nl: "Eigentijdse en eenvoudige mediaspeler"
+  oc: "Lector multimèdia modèrne e simple"
+  pl: "Nowoczesny i prosty odtwarzacz multimedialny"
+  pt: "Reprodutor multimédia moderno e simples"
+  pt-BR: "Reprodutor multimídia moderno e simples"
+  ro: "Reproducător multimedia simplu și modern"
+  ru: "Современный и простой медиапроигрыватель"
+  sk: "Moderný a jednoduchý prehrávač médií"
+  sl: "Sodoben in preprost predvajalnik vsebin"
+  sq: "Lojtës modern dhe i thjeshtë mediash"
+  sr-Cyrl: "Савремен и једноставан извођач снимака"
+  sv: "Modern och simpel mediaspelare"
+  th: "โปรแกรมเล่นสื่อที่ทันสมัยและเรียบง่าย"
+  tr: "Modern ve basit medya oynatıcısı"
+  ug: "زامانىۋى ۋە ئاددىي ۋاسىتە قويغۇچ"
+  uk: "Сучасний і простий медіапрогравач"
+  vi: "Trình phát media hiện đại và đơn giản"
+  zh-Hans-CN: "现代且简约的媒体播放器"
+  zh-Hant-TW: "現代且簡潔的媒體播放程式"
+Description:
+  C: "<p>Parole is a modern simple media player based on the GStreamer framework and written to fit well in the Xfce desktop. It is designed with simplicity, speed and resource usage in mind.</p><p>Parole features playback of local media files, including video with subtitles support, Audio CDs, DVDs, and live streams. Parole is also extensible via plugins.</p>"
+  ast: "<p>Parole ye un reproductor multimedia simple que ta basáu nel framework GStreamer y escritu pa encaxar bien nel escritoriu Xfce. Ta diseñáu cola simplicidá, velocidá y l'usu de recursos na mente</p><p>Parole tien como carauterística la reproducción de ficheros multimedia, incluyendo videu con sofitu de sotítulos, CDs, DVD y tresmisiones d'audiu en direuto. Parole ye tamién estensible pente medies de complementos</p>"
+  be-Cyrl: "<p>Parole — просты сучасны медыяпрайгравальнік, заснаваны на GStreamer і створаны для працоўнага асяроддзя Xfce. Распрацаваны з мэтай быць простым, хуткім і лёгкаважным.</p><p>Parole можа прайграваць лакальныя файлы, ўключаючы відэа з субцітрамі, аўдыя-CD, DVD і струменевае відэа. Магчымасці Parole можна пашырыць убудовамі.</p>"
+  bg: "<p>Parole е съвременен и опростен мултимедиен плеър, базиран на GStreamer и създаден да се интегрира добре в работната среда Xfce. Той е проектиран за простота, бързина и интелигентно използване на ресурсите.</p><p>Parole включва функции за възпроизвеждане на локални медийни файлове, включително видео със поддръжка на субтитри, аудио CD-та, DVD-та, както и предавания на живо. Възможностите на Parole могат да бъдат разширени чрез добавки.</p>"
+  ca: "<p>Parole és un reproductor de mitjans audiovisuals simple i modern que està basat amb el marc de treball de GStreamer i que està escrit per encaixar bé a l'escriptori Xfce. S'ha dissenyat tenint en compte la simplicitat, la velocitat i l'ús dels recursos.</p><p>Parole compta amb la reproducció de fitxers locals de mitjans audiovisuals, incloent-hi vídeo amb subtítols, CD d'àudio, DVD i transmissions en viu. Parole també es pot ampliar a través de connectors.</p>"
+  cs: "<p>Parole je moderní přehrávač médií založený na frameworku GStreamer a je napsaný přímo pro prostředí Xfce. Je navržen s důrazem na jednoduchost, rychlost a využití zdrojů.</p><p>Parole nabízí přehrávání lokálních mediálních souborů, včetně videa s podporou titulků, zvukových disků CD, DVD a streamů. Parole je také rozšiřitelný pomocí zásuvných modulů.</p>"
+  da: "<p>Parole er en simpel, moderne medieafspiller baseret på rammeværktøjet GStreamer. Det er skrevet til at passe godt sammen med Xfce-skrivebordet. Det er designet med fokus på at være enkelt, hurtigt og anvende få ressourcer.</p><p>Parole byder på afspilning af lokale mediefiler, inklusive videoer med understøttelse af undertekster, lyd-cd'er, dvd'er og livestrømme. Parole kan også udvides med plugins.</p>"
+  de: "<p>Parole ist ein moderner, einfacher Medienspieler, welcher auf dem GStreamer-Framework basiert und geschrieben wurde um sich gut in den Xfce-Schreibtisch einzupassen. Er wurde mit Bedacht auf Einfachheit, Geschwindigkeit und Ressourcen entworfen.</p><p>Parole unterstützt die Wiedergabe lokaler Mediendateien, einschließlich Filmen mit Untertiteln, Audio-CDs, DVDs und Direktübertragungen. Parole kann zudem durch Erweiterungen erweitert werden.</p>"
+  el: "<p>To Parole είναι μια απλή και σύγχρονη εφαρμογή αναπαραγωγής πολυμέσων βασισμένη στο Gstreamer και γραμμένη κατάλληλα για το περιβάλλον εργασίας Xfce. Σχεδιάστηκε με σκοπό την απλότητα, τη ταχύτητα και τη χρήση πόρων.</p><p>Το Parole δίνει τη δυνατότητα αναπαραγωγής τοπικών αρχείων πολυμέσων όπως βίντεο με υπότιτλους, μουσικά CDs και DVDs καθώς και διαδικτυακές ροές. Επίσης είναι επεκτάσιμο μέσω πρόσθετων.</p>"
+  en-AU: "<p>Parole is a modern simple media player based on the GStreamer framework and written to fit well in the Xfce desktop. It is designed with simplicity, speed and resource usage in mind.</p><p>Parole features playback of local media files, including video with subtitles support, Audio CDs, DVDs, and live streams. Parole is also extensible via plugins.</p>"
+  en-GB: "<p>Parole is a modern simple media player based on the GStreamer framework and written to fit well in the Xfce desktop. It is designed with simplicity, speed and resource usage in mind.</p><p>Parole features playback of local media files, including video with subtitles support, Audio CDs, DVDs, and live streams. Parole is also extensible via plugins.</p>"
+  es: "<p>Parole es un moderno y sencillo reproductor multimedia basado en el motor GStreamer y escrito para encajar bien en el escritorio Xfce. Está diseñado teniendo en cuenta la simplicidad, la velocidad y el uso reducido de recursos.</p><p>Parole permite la reproducción de archivos multimedia locales, incluyendo vídeo con subtítulos, CD de audio, DVD y transmisiones en directo. Parole también es ampliable a través de complementos.</p>"
+  et: "<p>Parole on tänapäevane ja lihtne meediamängija, mis kasutab GStreamer'i multimeedia raamistikku ning on mõeldud ideaalselt sobima kasutamiseks Xfce töölauakeskkonnas. Parole on loodud arvestades lihtsust, kiirust ja ressursikasutust.</p><p>Parole oskab esitada kohalikke meediafaile, sealhulgas videofaile koos subtiitritega, samuti Heli-CD'sid, DVD'sid ja voogedastust võrgust. Parole on ka laiendatav pistikprogrammide abil.</p>"
+  eu: "<p>Parole media erreproduzigailu moderno eta sinple bat da, GStreamer lan-inguruan oinarritua eta Xfce mahaiganean ondo ahokatzeko idatzia. Sinpletasuna, abiadura eta baliabideen erabilera aintzat hartuz diseinatu da.</p><p>Parolek media fitxategi lokalak erreproduzitu ditzake, baita bideoak azpitituluekin, audio CDak, DVDak, eta zuzeneko jarioak ere. Paroleren ezaugarriak pluginen bidez luzatu daitezke.</p>"
+  fi: "<p>Parole on moderni ja yksinkertainen mediasoitin, joka perustuu GStreameriin ja joka sopii hyvin yhteen Xfce-työpöytäympäristön kanssa. Se on suunniteltu pitäen yksinkertaisuus, nopeus ja resurssien käyttö mielessä.</p><p>Parole tukee paikallisten tiedostojen (mukaan lukien tekstitettyjen videoiden), ääni- ja DVD-levyjen toistamista sekä suoratoistoa. Lisäksi se on laajennettavissa lisäosin.</p>"
+  fr: "<p>Parole est un lecteur multimédia moderne, simple, basé sur le moteur GStreamer et écrit pour s’intégrer agréablement au bureau Xfce. Il a été conçu pour être facile d’utilisation, rapide et peu gourmand en ressources.</p><p>Parole permet de lire les fichiers multimédias locaux, incluant les vidéos avec sous-titres, les CD audio, les DVD et les flux en direct. Parole est également extensible par des greffons.</p>"
+  gl: "<p>Parole é un reprodutor multimedia simple baseado na infraestrutura GStreamer escrito para axustarse ben ao escritorio Xfce. Está deseñado tendo na mente a simplicidade, a velocidade e uso dos recursos.</p><p>O Parole reproduce os ficheiros multimedia locais, incluído o vídeo con compatibilidade para subtítulos, CDs de son, DVDs e transmisións en directo. O parole tamén é extensíbel a través de complementos.</p>"
+  he: "<p>‏Parole הינו נגן מדיה פשוט המבוסס על מערכת GStreamer וחובר כדי להיות תואם באופן מיטבי בתוך שולחן העבודה Xfce. נגן זה תוכנן תוך הקפדה על פשטות, מהירות וניצול משאבים.</p><p>‏Parole טומן בחובו ניגון של קבצי מדיה מקומיים, כולל וידאו עם תמיכה בכתוביות, תקליטורי שמע CD, DVD, וזרמים חיים. Parole הינו בר הרחבה דרך תוספים.</p>"
+  hr: "<p>Parole je moderan i jednostavan svirač medije zasnovan na GStreamer frameworku i napisan tako da se dobro uklapa u Xfce radno okruženje. Jednostavnost, brzina i mala upotreba resursa su principi pri dizajnu ove aplikacije.</p><p>Parole pruža mogućnost izvođenja lokalnih datoteka uključujući video s podrškom za podnapise, Audio CDa, DVDa te izvođenje strajanja uživo. Parole je također moguće proširiti dodatcima.</p>"
+  hu: "<p>A Parole egy modern, egyszerű médialejátszó a GStreamer keretrendszer alapján, és arra íródott, hogy jól illeszkedjen az Xfce asztalba. Az egyszerűség, sebesség és erőforrás-használatot szem előtt tartva lett tervezve.</p><p>A Parole a helyi médiafájlok (felirat támogatással rendelkező videókat is beleértve), zenei CD-k, DVD-k és élő adatfolyamok lejátszására is képes. A Parole bővítményekkel is kiterjeszthető.</p>"
+  hy-AM: "<p>Parole֊ն ժամանակակից պարզ նուագարկիչ է, որը հիմնուած է GStreamer framework ֊ի վրայ եւ գրուած է հարմարացնելու Xfce աշխատասեղանը։ Այն ձեւաւորուած է պարզ, արագ եւ միջոցների աւգտագործման համար։</p><p>Parole֊ի տեղային մեդիայ նիշերի իւրահատուկ նուագարկում, ներառելով տեսանիւթերը ենթագրի ապահովումով, Audio CD֊ներ, DVD֊ներ, եւ ուղիղ եթեր։ Parole֊ն արդենընդլայնուած է ներդրաւների միջոցով։</p>"
+  hye: "<p>Parole֊ն ժամանակակից պարզ նուագարկիչ է, որը հիմնուած է GStreamer framework ֊ի վրայ եւ գրուած է հարմարացնելու Xfce աշխատասեղանը։ Այն ձեւաւորուած է պարզ, արագ եւ միջոցների աւգտագործման համար։</p><p>Parole֊ի տեղային մեդիայ նիշերի իւրահատուկ նուագարկում, ներառելով տեսանիւթերը ենթագրի ապահովումով, Audio CD֊ներ, DVD֊ներ, եւ ուղիղ եթեր։ Parole֊ն արդենընդլայնուած է ներդրաւների միջոցով։</p>"
+  id: "<p>Parole adalah pemutar media sederhana modern berdasarkan kerangka kerja GStreamer dan ditulis agar sesuai dengan baik di desktop Xfce. Hal ini dirancang dengan kesederhanaan, kecepatan dan penggunaan sumber daya.</p><p>Parole menampilkan pemutaran berkas media lokal, termasuk video dengan dukungan teks, Audio CD, DVD, dan siaran langsung. Parole juga bisa diperluas melalui pengaya.</p>"
+  ie: "<p>Parole es un modern, simplic reproductor de medies que usa li infrastructura GStreamer e que acorda al ambientie Xfce. It esset designat con cuida por simplicitá, velocitá e sparniada de ressurses.</p><p>Parole supporta reproduction de files de medie local, includente videos con subtitules, audio-CDs, DVDs e fluvies in li internet. Parole es anc extensibil per plugines.</p>"
+  is: "<p>Parole er einfaldur nútímalegur margmiðlunarspilari byggður á GStreamer kerfinu, sem er skrifaður til að passa vel inn í Xfce skjáborðsumhverfið. Hann er hannaður með einfaldleika, hraða og afköst í huga.</p><p>Parole sér um afspilun margmiðlunarskráa á tölvunni, þar með talin myndskeið með stuðningi við skjátexta, CD-hljómdiskar, DVD-mynddiskar og netstreymi. Hægt er að útvíkka virkni Parole með viðbótum.</p>"
+  it: "<p>Parole è un riproduttore di file multimediali semplice e moderno basato su GStreamer, scritto per l'ambiente Xfce. È progettato per essere semplice, veloce e leggero.</p><p>Parole è in grado di riprodurre file multimediali locali, compresi i video sottotitolati, CD audio, DVD, e flussi live. Parole è inoltre estensibile attraverso i componenti aggiuntivi.</p>"
+  ja: "<p>Parole は Xfce デスクトップと調和するよう開発された GStreamer フレームワークベースのシンプルなメディアプレイヤーです。シンプルで、軽快で、リソースの消費に考慮して設計されています。</p><p>Parole は字幕をサポートする動画を含むローカルメディアファイル、音楽 CD、DVD、およびライブストリームの再生を行えます。また、プラグインによって拡張可能です。</p>"
+  ka: "<p>Parole წარმოადგენს თანამედროვე და მარტივ მედიადამკვრელს, რომელიც იყენებს GStreamer-ის ბიბლიოთეკებს და დაწერილია Xfce-ისთვის. მისი მიზანია იყოს მარტივი, ჩქარი და ხარჯოს რაც შეიძლება ნაკლები რესურსი.</p><p>Parole-ს შეუძლია დაუკრას ლოკალური მედიაფაილები, სუბტიტრების მქონე ვიდეოების, აუდიო CD-ების, DVD-ების და ცოცხლი ნაკადების ჩათვლით. ის ასევე გაფართოებადია დამატებების საშუალებით.</p>"
+  kk-Cyrl: "<p>Parole — GStreamer негізінде Xfce жұмыс үстелі ортасына арнап жасалған заманауи әрі қарапайым медиа плеер. Оны әзірлеу кезінде қолдану ыңғайлылығына, жылдамдыққа және ресурстарды үнемдеуге баса назар аударылды.</p><p>Parole жергілікті медиафайлдарды, соның ішінде субтитрлері бар видеоларды, аудио CD және DVD дискілерін, сондай-ақ тікелей ағындарды ойнатады. Parole мүмкіндіктерін плагиндер арқылы кеңейтуге болады.</p>"
+  ko: "<p>빠롤은 지스트리머 프레임워크를 기반으로 한 간단한 최신 미디어 플레이어이며, Xfce 데스크톱에 적합하게 작성했습니다. 단순함, 속도, 자원 활용을 염두에 두고 설계했습니다.</p><p>빠롤은 자막과 더불어 동영상과 같은 로컬 미디어 파일, 오디오 CD, DVD, 라이브 스트림을 재생합니다. 플러그인을 통해 기능을 확장할 수 있습니다.</p>"
+  lo: "<p>Parole ແມ່ນຕົວຫຼິ້ນມີເດຍທີ່ທັນສະໄໝ ແລະ ລຽບງ່າຍ ໂດຍອີງໃສ່ໂຄງຮ່າງ GStreamer ແລະ ຂຽນຂຶ້ນເພື່ອໃຫ້ເໝາະສົມກັບເດັສທັອບ Xfce. ມັນຖືກອອກແບບໂດຍຄຳນຶງເຖິງຄວາມລຽບງ່າຍ, ຄວາມໄວ ແລະ ການໃຊ້ຊັບພະຍາກອນ.</p><p>Parole ມີຄຸນສົມບັດໃນການຫຼິ້ນໄຟລ໌ມີເດຍພາຍໃນເຄື່ອງ, ລວມທັງວິດີໂອທີ່ຮອງຮັບຄຳບັນຍາຍ, Audio CD, DVD ແລະ ການຖ່າຍທອດສົດ. Parole ຍັງສາມາດຂະຫຍາຍຄວາມສາມາດໄດ້ຜ່ານປລັກອິນ.</p>"
+  lt: "<p>Parole yra šiuolaikinė paprasta medijos leistuvė, pagrįsta GStreamer karkasu ir sukurta taip, kad pritaptų prie Xfce darbalaukio. Ji sukurta, turint omenyje paprastumą, greitį ir išteklių naudojimą.</p><p>Parole gali atkurti vietinius medijos failus, įskaitant vaizdo įrašus su subtitrų palaikymu, garso įrašus, CD, DVD, bei tiesioginius srautinius siuntimus. Parole taip pat yra išplečiama per įskiepius.</p>"
+  lv: "<p>Parole ir moderns, vienkāršs multivides atskaņotājs, kas balstīts uz GStreamer ietvaru un veidots tā, lai labi iederētos Xfce darbvirsmā. Tas izstrādāts, domājot par vienkāršību, ātrumu un resursu lietojumu.</p><p>Parole atskaņo lokālās multivides datnes, tostarp video ar subtitriem, audio CD, DVD un tiešraides straumes. Parole var paplašināt ar spraudņiem.</p>"
+  ms: "<p>Parole adalah pemain media ringkas yang modern berasaskan pada bingkai kerja GStreamer dan ditulis untuk disesuaikan dengan desktop Xfce. Ia direka berdasarkan keringkasan, kelajuan dan penggunaan sumber yang efisyen.</p><p>Parole fiturkan main balik fail media setempat, termasuklah video dengan sokongan sarikata, CD Audio, DVD, dan strim langsung. Parole juga boleh ditambah baik melalui pemalam.</p>"
+  nb: "<p>Parole er en moderne, enkel mediaspiller basert på GStreamer-rammeverket og skrevet for å passe godt inn i Xfce-skrivebordet. Det er tuftet på enkelhet, fart og ressursbruk.</p><p>Parole har avspilling av lokale mediafiler, inkludert videoer med undertitller, lyd-CD-er, DVD-er, og live-strømmer. Parole er også utvidbart via programtillegg.</p>"
+  nl: "<p>Parole is een moderne eenvoudige mediaspeler, gebaseerd op GStreamer en gemaakt om goed te passen in de Xfce-werkomgeving. Hij is ontworpen met het oog op eenvoud, snelheid en laag systeemkrachtgebruik.</p><p>Parole heeft de volgende functies: afspelen van lokale mediabestanden, inclusief video met ondersteuning voor ondertiteling, geluids-CD's, DVD's en rechtstreekse uitzendingen. Parole kan ook worden uitgebreid met invoegsels.</p>"
+  oc: "<p>Parole es un lector multimèdia simple e modèrne basat sul quadre logicial GStreamer e escrich per s'integrar plan dins lo burèu Xfce. Es concebut en tenent compte de la simplicitat, de la velocitat e de l'utilizacion de las ressorsas.</p><p>Parole permet la lectura de fichièrs multimèdia locals, inclutz la vidèo amb la presa en carga dels sostítols, los CD àudio, los DVD e los fluxes en dirècte. Parole es tanben extensible via de plugins.</p>"
+  pl: "<p>Parole jest nowoczesnym i prostym odtwarzaczem mediów opartym o szkielet GStreamer i napisanym, aby jak najlepiej pasować do pulpitu Xfce. Jest zaprojektowany z myślą o prostocie, szybkości i niskim zużyciu zasobów systemu.</p><p>Parole zapewnia odtwarzanie lokalnych plików mediów, wliczając w to pliki filmowe z napisami, dźwiękowe płyty CD, płyty DVD, oraz strumienie na żywo. Parole może być także rozbudowywany w oparciu o wtyczki.</p>"
+  pt: "<p>O Parole é um simples e moderno leitor de multimédia baseado na plataforma GStreamer e escrito para integrar-se bem no ambiente de trabalho Xfce. É desenhado tendo em mente, a simplicidade, velocidade e uso de recursos.</p><p>Com o Parole, consegue reproduzir ficheiros locais, incluindo vídeos com suporte a legendas, CDs áudio, DVDs e emissões web. O Parole também pode ser expandido através dos plugins.</p>"
+  pt-BR: "<p>Parole é um reprodutor de mídia simples e moderno, baseado no framework GStreamer e escrito para se encaixar bem no desktop Xfce. Ele foi projetado com simplicidade, velocidade e uso de recursos em mente.</p><p>O Parole apresenta a reprodução de arquivos de mídia locais, incluindo vídeo com suporte a legendas, CDs de áudio, DVDs e transmissões ao vivo. Também é extensível via plugins.</p>"
+  ro: "<p>Parole este un reproducător media simplu și modern bazat pe motorul GStreamer și scris pentru a se potrivi bine în mediul grafic de birou Xfce. Acesta este proiectat ținând cont de simplitate, viteză și utilizarea resurselor.</p><p>Parole permite redarea fișierelor media locale, inclusiv video cu suport pentru subtitrări, CD-uri audio, DVD-uri și fluxuri live. Parole este, de asemenea, extensibil prin intermediul modulelor.</p>"
+  ru: "<p>Parole — простой и современный медиапроигрыватель, основанный на инфраструктуре GStreamer и созданный для соответствия окружению рабочего стола Xfce, с учётом простоты, скорости и использования ресурсов.</p><p>Parole воспроизводит локальные медиафайлы, включая видео с субтитрами, аудио-CD, DVD и потоки. Возможности Parole расширяемы модулями.</p>"
+  sk: "<p>Parole je moderný jednoduchý multimediálny prehrávač založený na rozhraní GStreamer a napísaný tak, aby vyhovoval prostrediu Xfce. Je navrhnutý tak, aby bol jednoduchý, rýchly a nenáročný na prostriedky.</p><p>Prehrávač Parole umožňuje prehrávanie miestnych multimediálnych súborov, vrátane videí s podporou titulkov, audio CD, DVD a živé prúdy(streamy). Prehrávač Parole je tiež možné rozšíriť pomocou zásuvných modulov.</p>"
+  sl: "<p>Parole je moderen in preprost predvajalnik, ki temelji na GStreamer okvirju in je napisan, da se dobro zlije z Xfce namizjem. Načrtovan je z mislijo na enostavnost, hitrost in varčevanje z viri.</p><p>Parole omogoča predvajanje lokalnih medijskih datotek, videov s podnapisi, zvočnih zgoščenk, DVDjev in živih tokov. Parole je mogoče tudi nadgraditi s pomočjo vtičnikov.</p>"
+  sq: "<p>Parole është një lojtës mediash modern, i thjeshtë, i bazuar në platformën GStreamer dhe shkruar që të puqet mirë me desktopin Xfce. Është konceptuar duke pasur në mendje thjeshtësinë, shpejtësinë dhe shfrytëzimin e efektshëm të burimeve.</p><p>Parole përmban luajtje kartelash media vendore, përfshi video me titra, CD audio, DVD, dhe rrjedha të drejtpërdrejta. Parole gjithashtu mund të thellohet përmes shtojcash.</p>"
+  sr-Cyrl: "<p>Часноречац је савремени једноставни извођач садржаја заснован на Гстримеру и написан са циљем да се лепо уклопи у окружење ИксФЦЕ. Обликован је са замислима да буде једноставан, брз и лаган.</p><p>Часноречац подржава извођење датотека, укључујући снимке са преводима, звучне ЦД-је, ДВД снимке и живе токове. Могућности Часноречца су прошириве преко прикључака.</p>"
+  sv: "<p>Parole är en modern enkel mediaspelare baserad på GStreamer-ramverket och skriven för att passa bra in i Xfce-skrivbordet. Den är utformad med enkelhet, snabbhet och resursanvändning i åtanke.</p><p>Parole erbjuder uppspelning av lokala mediafiler, inklusive filmer med stöd för undertexter, ljud-CD:s DVD:er, och direktsändningar. Parole går också att bygga ut med insticksprogram.</p>"
+  th: "<p>Parole เป็นโปรแกรมเล่นสื่อที่ทันสมัยและใช้งานง่าย โดยอาศัยกรอบงาน GStreamer และสร้างมาเพื่อให้เหมาะกับเดสก์ท็อป Xfce ออกแบบโดยเน้นที่ความเรียบง่าย ความเร็ว และการใช้ทรัพยากร</p><p>Parole รองรับการเล่นแฟ้มสื่อในเครื่อง รวมถึงวีดิทัศน์พร้อมการรองรับบทบรรยาย, ซีดีเพลง, ดีวีดี, และสตรีมสด นอกจากนี้ Parole ยังสามารถต่อเติมได้ด้วยปลั๊กอินอีกด้วย</p>"
+  tr: "<p>Parole, GStreamer yapısına dayanan ve Xfce masaüstüne uyumlu biçimde yazılan basit ortam oynatıcısıdır.</p><p>Parole; yerel ortam dosyalarını oynatmayı, alt yazıyla birlikte ses CD'lerini, DVD'lerini ve canlı akışları destekler. Ayrıca, eklentiler yoluyla genişletilebilir.</p>"
+  ug: "<p>Parole زامانىۋى ۋە ئاددىي ۋاسىتە قويغۇچ، ئۇ GStreamer قۇرۇلمىسى ئاساسىدا Xfce ئۈستەلئۈستى مۇھىتىغا ماسلاشتۇرۇلۇپ يېزىلغان. ئۇنىڭ لايىھەسى ئاددىي، تېز ۋە ئاز مەنبە سەرپىياتىنى ئويلاشقان.</p><p>Parole فىلىم خېتىنى قوللايدىغان سىن، ئۈن CD، DVD ۋە شۇئان ئېقىم تارقىتىشنى ئۆز ئىچىگە ئالغان يەرلىك ۋاسىتە ھۆججىتىنى قويۇشنى قوللايدىغان ئىقتىدارى بار. Parole نىڭ ئىقتىدارىنى قىستۇرما ئارقىلىق كېڭەيتكىلى بولىدۇ.</p>"
+  uk: "<p>Parole є сучасним простим медіа програвачем на базі GStreamer і чудово вписується в середовище Xfce.</p><p>Parole може програвати локальні медіа файли, включаючи відео з підтримкою субтитрів, Аудіо CD, DVD, і потокові медіа. Функціональність Parole можна розширити додатками.</p>"
+  vi: "<p>Parole là trình phát media đơn giản, hiện đại, dựa trên khung GStreamer và được viết để phù hợp tốt với môi trường desktop Xfce. Nó được thiết kế với tính đơn giản, tốc độ và khả năng sử dụng tài nguyên thấp.</p><p>Parole có các tính năng phát lại tập tin media cục bộ, bao gồm video có hỗ trợ phụ đề, Audio CDs, DVDs và luồng trực tiếp. Parole cũng có thể mở rộng thông qua plugin.</p>"
+  zh-Hans-CN: "<p>Parole 是一个现代且简洁的媒体播放器，基于 GStreamer 的框架并以符合 Xfce 桌面设计理念的方式编写。它的设计力求简洁，快速与低资源消耗。</p><p>Parole 支持本地媒体文件的播放，包含了有字幕影片的支持，音乐 CD，DVD 以及直播流的支持。Parole 也可以使用插件扩充其功能。</p>"
+  zh-Hant-TW: "<p>Parole 是一個現代且簡潔的媒體播放器，基於 GStreamer 框架並以符合 Xfce 桌面設計概念的方式編寫。它的設計力求簡潔、快速與低資源消耗。</p><p>Parole 著眼於本機媒體檔案的播放，包含了有字幕影片的支援，音樂 CD、DVD、以及直播串流。Parole 也可以經由插件擴充。</p>"
+ProjectLicense: "GPL-2.0+"
+Url:
+  homepage: "https://www.xfce.org/"
+  bugtracker: "https://gitlab.xfce.org/apps/parole/-/issues"
+  help: "https://docs.xfce.org/apps/parole/start"
+Icon:
+  cached:
+    - name: "org.xfce.parole.png"
+      width: 48
+      height: 48
+    - name: "org.xfce.parole.png"
+      width: 64
+      height: 64
+    - name: "org.xfce.parole.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "parole/icons/48x48/org.xfce.parole.png"
+      width: 48
+      height: 48
+    - url: "parole/icons/64x64/org.xfce.parole.png"
+      width: 64
+      height: 64
+    - url: "parole/icons/128x128/org.xfce.parole.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "org.xfce.Parole.desktop"
+Provides:
+  binaries:
+    - "parole"
+Releases:
+  - version: "4.15.0"
+    type: stable
+    unix-timestamp: 1609027200
+    description:
+      C: "<p>This release refreshes the playlist and dialog look and feel. Shuffling the playlist is more efficient and can be reversed. DVD support has also been improved and will no longer freeze when started.</p>"
+  - version: "1.0.5"
+    type: stable
+    unix-timestamp: 1573776000
+    description:
+      C: "<p>This release improves thumbnail management and storage and fixes volume hotkeys when viewing fullscreen content.</p>"
+  - version: "1.0.4"
+    type: stable
+    unix-timestamp: 1565481600
+    description:
+      C: "<p>This release inhibits power management during video playback.</p>"
+  - version: "1.0.3"
+    type: stable
+    unix-timestamp: 1564185600
+    description:
+      C: "<p>This is a minor bugfix release.</p>"
+  - version: "1.0.2"
+    type: stable
+    unix-timestamp: 1554336000
+    description:
+      C: "<p>This release adds support for automatic codec installation.</p>"
+  - version: "1.0.1"
+    type: stable
+    unix-timestamp: 1523404800
+    description:
+      C: "<p>This is a minor translations-only release.</p>"
+  - version: "1.0.0"
+    type: stable
+    unix-timestamp: 1519776000
+    description:
+      C: "<p>This release marks the first stable release of the 1.0 series. A new Automatic video output option was added to improve usage on virtual machines and low power devices. A large number of bugs were also resolved, making this release suitable for all users.</p>"
+  - version: "0.9.2"
+    type: stable
+    unix-timestamp: 1496448000
+    description:
+      C: "<p>This development release is a large cleanup of the codebase, making Parole lighter and easier to improve. All URLs have been updated to HTTPS. A large number of bugs have been resolved and a new keyboard shortcuts helper has been introduced.</p>"
+  - version: "0.9.1"
+    type: stable
+    unix-timestamp: 1488067200
+    description:
+      C: "<p>This development release fixes several bugs, typos, and historical details present in the documentation. Tags are now processed on files delivered over HTTP/S. The clutter video backend is disabled for GTK+ 3.22 and newer due to significant API changes.</p>"
+  - version: "0.9.0"
+    type: stable
+    unix-timestamp: 1486771200
+    description:
+      C: "<p>This development release adds a new mini mode and the ability to play or replay content by clicking the circle icons. Theming is simplified and filenames are displayed when no ID3 tags are found.</p>"
+  - version: "0.8.1"
+    type: stable
+    unix-timestamp: 1444867200
+    description:
+      C: "<p>This release improves the build process and includes several bug fixes. This new stable release is a recommended upgrade for all users.</p>"
+  - version: "0.8.0"
+    type: stable
+    unix-timestamp: 1425081600
+    description:
+      C: "<p>This release improves the build process and includes several bug fixes. This new stable release is a recommended upgrade for all users.</p>"
+  - version: "0.7.0"
+    type: stable
+    unix-timestamp: 1396051200
+    description:
+      C: "<p>This unstable development release adds the new clutter backend and cleans up deprecated Gtk3 symbols. It also adds a \"go to position\" feature and several bugs have been addressed.</p>"
+  - version: "0.6.1"
+    type: stable
+    unix-timestamp: 1396051200
+    description:
+      C: "<p>This release fixes a problem with detecting DVD drive locations.</p>"
+  - version: "0.6.0"
+    type: stable
+    unix-timestamp: 1390608000
+    description:
+      C: "<p>This release features the completed transition to the Gtk+3 toolkit, improvements in the user-interface (more streamlined menus), better playlists. Furthermore existing plugins have been improved and a new one has been added (MPRIS2). Most of the artwork has been updated for this release and we use the GStreamer1.0 framework now by default.</p>"
+---
+Type: desktop-application
+ID: "org.xfce.ristretto"
+Package: "ristretto"
+Name:
+  C: "Ristretto"
+  bg: "Ristretto"
+  ca: "Ristretto"
+  cs: "Ristretto"
+  da: "Ristretto"
+  de: "Ristretto"
+  el: "Ristretto"
+  en-GB: "Ristretto"
+  es: "Ristretto"
+  et: "Ristretto"
+  eu: "Ristretto"
+  fi: "Ristretto"
+  fr: "Ristretto"
+  gl: "Ristretto"
+  he: "Ristretto"
+  hu: "Ristretto"
+  id: "Ristretto"
+  it: "Ristretto"
+  ja: "Ristretto"
+  ka: "Ristretto"
+  kk-Cyrl: "Ristretto"
+  ko: "리스트레또"
+  lo: "Ristretto"
+  lt: "Ristretto"
+  lv: "Ristretto"
+  ms: "Ristretto"
+  nb: "Ristretto"
+  nl: "Ristretto"
+  oc: "Ristretto"
+  pl: "Ristretto"
+  pt: "Ristretto"
+  pt-BR: "Ristretto"
+  ro: "Ristretto"
+  ru: "Ristretto"
+  sk: "Ristretto"
+  sl: "Ristretto"
+  sq: "Ristretto"
+  sr-Cyrl: "Ристрето"
+  sv: "Ristretto"
+  th: "Ristretto"
+  tr: "Ristretto"
+  ug: "Ristretto"
+  uk: "Ristretto"
+  vi: "Ristretto"
+  zh-Hans-CN: "Ristretto"
+  zh-Hant-TW: "Ristretto"
+Summary:
+  C: "Fast and lightweight image viewer"
+  bg: "Бърза и лека програма за преглед на изображения"
+  ca: "Visualitzador d'imatges ràpid i lleuger"
+  cs: "Rychlý a odlehčený prohlížeč obrázků"
+  da: "Hurtig og letvægts billedfremviser"
+  de: "Schneller und leichtgewichtiger Bildbetrachter"
+  el: "Γρήγορη και ελαφρά εφαρμογή προβολής εικόνων"
+  en-GB: "Fast and lightweight image viewer"
+  es: "Visor de imágenes rápido y ligero"
+  et: "Lihtne ja kiire pildinäitaja"
+  eu: "Irudi-ikustaile azkar eta arina"
+  fi: "Nopea ja kevyt kuvakatselin"
+  fr: "Visionneur d’images rapide et léger"
+  gl: "Visor de imaxes rápido e lixeiro"
+  he: "מציג תמונות מהיר וקל משקל"
+  hu: "Gyors és könnyűsúlyú képmegjelenítő"
+  id: "Penilik gambar yang cepat dan ringan"
+  it: "Un visualizzatore di immagini veloce e leggero"
+  ja: "高速で軽量な画像ビューア"
+  ka: "სწრაფი და მორგებადი სურათების დამთვალიერებელი"
+  kk-Cyrl: "Суреттерді қарауға арналған жылдам әрі жеңіл сайман"
+  ko: "빠르고 가벼운 그림 보기 프로그램"
+  lo: "ໂປຣແກຣມເບິ່ງຮູບພາບທີ່ໄວ ແລະ ເບົາບາງ"
+  lt: "Greita ir supaprastinta paveikslų žiūryklė"
+  lv: "Ātrs un viegls attēlu skatītājs"
+  ms: "Pelihat imej yang ringan dan pantas"
+  nb: "Raskt og ressursvennlig program for bildevisning"
+  nl: "Snelle lichtgewicht-afbeeldingenkijker"
+  oc: "Visionador d’imatges rapid e leugièr"
+  pl: "Szybka i lekka przeglądarka obrazów"
+  pt: "Visualizador de imagens rápido e leve"
+  pt-BR: "Visualizador de imagens rápido e leve"
+  ro: "Vizor de imagini rapid și ușor"
+  ru: "Быстрая и легковесная программа просмотра изображений"
+  sk: "Rýchly a nenáročný prehliadač obrázkov"
+  sl: "Lahek in hiter pregledovalnik slik"
+  sq: "Parës figurash i shpejtë dhe i peshës së lehtë"
+  sr-Cyrl: "Брз и лаган прегледник слика"
+  sv: "Snabb och lättviktig bildvisare"
+  th: "โปรแกรมแสดงรูปที่รวดเร็วและน้ำหนักเบา"
+  tr: "Hızlı ve hafif resim görüntüleyici"
+  ug: "تېز ۋە يېنىك سۈرەت كۆرگۈچ"
+  uk: "Швидкий і легкий переглядач зображень"
+  vi: "Trình xem ảnh nhanh và nhẹ"
+  zh-Hans-CN: "快速轻量的图像查看器"
+  zh-Hant-TW: "快速且輕量的圖片檢視程式"
+Description:
+  C: "<p>Ristretto is an image viewer for the Xfce desktop environment.</p><p>The Ristretto Image Viewer is an application that can be used to view and scroll through images, run a slideshow of images, open images with other applications like an image-editor or configure an image as the desktop wallpaper.</p>"
+  ar: "<p>Ristretto هو عارض صور لسطح مكتب إكسفسي.</p>"
+  ast: "<p>Ristretto ye un visor d'imáxenes pal entornu d'escritoriu Xfce.</p>"
+  be-Cyrl: "<p>Ristretto — хуткая і лёгкаважная праграма для прагляду выяў для працоўнага асяроддзя Xfce.</p><p>Праграма для прагляду выяў Ristretto можа паказваць і прагортваць выявы, ствараць з выяў слайд-шоў, перанакіроўваць выявы ў іншыя праграмы, напрыклад рэдактары і рабіць выявы шпалерамі працоўнага стала.</p>"
+  bg: "<p>Ristretto е бърза и лека програма за преглед на изображения за работната среда XFCE</p><p>С програмата за преглед на изображения Ristretto можете да преглеждате Вашите изображенията, да превъртате списъка с изображения, да стартирате слайд шоу, да отваряте изображенията с друга програма, като редактор на изображения, както и да задавате изображение, като фон на работният плот.</p>"
+  ca: "<p>Ristretto és un visualitzador d'imatges per a l'entorn d'escriptori Xfce.</p><p>El visualitzador d'imatges Ristretto és una aplicació que es pot utilitzar per a la visualització i per al desplaçament per les imatges, per a l'execució d'una presentació de diapositives, per a l'obriment de les imatges amb altres aplicacions com ara un editor o per a la configuració d'una imatge com a fons de l'escriptori.</p>"
+  cs: "<p>Ristretto je prohlížeč obrázků pro pracovní prostředí Xfce.</p><p>Prohlížeč obrázků Ristretto je aplikace pro prohlížení a procházení obrázků, spuštění promítání obrázků, otevírání obrázků v jiných aplikacích, např. v editoru obrázků, nebo pro nastavení obrázku jako tapety pracovní plochy.</p>"
+  da: "<p>Ristretto er en billedfremviser til Xfce-skrivebordsmiljøet.</p><p>Ristretto Billedfremviseren er et program som kan bruges til at vise og gennemse billeder, køre et diasshow af billeder, åbne billeder med andre programmer såsom et billedredigeringsprogram eller konfigurere et billede som et skrivebordstapet.</p>"
+  de: "<p>Ristretto ist ein Bildbetrachter für die Xfce-Arbeitsumgebung.</p><p>Mit dem Ristretto-Bildbetrachter können Bilder angezeigt, durchgeblättert und als Diaschau angezeigt werden. Außerdem können Bilder mit anderen Programmen wie Bildbearbeitungsanwendungen geöffnet oder als Hintergrundbild eingestellt werden.</p>"
+  el: "<p>Το ristretto είναι εφαρμογή προβολής εικόνων για το γραφικό περιβάλλον xfce.</p><p>Η εφαρμογή προβολής εικόνων Ristretto μπορεί να χρησιμοποιηθεί για την προβολή και εναλλαγή εικόνων, τη παρουσίαση εικόνων, το άνοιγμα εικόνων όπως ένας επεξεργαστής εικόνων ή για τον ορισμό εικόνας ως φόντο στην επιφάνειας εργασίας.</p>"
+  en-AU: "<p>Ristretto is an image viewer for the Xfce desktop environment.</p><p>The Ristretto Image Viewer is an application that can be used to view and scroll through images, run a slideshow of images, open images with other applications like an image-editor or configure an image as the desktop wallpaper.</p>"
+  en-GB: "<p>Ristretto is an image viewer for the Xfce desktop environment.</p><p>The Ristretto Image Viewer is an application that can be used to view and scroll through images, run a slideshow of images, open images with other applications like an image-editor or configure an image as the desktop wallpaper.</p>"
+  es: "<p>Ristretto es un visor de imágenes para el entorno de escritorio Xfce.</p><p>El visor de imágenes de Ristretto es una aplicación que puede usarse para ver imágenes y desplazarse entre las imágenes, ejecutar un pase de diapositivas, abrir las imágenes con otras aplicaciones como un editor o configurar una imagen como fondo del escritorio.</p>"
+  et: "<p>Ristretto on pildinäitaja Xfce töölauakeskkonna jaoks.</p><p>Ristretto on rakendus, millega saad vaadata ja sirvida pilte, käivitada esitlust, avada pildifaile muudes rakendustes nagu näiteks pildiredaktor või määrata pilti töölaua taustapildiks.</p>"
+  eu: "<p>Ristretto Xfce mahaigain-ingurunerako irudi-ikustailea da.</p><p>Ristretto irudi-ikustailea irudiak ikusteko eta haien artean mugitzeko, irudien aurkezpenak egiteko, irudiak beste aplikazio batzuekin (irudi-editore batekin, adibidez) irekitzeko edo irudi bat mahaigaineko horma-paper gisa ezartzeko erabil daitekeen aplikazioa da.</p>"
+  fi: "<p>Ristretto on kuvakatselin Xfce-työpöytäympäristöön.</p><p>Ristretto-kuvankatselin on sovellus, jota voidaan käyttää kuvien katsomiseen ja selaamiseen, diaesitysten näyttämiseen, kuvien avaamiseen muilla sovelluksilla, kuten kuvankäsittelyohjelmilla tai määrittämään kuva työpöydän taustakuvaksi.</p>"
+  fr: "<p>Ristretto est un visionneur d’images pour l’environnement de bureau Xfce.</p><p>Le visionneur d’images Ristretto est une application qui peut être utilisée pour visionner et faire défiler des images, les ouvrir dans d’autres applications comme un éditeur d’images, ou les définir comme fond d’écran.</p>"
+  gl: "<p>Ristretto é un visor de imaxes para o contorno de escritorio Xfce.</p><p>O Visor de Imaxes Ristretto é un aplicativo que se pode empregar para ver imaxes, reproducir unha presentación de imaxes, abrir imaxes con outras aplicacións, como un editor de imaxes, ou configurar unha imaxe como fondo de pantalla.</p>"
+  he: "<p>‏Ristretto הוא מציג תמונות עבור סביבת שולחן עבודה Xfce.</p><p>מציג התמונות Ristretto הוא תוכנה הניתנת לשימוש לצפייה וגלילה של תמונות, להרצת מצגת, לפתיחת תמונות עם תוכנות אחרות כמו עורך תמונות או להגדרת תמונה כרקע שולחן העבודה.</p>"
+  hr: "<p>Ristretto je preglednik slika za Xfce radno okruženje.</p><p>Ristretto preglednik slika je aplikacija koja se može koristiti za otvaranje i pregledavanje slika. Slike se mogu pregledavati kao prezentacija, otvariti u uređivaču slika ili postaviti kao pozadina radne površine.</p>"
+  hu: "<p>A Ristretto egy képmegjelenítő az Xfce asztali környezethez.</p><p>A Ristretto képmegjelenítő képek megtekintésére, köztük görgetésére, más alkalmazásokkal történő megnyitására (például képszerkesztők), háttérként beállítására vagy diavetítés futtatására szolgáló alkalmazás.</p>"
+  hy-AM: "<p>Ristretto — պատկերների ցուցադրման ծրագիր է, Xfce-ի աշխատասեղանի միջավայրի համար։</p><p>Ristretto պատկերի ցուցադրիչը ծրագիր է, որը կարող է աւգտագործուել պատկերների դիտման, տեսասահիկի միացման, պատկերներն այլ ծրագրերով բացելու համար, աւրինակ՝ պատկերների խմբագիրչը կամ պատկերի կազմաձեւումը, որպէս աշխատասեղանի պաստառ։</p>"
+  hye: "<p>Ristretto — պատկերների ցուցադրման ծրագիր է, Xfce-ի աշխատասեղանի միջավայրի համար։</p><p>Ristretto պատկերի ցուցադրիչը ծրագիր է, որը կարող է աւգտագործուել պատկերների դիտման, տեսասահիկի միացման, պատկերներն այլ ծրագրերով բացելու համար, աւրինակ՝ պատկերների խմբագիրչը կամ պատկերի կազմաձեւումը, որպէս աշխատասեղանի պաստառ։</p>"
+  id: "<p>Ristretto adalah penilik gambar untuk lingkungan desktop Xfce.</p><p>Penilik Gambar Ristretto adalah aplikasi yang dapat digunakan untuk melihat dan menggulir melalui gambar, menjalankan salindia gambar, membuka gambar dengan aplikasi lain seperti penyunting gambar atau mengkonfigurasi gambar sebagai gambar latar desktop.</p>"
+  ie: "<p>Ristretto es un visor de images por li ambientie Xfce.</p>"
+  is: "<p>Ristretto er myndaforrit fyrir Xfce skjáborðsumhverfið.</p><p>Ristretto myndaskoðarinn er forrit sem nota má til að skoða og vafra í gegnum myndir, keyra skyggnusýningu með myndum, opna myndir í öðrum forritum eins og til dæmis myndvinnsluforritum, nú eða nota það til að setja mynd sem bakgrunn á skjáborð.</p>"
+  it: "<p>Ristretto è un visualizzatore di immagini per l'ambiente grafico Xfce.</p><p>Il visualizzatore di immagini Ristretto è un'applicazione che può essere utilizzata per visualizzare e scorrere tra le immagini, eseguire una presentazione, aprire le immagini con altre applicazioni (quali editor di immagini) o per impostare un'immagine come sfondo della scrivania.</p>"
+  ja: "<p>Ristretto は Xfce デスクトップ環境向けの画像ビューアーです。</p><p>Ristretto は画像ビューアーアプリケーションです。画像の表示やスクロール、スライドショー、グラフィックエディターなど他のアプリケーションで画像を開く、あるいはデスクトップの壁紙の設定などが行えます。</p>"
+  kk-Cyrl: "<p>Ristretto — Xfce жұмыс үстелі ортасына арналған суреттерді қарау құралы.</p><p>Ristretto қолданбасымен суреттерді қарап, шолуға, оларды слайдшоу түрінде көрсетуге, басқа қолданбада, мысалы, сурет өңдегішінде ашуға немесе жұмыс үстелінің фоны ретінде орнатуға болады.</p>"
+  ko: "<p>리스트레또는 Xfce 데스크톱 환경의 그림 보기 프로그램입니다.</p><p>리스트레또 그림 보기 프로그램에서는 이미지를 스크롤 방식으로도 볼 수 있으며 슬라이드 쇼 방식으로 보여줄 수 있고 다른 이미지 편집기에서 이미지를 열어보거나 데스크톱 바탕 화면 이미지로 설정할 수 있습니다.</p>"
+  lo: "<p>Ristretto ແມ່ນໂປຣແກຣມເບິ່ງຮູບພາບສຳລັບສະພາບແວດລ້ອມເດດທັອບ Xfce.</p><p>ໂປຣແກຣມເບິ່ງຮູບພາບ Ristretto ແມ່ນແອັບພລິເຄຊັນທີ່ສາມາດໃຊ້ເພື່ອເບິ່ງ ແລະ ເລື່ອນເບິ່ງຮູບພາບ, ສະແດງສະໄລ້, ເປີດຮູບພາບດ້ວຍແອັບພລິເຄຊັນອື່ນ ເຊັ່ນ ໂປຣແກຣມແກ້ໄຂຮູບພາບ ຫຼື ຕັ້ງຄ່າຮູບພາບເປັນຮູບພື້ນຫຼັງເດດທັອບ.</p>"
+  lt: "<p>Ristretto yra paveikslų žiūryklė, skirta Xfce darbalaukio aplinkai.</p><p>Ristretto paveikslų žiūryklė yra programa, kuri gali būti naudojama paveikslų peržiūrai, skaidrių rodymui, paveikslų atvėrimui per kitas, tokias kaip paveikslų redaktorius, programas arba paveikslų, kaip darbalaukio fono, konfigūravimui.</p>"
+  lv: "<p>Ristretto ir attēlu skatītājs Xfce darbvirsmas videi.</p><p>Ristretto attēlu skatītājs ir lietotne, ar ko var skatīt un pāršķirt attēlus, rādīt attēlu slīdrādi, atvērt attēlus citās lietotnēs, piemēram, attēlu redaktorā, vai iestatīt attēlu kā darbvirsmas fona attēlu.</p>"
+  ms: "<p>Mousepad merupakan pelihat imej untuk persekitaran desktop Xfce.</p><p>Pelihat IMej Ristretto ialah aplikasi yang digunakan untuk melihat dan menatal imej, menjalankan paparan slaid imej, membuka imej dengan aplikasi lain seperti image-editor atau konfigur imej sebagai kertas dinding desktop.</p>"
+  nb: "<p>Ristretto er en bildefremviser for Xfce-skrivebordsmiljøet</p><p>Ristretto bildeviser er et program som kan brukes til å se og bla igjennom bilder, kjøre bildefremvisning, åpne bilder med andre programmer, for eksempel et bilderedigeringsprogram, eller sette et bilde som skrivebordsbakgrunn.</p>"
+  nl: "<p>Ristretto is een afbeeldingkijker voor de Xfce-werkomgeving.</p><p>De afbeeldingkijker Ristretto is een toepassing die kan worden gebruikt om door afbeeldingen te bladeren en ze te bekijken, een diapresentatie van afbeeldingen weer te geven, afbeeldingen te openen met andere toepassingen zoals een fotobewerker of om een afbeelding in te stellen als bureaubladachtergrond.</p>"
+  oc: "<p>Ristretto es un visionador d’imatges per l’environament de burèu Xfce.</p><p>Lo visionador d'imatges Ristretto es una aplicacion que se pòt utilizar per veire e desplaçar d'imatges, lançar una presentacion d'imatges, obrir d'imatges amb d'autras aplicacions coma un editor d'imatges o definir un imatge coma fons d'ecran.</p>"
+  pl: "<p>Przeglądarka obrazów dla Xfce.</p><p>Przeglądarka obrazów Ristretto to program, który może być używany do przeglądania i przewijania kolekcji obrazów, uruchamiania prezentacji slajdów z obrazów, otwierania obrazów przy użyciu innego programu, takiego jak edytor grafiki, oraz do konfigurowania obrazu jako tapety pulpitu.</p>"
+  pt: "<p>O Ristretto é um visualizador de imagens para o ambiente de trabalho Xfce.</p><p>O visualizador de imagens Ristretto é uma aplicação que pode ser utilizada para ver e deslocar entre imagens, executar uma apresentação de imagens, abrir imagens com outras aplicações como um editor de imagens ou configurar uma imagem como papel de parede.</p>"
+  pt-BR: "<p>Ristretto é um visualizador de imagens rápido e leve para o ambiente de desktop Xfce.</p><p>O visualizador de imagens Ristretto é um aplicativo que pode ser usado para ver ou navegar por uma coleção de imagens, mostrar uma apresentação de slides de imagens, abrir imagens com outros aplicativos como um editor de imagens ou definir uma imagem como papel de parede da área de trabalho.</p>"
+  ro: "<p>Ristretto este un vizor de imagini pentru mediul grafic de birou Xfce.</p><p>Vizorul de imagini Ristretto este o aplicație care poate fi utilizată pentru a vizualiza și derula imagini, pentru a rula o prezentare de imagini, pentru a deschide imagini cu alte aplicații, cum ar fi un editor de imagini sau pentru a configura o imagine ca fundal de birou.</p>"
+  ru: "<p>Ristretto — быстрая и легковесная программа просмотра изображений для рабочего окружения Xfce.</p><p>Программа просмотра изображений Ristretto может быть использована для показа и смены изображений, демонстрации слайд-шоу из изображений, открытия изображений в других программах, например, в редакторах, и замены обоев на рабочем столе.</p>"
+  sk: "<p>Ristretto je prehliadač obrázkov pre pracovné prostredie Xfce.</p><p>Prehliadač obrázkov Ristretto je aplikácia, ktorú môžete použiť na zobrazenie a prechádzanie obrázkami, spustenie prezentácie obrázkov, otvorenie obrázkov v inej aplikácii, ako napr. editor obrázkov, alebo nastaviť obrázok ako tapetu plochy.</p>"
+  sl: "<p>Ristretto je pregledovalnik slik za Xfce namizno okolje.</p><p>Ristretto pregledovalnik slik je program za pregledovanje in prikazovanje slik, prikaz diaprojekcije slik, odpiranje slik z izbrano aplikacijom kot npr. urejevalnikom slik ali določanje ozadja namizja.</p>"
+  sq: "<p>Ristretto është një parës figurash për mjedisin Xfce desktop.</p><p>Parësi i Figurave Ristretto është një aplikacion që mund të përdoret për të parë dhe lëvizur nëpër figura, për të shfaqur figura si diapozitiva, për të hapur figura me aplikacione të tjerë, fjala vjen, me një përpunues figurash ose për ta formësuar një figurë si sfond desktopi.</p>"
+  sr-Cyrl: "<p>Ристрето је прегледач слика радног окружења Иксфце-а.</p><p>Прегледник слика Ристрето је програм који може да се користи за преглед и клизање кроз слике, покретање покретног приказа слика, отварање слика осталим програмима, као уредник слика или за постављање слике за позадину радне површи.</p>"
+  sv: "<p>Ristretto är en bildvisare för skrivbordsmiljön Xfce</p><p>Bildvisaren Ristretto är ett program som kan användas för att visa och bläddra bland bilder, köra ett bildspel, öppna bilder med andra program som en bildredigerare eller ställa in en bild som skrivbordsbakgrund.</p>"
+  th: "<p>Ristretto คือโปรแกรมแสดงรูปภาพสำหรับเดสก์ท็อป Xfce</p><p>โปรแกรมดูรูปภาพ Ristretto เป็นโปรแกรมที่สามารถใช้แสดงและเลื่อนดูรูปภาพต่างๆ, แสดงสไลด์ของรูปภาพ, เปิดรูปภาพด้วยโปรแกรมอื่นเช่นโปรแกรมแก้ไขรูปภาพ หรือกำหนดรูปภาพเป็นภาพพื้นหลัง</p>"
+  tr: "<p>Ristretto, Xfce masaüstü ortamı için resim göstericidir.</p><p>Ristretto Resim Gösterici; resimleri görüntülemek, resimler arasında gezinmek, resimlerle sunum yapmak, resimleri resim düzenleyici gibi başka uygulamalarla açmak ya da resmi masaüstü arka planı olarak ayarlamak için kullanılabilecek uygulamadır.</p>"
+  ug: "<p>Ristretto بولسا Xfce ئۈستەلئۈستى مۇھىتىدىكى سۈرەت كۆرگۈچ.</p><p>Ristretto سۈرەت كۈرگۈچ پىروگراممىسى بولۇپ، سۈرەتنى كۆرۈش ۋە سىيرىپ كۆرۈشكە ئىشلەتكىلى بولىدۇ، سۈرەتنى تام تەسۋىر سۈپىتىدە كۆرسىتىش، سۈرەت تەھرىرلىگۈچكە ئوخشاش باشقا پىروگراممىدا سۈرەت ئېچىش ياكى سۈرەتنى ئۈستەلئۈستى تام قەغىزىگە تەڭشەشكە ئىشلەتكىلى بولىدۇ.</p>"
+  uk: "<p>Ristretto - переглядач зображень для робочого середовища Xfce.</p><p>Переглядач малюнків Ristretto - це програма, яку можна використовувати для перегляду малюнків, запуску слайд-шоу з малюнків, відкривання малюнків за допомогою інших програм, таких як редактор малюнків, або налаштовувати малюнок в якості шпалер стільниці.</p>"
+  vi: "<p>Ristretto là ứng dụng xem ảnh dành cho môi trường desktop Xfce.</p><p>Trình xem ảnh Ristretto là ứng dụng dùng để xem và duyệt qua các ảnh, chạy trình chiếu ảnh, mở ảnh bằng ứng dụng khác như trình chỉnh sửa ảnh hoặc đặt ảnh làm hình nền màn hình.</p>"
+  zh-Hans-CN: "<p>Ristretto 是 Xfce 桌面环境下的图片查看器。</p><p>Ristretto 图片查看器是一个应用程序,它可以用来查看和滚动浏览图片,运行图片幻灯片,使用其他程序比如图片编辑器来打开图片或者设置一张图片为桌面背景。</p>"
+  zh-Hant-TW: "<p>Ristretto 是個 Xfce 桌面環境的影像檢視器。</p><p>Ristretto 影像檢視器是用來檢視及捲動瀏覽影像、播放影像幻燈片、以其他應用程式（如影像編輯器）開啟、或是將影像設定為桌面的桌布的應用程式。</p>"
+ProjectLicense: "GPL-2.0+"
+DeveloperName:
+  C: "Xfce Developers"
+  bg: "Разработчиците на Xfce"
+  ca: "Desenvolupadors de l'Xfce"
+  cs: "Vývojáři Xfce"
+  da: "Xfce's udviklere"
+  de: "Xfce Entwickler"
+  el: "Προγραμματιστές Xfce"
+  en-GB: "Xfce Developers"
+  es: "Desarrolladores de Xfce"
+  et: "Xfce arendajad"
+  eu: "Xfce garatzaileak"
+  fi: "Xfce-kehittäjät"
+  fr: "Les développeurs de Xfce"
+  gl: "As persoas desenvolvedoras do Xfce"
+  he: "מפתחי Xfce"
+  hu: "Az Xfce fejlesztői"
+  id: "Pengembang Xfce"
+  it: "Sviluppatori di Xfce"
+  ja: "Xfce 開発者"
+  ka: "Xfce-ის პროგრამისტები"
+  kk-Cyrl: "Xfce әзірлеушілері"
+  ko: "xfce 개발 팀"
+  lo: "ທີມພັດທະນາ Xfce"
+  lt: "Xfce kūrėjai"
+  lv: "Xfce izstrādātāji"
+  nb: "Xfce-utviklere"
+  nl: "De ontwikkelaars van Xfce"
+  oc: "Los desvolopaires Xfce"
+  pl: "Twórcy Xfce"
+  pt: "Programadores do Xfce"
+  pt-BR: "Desenvolvedores do Xfce"
+  ro: "Dezvoltatorii Xfce"
+  ru: "Разработчики Xfce"
+  sk: "Vývojári XFCE"
+  sl: "Xfce razvijalci"
+  sq: "Zhvilluesit e Xfce-së"
+  sr-Cyrl: "Програмери ИксФЦЕ-а"
+  sv: "Xfce utvecklarna"
+  th: "ทีมผู้พัฒนา Xfce"
+  tr: "Xfce Geliştiricileri"
+  ug: "Xfce ئىجادكارلار"
+  uk: "Розробники Xfce"
+  vi: "Nhà phát triển Xfce"
+  zh-Hans-CN: "Xfce 开发人员"
+  zh-Hant-TW: "Xfce 開發者"
+Url:
+  homepage: "https://docs.xfce.org/apps/ristretto/start"
+  bugtracker: "https://gitlab.xfce.org/apps/ristretto/issues"
+  help: "https://docs.xfce.org/apps/ristretto/start"
+  donation: "https://opencollective.com/xfce/donate"
+  translate: "https://docs.xfce.org/contribute/translate/start"
+  vcs-browser: "https://gitlab.xfce.org/apps/ristretto"
+Icon:
+  cached:
+    - name: "org.xfce.ristretto.png"
+      width: 48
+      height: 48
+    - name: "org.xfce.ristretto.png"
+      width: 64
+      height: 64
+    - name: "org.xfce.ristretto.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "ristretto/icons/48x48/org.xfce.ristretto.png"
+      width: 48
+      height: 48
+    - url: "ristretto/icons/64x64/org.xfce.ristretto.png"
+      width: 64
+      height: 64
+    - url: "ristretto/icons/128x128/org.xfce.ristretto.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "org.xfce.ristretto.desktop"
+Provides:
+  binaries:
+    - "ristretto"
+Releases:
+  - version: "0.14.1"
+    type: stable
+    unix-timestamp: 1797897600
+  - version: "0.14.0"
+    type: stable
+    unix-timestamp: 1772928000
+  - version: "0.13.4"
+    type: stable
+    unix-timestamp: 1742947200
+  - version: "0.13.3"
+    type: stable
+    unix-timestamp: 1735084800
+  - version: "0.13.2"
+    type: stable
+    unix-timestamp: 1707091200
+  - version: "0.13.1"
+    type: stable
+    unix-timestamp: 1683936000
+  - version: "0.13.0"
+    type: stable
+    unix-timestamp: 1675900800
+  - version: "0.12.4"
+    type: stable
+    unix-timestamp: 1671148800
+  - version: "0.12.3"
+    type: stable
+    unix-timestamp: 1657324800
+  - version: "0.12.2"
+    type: stable
+    unix-timestamp: 1642118400
+  - version: "0.12.1"
+    type: stable
+    unix-timestamp: 1637884800
+  - version: "0.12.0"
+    type: stable
+    unix-timestamp: 1633910400
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop
+ID: "org.xfce.xfce4-appfinder"
+Package: "xfce4-appfinder"
+Name:
+  C: "Application Finder"
+  am: "ፕሮግራም ፈላጊ"
+  ar: "مكتشف التطبيقات"
+  ast: "Guetador d'aplicaciones"
+  be-Cyrl: "Пошук праграм"
+  bg: "Търсене на програма"
+  bn: "অ্যাপ্লিকেশন অনুসন্ধানকারী"
+  ca: "Cercador d'aplicacions"
+  cs: "Vyhledávač aplikací"
+  da: "Programfinder"
+  de: "Anwendungsfinder"
+  el: "Εύρεση εφαρμογών"
+  en-AU: "Application Finder"
+  en-CA: "Application Finder"
+  en-GB: "Application Finder"
+  es: "Buscador de aplicaciones"
+  et: "Rakenduste leidja"
+  eu: "Aplikazio-bilatzailea"
+  fi: "Sovellusten hakutyökalu"
+  fr: "Liste des applications"
+  gl: "Buscador de aplicacións"
+  he: "מוצא יישומים"
+  hi: "अनुप्रयोग खोज"
+  hr: "Nalaznik programa"
+  hu: "Alkalmazáskereső"
+  hy-AM: "Յաւելուածների Որոնում"
+  hye: "Յաւելուածների Որոնում"
+  id: "Pencari Aplikasi"
+  ie: "Trovator de applicationes"
+  is: "Forritaleit"
+  it: "Trova applicazioni"
+  ja: "アプリケーションファインダー"
+  ka: "პროგრამის მპოვნელი"
+  kk-Cyrl: "Қолданбаларды табушы"
+  ko: "프로그램 탐색기"
+  la: "Quaesītor applicātiōnum"
+  lo: "ຕົວຄົ້ນຫາແອັບພລິເຄຊັນ"
+  lt: "Programų paieška"
+  lv: "Lietotņu meklētājs"
+  ms: "Pencari Aplikasi"
+  nb: "Programkatalog"
+  nl: "Toepassingenzoeker"
+  nn: "Programfinnar"
+  oc: "Lista de las aplicacions"
+  pa: "ਐਪਲੀਕੇਸ਼ਨ ਫਾਈਡਰ"
+  pl: "Wyszukiwarka programów"
+  pt: "Localizar aplicações"
+  pt-BR: "Localizador de aplicativos"
+  ro: "Instrument pentru căutarea aplicațiilor"
+  ru: "Поиск приложений"
+  si: "යෙදුම් සෙවුම"
+  sk: "Vyhľadávač aplikácií"
+  sl: "Iskalnik programov"
+  sq: "Gjetës Aplikacionesh"
+  sr-Cyrl: "Проналазач програма"
+  sv: "Programstartare"
+  te: "అనువర్తన శోధకం"
+  th: "เครื่องมือค้นหาโปรแกรม"
+  tr: "Uygulama Bulucu"
+  tt: "Кушымталар эзләү"
+  ug: "پىروگرامما ئىزدىگۈچ"
+  uk: "Пошук встановлених програм"
+  ur: "اطلاقیہ تلاش کار"
+  ur-PK: "اطلاقیہ تلاش کار"
+  vi: "Trình tìm ứng dụng"
+  zh-Hans-CN: "应用程序查找器"
+  zh-Hant-HK: "應用程式協尋器"
+  zh-Hant-TW: "應用程式協尋器"
+Summary:
+  C: "Application to quickly run applications and commands"
+  ar: "برنامج لتشغيل التطبيقات واﻷوامر بسرعة"
+  ast: "Programa pa executar deseguida aplicaciones ya comandos"
+  be-Cyrl: "Праграма для хуткага запуску праграм і загадаў"
+  bg: "Приложение за бързо стартиране на програми и команди"
+  ca: "Aplicació per executar ràpidament aplicacions i ordres"
+  cs: "Aplikace pro rychlé spouštění aplikací a příkazů"
+  da: "Program til hurtigt at køre programmer og kommandoer"
+  de: "Anwendung zur schnellen Ausführung von Anwendungen und Befehlen"
+  el: "Εφαρμογή για τη γρήγορη εκτέλεση εφαρμογών και εντολών"
+  en-AU: "Application to quickly run applications and commands"
+  en-CA: "Application to quickly run applications and commands"
+  en-GB: "Application to quickly run applications and commands"
+  es: "Aplicación para ejecutar rápidamente aplicaciones y órdenes"
+  et: "Rakendus, mille abil saad kiiretsi käivitada teisi rakendusi ja käske"
+  eu: "Aplikazioak eta komandoak azkar exekutatzeko aplikazioa"
+  fi: "Sovellus sovellusten ja komentojen nopeaan käynnistämiseen"
+  fr: "Application permettant d’exécuter rapidement des applications et des commandes"
+  gl: "Aplicación para executar rapidamente aplicacións e ordes"
+  he: "יישום להרצה מהירה של יישומים ופקודות"
+  hi: "अनुप्रयोग व कमांड शीघ्र निष्पादन हेतु अनुप्रयोग"
+  hr: "Aplikacija za brzo pokretanje aplikacija i naredbi"
+  hu: "Alkalmazás az alkalmazások és parancsok gyors futtatásához"
+  hy-AM: "Յաւելուածը դեպի արագ բեռնուող յաւելուածները եւ հրամանները"
+  hye: "Յաւելուածը դեպի արագ բեռնուող յաւելուածները եւ հրամանները"
+  id: "Aplikasi untuk menjalankan berbagai aplikasi dan perintah dengan cepat"
+  ie: "Un application por lansar rapidmen applicationes e comandes"
+  is: "Forrit til að flyta fyrir ræsingu annarra forrita og skipana"
+  it: "Applicazione per eseguire velocemente applicazioni e comandi"
+  ja: "アプリケーションとコマンドをすばやく実行するためのアプリケーション"
+  ka: "აპლიკაცია ბრძანებების სწრაფად გასაშვებად"
+  kk-Cyrl: "Қолданбалар және командаларды жылдам жөнелтуге арналған қолданба"
+  ko: "애플리케이션과 명령을 빠르게 실행하는 도구"
+  la: "Applicātiō ad applicātiōnēs et mandāta celeriter exsequenda"
+  lo: "ແອັບພລິເຄຊັນສຳລັບເປີດແອັບ ແລະ ຄຳສັ່ງຢ່າງໄວວາ"
+  lt: "Programa, skirta greitai paleisti programas ir komandas"
+  lv: "Lietotne ātrai lietotņu un komandu palaišanai"
+  ms: "Aplikasi untuk jalankan aplikasi dan perintah dengan pantas"
+  nb: "Et program som raskt finner og kjører programmer og kommandoer"
+  nl: "Toepassing om snel andere toepassingen en opdrachten uit te voeren"
+  oc: "Aplicacion per executar rapidament d’aplicacions o comandas"
+  pl: "Program do szybkiego uruchamiania aplikacji i poleceń"
+  pt: "Aplicação para rapidamente executar aplicações e comandos"
+  pt-BR: "Aplicativo para executar rapidamente aplicativos e comandos"
+  ro: "Aplicație pentru a rula rapid aplicații și comenzi"
+  ru: "Приложение для быстрого запуска приложений и команд"
+  sk: "Aplikácia slúžiaca na rýchle spustenie aplikácií a príkazov"
+  sl: "Aplikacija za hiter zagon aplikacij in ukazov"
+  sq: "Aplikacion për të xhiruar shpejt e shpejt aplikacione dhe urdhra"
+  sr-Cyrl: "Програм за брзо покретање програма и наредби"
+  sv: "Program för att snabbt köra program och kommandon"
+  th: "เครื่องมือสำหรับเรียกโปรแกรมและคำสั่งอย่างเร็ว"
+  tr: "Uygulamaları ve komutları hızlıca çalıştırmak için uygulama"
+  tt: "Кушымталар һәм командаларны җәһәт эшләтеп җибәрү өчен кушымта"
+  ug: "قوللىنىشچان پىروگرامما ۋە بۇيرۇقلارنى تېز ئىجرا قىلىدىغان پىروگرامما"
+  uk: "Застосунок для швидкого запуску програм і команд"
+  vi: "Ứng dụng để chạy nhanh các ứng dụng và lệnh"
+  zh-Hans-CN: "快速运行应用程序和命令的应用程序"
+  zh-Hant-HK: "應用程序以快速運行應用程序和命令"
+  zh-Hant-TW: "快速執行應用程式與指令的應用程式"
+Description:
+  C: "<p>The application finder is a tool to find and launch installed applications on your system and quickly execute commands. It can also be used to quickly add launchers to the Xfce Panel by dragging an item from the view and drop it on the panel.</p>"
+  ar: "<p>مكتشف التطبيقات أداة لإيجاد وتشغيل التطبيقات المثبتة على نظامك وتنفيذ اﻷوامر بسرعة. يمكن استخدامه أيضاً ﻹضافة مشغلات إلى شريط إكسفس بسرعة عن طريق سحب عنصر من العرض وإفلاته على الشريط.</p>"
+  ast: "<p>Esti atopador d'aplicaciones ye una ferramienta pa guetar ya llanzar aplicaciones istalaes nel to sistema ya executar comandos deseguida. Tamien pué usase p'añedir llanzadores pal panel Xfce rastrando l'oxetu dende la vista ya soltándolu nel panel.</p>"
+  be-Cyrl: "<p>Пошук праграм - інструмент для хуткага пошуку і запуску ўсталяваных у вашай сістэме праграм і выканання загадаў. Таксама яе можна выкарыстоўваць для дадання запускальнікаў на панэль Xfce перацягваннем.</p>"
+  bg: "<p>Търсачката на приложения е инструмент за намиране и стартиране на инсталирани приложения на вашата система и бързо изпълнение на команди. Той може да се използва и за бързо добавяне на стартери към панела на Xfce, като издърпате елемент от списъка и го пуснете в панела.</p>"
+  ca: "<p>El cercador d'aplicacions és una eina per trobar i llançar les aplicacions instal·lades al sistema i per a l'execució ràpida d'ordres. També es pot usar per afegir ràpidament llançadors al panell d'Xfce en arrossegar i deixar anar un ítem des de la vista fins al panell.</p>"
+  cs: "<p>Vyhledávač aplikací je nástroj pro hledání a spouštění aplikací nainstalovaných v systému a rychlé spouštění příkazů. Také jej lze přetažením položky ze zobrazení a jejím puštěním na panel použít k rychlému přidání spouštěčů na panel Xfce.</p>"
+  da: "<p>Programfinderen er et værktøj til at finde og starte installerede programmer på dit system og hurtigt køre kommandoer. Den kan bruges til hurtigt at tilføje opstartere til Xfce-panelet, ved at trække et element fra visningen og slippe det på panelet.</p>"
+  de: "<p>Der Anwendungsfinder ist ein Werkzeug, um im System installierte Anwendungen zu finden und zu starten und schnell Befehle auszuführen. Er kann ebenfalls verwendet werden, um schnell Starter zur Xfce-Leiste hinzuzufügen, durch Ziehen aus der Ansicht und Ablegen in der Leiste.</p>"
+  el: "<p>Η εύρεση εφαρμογών είναι εργαλείο αναζήτησης και εκτέλεσης των εγκατεστημένων εφαρμογών στο σύστημα σας καθώς και γρήγορη εκτέλεση άλλων εντολών. Μπορεί επίσης να χρησιμοποιηθεί για τη προσθήκη εκκινητών στο ταμπλό του Xfce, σύροντας ένα αντικείμενο και αποθέτοντας το στο ταμπλό.</p>"
+  en-AU: "<p>The application finder is a tool to find and launch installed applications on your system and quickly execute commands. It can also be used to quickly add launchers to the Xfce Panel by dragging an item from the view and drop it on the panel.</p>"
+  en-CA: "<p>The application finder is a tool to find and launch installed applications on your system and quickly execute commands. It can also be used to quickly add launchers to the Xfce Panel by dragging an item from the view and drop it on the panel.</p>"
+  en-GB: "<p>The application finder is a tool to find and launch installed applications on your system and quickly execute commands. It can also be used to quickly add launchers to the Xfce Panel by dragging an item from the view and drop it on the panel.</p>"
+  es: "<p>El buscador de aplicaciones es una herramienta para encontrar e iniciar las aplicaciones instaladas en el sistema y ejecutar órdenes rápidamente. También se puede usar para añadir rápidamente lanzadores al panel de Xfce arrastrando un elemento de la vista y soltándolo en el panel.</p>"
+  et: "<p>Rakenduste leidja on töövahend, mis võimaldab leida ja käivitada sinu süsteemi paigaldatud rakendusi ning samas ka kiiresti käivitada käske. Lohistades kirjeid rakenduste leidja loendist XFCE paneeli saad sa kiiresti lisada paneelidesse uusi käivitajaid.</p>"
+  eu: "<p>Aplikazio-bilatzailea zure sisteman instalatutako aplikazioak aurkitu eta abiarazteko eta komandoak azkar exekutatzeko tresna da. Xfce panelari abiarazleak azkar gehitzeko ere erabil daiteke, elementu bat ikuspegitik panelera arrastatuz.</p>"
+  fi: "<p>Sovellusten hakutyökalu on työkalu asennettujen sovellusten hakemiseen ja käynnistämistä sekä komentojen nopeaa ajamista varten. Sitä voidaan myös käyttää sovellusten nopeaan lisäämiseen Xfce:n paneeliin vetämällä kohde näkymästä ja pudottamalle se paneeliin.</p>"
+  fr: "<p>La liste des applications est un outil permettant de rechercher et lancer des applications installées sur votre système, et pour exécuter rapidement des commandes. Elle peut aussi être utilisée pour ajouter rapidement des lanceurs au tableau de bord Xfce par un glisser-déposer.</p>"
+  gl: "<p>O buscador de aplicacións é unha ferramenta para atopar e iniciar as aplicacións instaladas no sistema e executar ordes rapidamente. Tamén se pode empregar para engadir iniciadores rapidamente ao panel do Xfce arrastrando un elemento da vista e soltándoo no panel.</p>"
+  he: "<p>מוצא הישומים הוא כלי למציאה והפעלה של יישומים מותקנים במערכת שלך ומבצע במהירות פקודות. הוא יכול לשמש גם להוספה מהירה של מפעילים ללוח Xfce בעזרת גרירת פריט מהתצוגה ושחרורו על הלוח.</p>"
+  hi: "<p>सिस्टम पर इंस्टॉल हो रखें अनुप्रयोग खोजने व कमांड के शीघ्र निष्पादन हेतु अनुप्रयोग खोज साधन है। दृश्य से माउस द्वारा वस्तु ड्रैग कर एक्सएफसीई पैनल पर लाने से आप संबंधित वस्तु हेतु आरंभ साधन भी जोड़ सकते हैं।</p>"
+  hr: "<p>Nalaznik programa je alat za pronalazak instaliranih programa na sustavu te brzo izvođenje naredbi. Također se može koristiti za dodavanje brzih pokretača na Xfce ploču povlačenjem stavke te ispuštanjem na ploču.</p>"
+  hu: "<p>Az alkalmazáskereső eszköz a telepített alkalmazások megkeresésére és elindítására, és parancsok gyors végrehajtására szolgál. Arra is használható hogy indítóikonokat tegyen az Xfce panelre az elem a nézetből a panelre történő húzásával.</p>"
+  hy-AM: "<p>Յաւելուածների որոնիչը գործիք է բեռնուած յաւելուածը գտնելու եւ ձեր համակարգում միացնելու համար, եւ հրամանները արագ գործարկելու համար։ Նաեւ կարող է արագ աւելացնել թողարկիչներ Xfce Ընտրացանկում քաշելով տարրերը դիտումից եւ գցելով ընտրացանկ։</p>"
+  hye: "<p>Յաւելուածների որոնիչը գործիք է բեռնուած յաւելուածը գտնելու եւ Ձեր համակարգում միացնելու համար, եւ հրամանները արագ գործարկելու համար։ Նաեւ կարող է արագ աւելացնել թողարկիչներ Xfce Ընտրացանկում քաշելով տարրերը դիտումից եւ գցելով ընտրացանկ։</p>"
+  id: "<p>Pencari aplikasi adalah sebuah alat untuk mencari dan menjalankan aplikasi yang terinstal pada sistem Anda dan mengeksekusi perintah dengan cepat. Ia juga bisa digunakan untuk menambahkan peluncur ke Xfce Panel dengan cepat, dengan menyeret sebuah item dari tampilan dan menjatuhkannya pada panel.</p>"
+  ie: "<p>Un trovator de applicationes es un utensile por trovar e lansar applicationes in vor sistema e rapidmen executer comandes. Anc it posse esser usat por adjunter lansatores al panel Xfce rapidmen, tirante un element ex li vise e fante it cader sur li panel.</p>"
+  is: "<p>Forritaleit er verkfæri til að finna og ræsa forrit og skipanir sem uppsett eru á kerfinu. Það má einnig nota til að bæta forritaræsum í skyndingu á XFCE-skjástikur, með því að draga atriði úr sýn og sleppa þeim á skjástikuna.</p>"
+  it: "<p>Il trova applicazione è uno strumento per trovare ed avviare le applicazioni installate sul proprio sistema e per eseguire velocemente dei comandi. Può essere usato anche per aggiungere velocemente dei lanciatori al pannello di Xfce, trascinando un elemento dalla visualizzazione sul pannello.</p>"
+  ja: "<p>アプリケーションファインダーはシステムにインストールされているアプリケーションを検索し起動したり、コマンドを実行するためのツールです。ウィンドウ内のアイテムを Xfce パネルにドラッグアンドドロップすることでランチャーを追加することもできます。</p>"
+  kk-Cyrl: "<p>Қолданбаларды табушы - бұл жүйеңізде орнатылған қолданбаларды табу және жөнелту, және де командаларды жылдам орындау үшін арналған сайман. Сонымен бірге, оның көмегімен қолданбалар көрінісінен тартып апару арқылы Xfce панеліне жөнелткіштерді қосуға болады.</p>"
+  ko: "<p>프로그램 검색기는 시스템에 설치한 프로그램을 찾아 실행시키며, 명령을 빠르게 실행 처리하는 도구입니다. 또한 바로 가기 아이콘을 보기 창에서 Xfce 패널로 끌어다 놓는 방식으로 간편하게 추가할 수 있습니다.</p>"
+  la: "<p>Quaesītor applicātiōnum tibi permittit applicātiōnēs in systemate tuō īnstallātās quaerere et incipere atque mandāta celeriter exsequī.Iaculātōrēs quoque ad tabulam Xfce celeriter addere potes. Trahe rem et in tabulā dēpōne.</p>"
+  lo: "<p>ຕົວຄົ້ນຫາແອັບພລິເຄຊັນແມ່ນເຄື່ອງມືສຳລັບຄົ້ນຫາ ແລະ ເປີດແອັບພລິເຄຊັນທີ່ຕິດຕັ້ງຢູ່ໃນລະບົບຂອງທ່ານ ແລະ ເອັກຊີຄິວຄຳສັ່ງຢ່າງໄວວາ. ມັນຍັງສາມາດໃຊ້ເພື່ອເພີ່ມຕົວເປີດແອັບໃສ່ໃນແຖບ Xfce ໄດ້ຢ່າງໄວວາ ໂດຍການລາກລາຍການຈາກມຸມມອງໄປວາງໄວ້ໃນແຖບພາເນລ.</p>"
+  lt: "<p>Programų paieška yra įrankis, skirtas rasti ir paleisti jūsų sistemoje įdiegtas programas bei greitai vykdyti komandas. Jį taip pat galima naudoti, norint pridėti paleidykles į Xfce skydelį, tempiant elementą iš rodinio ir numetant jį ant skydelio.</p>"
+  lv: "<p>Lietotņu meklētājs ir rīks, ar ko atrast un palaist sistēmā instalētās lietotnes un ātri izpildīt komandas. Ar to var arī ātri pievienot palaidējus Xfce panelim, velkot vienumu no skata un nometot to uz paneļa.</p>"
+  ms: "<p>Pencari aplikasi ini adalah alat untuk cari dan lancar aplikasi terpasang di dalam sistem anda dan lakukan perintah dengan pantas. Ia juga boleh digunakan untuk menambah pelancar secara pantas ke Panel Xfce dengan menyeret item dari paparan dan lepas ia ke atas panel.</p>"
+  nb: "<p>Programkatalogen er et verktøy som finner og kjører installerte programmer på systemet ditt. Det kan også kjøre egendefinerte handlinger og legge til hurtigstartere på Xfce-panelet ved å dra elementet fra utlistingen til panelet.</p>"
+  nl: "<p>De Toepassingenzoeker is een hulpmiddel om geïnstalleerde toepassingen te vinden en te starten, en om snel terminalopdrachten uit te voeren. Hij kan ook worden gebruikt om snel starters toe te voegen aan de Xfce-werkbalk, door een element te verslepen vanuit de weergave naar de werkbalk.</p>"
+  oc: "<p>L’aplicacion finder es un espleit per trobar e lançar d’aplicacions installadas sus vòstre sistèma e executar rapidament de comandas. Pòt tanben servir per apondre rapidament d’aviadors al Panèl Xfce en lisant un element a partir de la vista e en lo depausant pel panèl.</p>"
+  pl: "<p>Wyszukiwarka programów to narzędzie do odnajdywania i uruchamiania zainstalowanych w systemie programów oraz do szybkiego wykonywania poleceń. Może być także używane do szybkiego dodawania aktywatorów do panelu Xfce poprzez przeniesienie elementu z podglądu i upuszczeniu go na panelu.</p>"
+  pt: "<p>A aplicação de localizar é uma ferramenta para encontrar e lançar aplicações instaladas no seu sistema e rapidamente executar comandos. Pode ser usada para adicionar rapidamente lançadores ao painel Xfce ao arrastar um item e largá-lo no painel.</p>"
+  pt-BR: "<p>O localizador de aplicativos é uma ferramenta que encontra e executa aplicativos instalados no seu sistema e rapidamente executa comandos. Também pode ser usado para rapidamente adicionar lançadores no painel do Xfce ao arrastar um item da lista e soltá-lo no painel.</p>"
+  ro: "<p>Programul de căutare a aplicațiilor este un instrument pentru găsirea și lansarea aplicațiilor instalate în sistem și pentru executarea rapidă a comenzilor. De asemenea, acesta poate fi utilizat pentru a adăuga rapid lansatoare la panoul Xfce prin glisarea unui element din vizualizare și plasarea acestuia pe panou.</p>"
+  ru: "<p>Поиск приложений — инструмент для поиска и запуска установленных в вашей системе приложений и для быстрого выполнения команд. Он также может быть использован для быстрого добавления значков запуска на панель Xfce с помощью перетаскивания.</p>"
+  sk: "<p>Vyhľadávač aplikácií je nástroj na vyhľadanie a spustenie aplikácií nainštalovaných v systéme a na rýchle spustenie príkazov. Možno ho tiež použiť na rýchle pridanie spúšťačov do panela Xfce pretiahnutím položky a jej upustením nad panelom.</p>"
+  sl: "<p>Iskalnik aplikacij je orodje za iskanje in zagon aplikacij na vašem sistemu in za hitro izvajanje ukazov. Lahko ga uporabite tudi za hitro dodajanje zaganjalnikov an Xfce pano, tako ta povlečete predmet iz pogleda in ga spustite na pano.</p>"
+  sq: "<p>Gjetësi i aplikacioneve është një mjet për të gjetur dhe nisur aplikacione të instaluar në sistemin tuaj dhe për të ekzekutuar shpejt urdhra. Mund të përdoret edhe për të shtuar shpejt nisës te Paneli i Xfce-së duke e tërhequr një objekt nga pamja dhe duke e hedhur te paneli.</p>"
+  sr-Cyrl: "<p>Проналазач програма је прибор за претрагу и покретање уграђених програма на склопу и брзо извршавање наредби. Може се користити и за брзо додавање покретача на полицу ИксФЦЕ-а превлачењем ставке са прегледа и спуштањем на полицу.</p>"
+  sv: "<p>Programstartaren är ett verktyg för att hitta och starta installerade program på datorn och snabbt utföra kommandon. Det kan också användas för att snabbt lägga till programstartare på Xfce-panelen genom att dra ett objekt från vyn och släppa det på panelen.</p>"
+  th: "<p>เครื่องมือค้นหาโปรแกรมเป็นเครื่องมือสำหรับหาและเรียกทำงานโปรแกรมที่ติดตั้งอยู่ในระบบ และใช้สั่งคำสั่งต่างๆ อย่างเร็ว และยังสามารถใช้เพิ่มปุ่มเรียกโปรแกรมลงในพาเนลของ Xfce ได้ด้วยการลากรายการจากในหน้าต่างไปวางบนพาเนล</p>"
+  tr: "<p>Uygulama bulma aracı, sisteminizde kurulu uygulamaları kolayca bulup çalıştırmak ve komutları işletmek için araçtır. Aynı zamanda bir başlatıcıyı panele sürükleyerek Xfce Paneline hızlıca eklemek için de kullanılabilir.</p>"
+  tt: "<p>Кушымталарны эзләү — системагызда урнаштырылган кушымталарны эзләү һәм эшләтеп җибәрү, командаларны җәһәт башкару коралы. Ул шулай ук Xfce панеленә тартып күчереп тиз генә тамгасурәтләр өстәү өчен дә кулланылырга мөмкин.</p>"
+  ug: "<p>پىروگرامما ئىزدىگۈچ سىستېمىڭىزغا ئورنىتىلغان پىروگراممىلارنى ئىزدەپ ۋە قوزغىتىدىغان پىروگرامما. ئۇنىڭدىن پايدىلىنىپ Xfce كۆزنەكچىنى تېز سۈرئەتتە قوزغاتقۇچقا قوشالايسىز، پەقەت مۇناسىپ تۈرنى كۆرۈنۈشتىن كۆزنەكچىگە سۆرەپ تاشلىسىلا بولىدۇ.</p>"
+  uk: "<p>Шукач програм є знаряддям для пошуку і запуску встановлених програм у Вашій системі і для швидкого запуску команд. Програму можна також використовувати для швидкого додавання запускачів до панелі Xfce, захоплюючи програми зі списку і переносячи їх на панель.</p>"
+  vi: "<p>Trình tìm kiếm kiếm ứng dụng là một công cụ để tìm kiếm kiếm và khởi chạy các ứng dụng đã cài đặt trên hệ thống của bạn và thực hiện nhanh các lệnh. Nó cũng có thể được sử dụng để nhanh chóng thêm trình khởi chạy vào bảng điều khiển điều khiển điều khiển điều khiển điều khiển Xfce bằng cách kéo một mục từ xem và thả mục đó vào bảng điều khiển điều khiển điều khiển điều khiển điều khiển.</p>"
+  zh-Hans-CN: "<p>应用程序查找器 是一个用来查找和启动已安装程序的工具,它能快速执行命令。您也可以用它快速添加启动器到 Xfce 面板,只需要将对应项目拖放到面板上即可。</p>"
+  zh-Hant-HK: "<p>應用程序查找器是一種工具，用於查找和啟動系統上已安裝的應用程序并快速執行命令。通過將一個項目從視圖中拖放到Xfce面板上，也可以將其快速添加到Xfce面板中。</p>"
+  zh-Hant-TW: "<p>應用程式尋找器是一個尋找並啟動在您的系統上已安裝的應用程式，以及快速執行指令的工具。它也可以用以快速新增啟動器到 Xfce 面板，只要從您看得到的地方拖曳項目並在面板上放開按鍵即可。</p>"
+ProjectLicense: "GPL-2.0+"
+Url:
+  homepage: "https://www.xfce.org/"
+  bugtracker: "https://gitlab.xfce.org/xfce/xfce4-appfinder/"
+  help: "https://docs.xfce.org/xfce/xfce4-appfinder/start"
+Icon:
+  cached:
+    - name: "org.xfce.appfinder.png"
+      width: 48
+      height: 48
+    - name: "org.xfce.appfinder.png"
+      width: 64
+      height: 64
+    - name: "org.xfce.appfinder.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "xfce4-appfinder/icons/48x48/org.xfce.appfinder.png"
+      width: 48
+      height: 48
+    - url: "xfce4-appfinder/icons/64x64/org.xfce.appfinder.png"
+      width: 64
+      height: 64
+    - url: "xfce4-appfinder/icons/128x128/org.xfce.appfinder.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "xfce4-appfinder.desktop"
+Provides:
+  binaries:
+    - "xfce4-appfinder"
+---
+Type: desktop-application
+ID: "org.xfce.PanelProfiles"
+Package: "xfce4-panel-profiles"
+Name:
+  C: "Xfce Panel Profiles"
+  ast: "Perfiles de panel Xfce"
+  bg: "Профили на панела на Xfce"
+  ca: "Perfils del taulell de l'Xfce"
+  cs: "Profily panelu Xfce"
+  da: "Xfce Panelprofiler"
+  de: "Xfce Panel-Profile"
+  el: "Προφίλ ταμπλό του Xfce"
+  en-GB: "Xfce Panel Profiles"
+  es: "Perfiles del panel Xfce"
+  et: "Xfce panel Profiles"
+  eu: "Xfce panel-profilak"
+  fi: "Xfce-paneeliprofiilit"
+  fr: "Profils du tableau de bord d’Xfce"
+  gl: "Perfís do panel de Xfce"
+  he: "פרופילי לוח Xfce"
+  hu: "Xfce Panel Profilok"
+  id: "Profil Panel Xfce"
+  it: "Xfce Panel Profiles"
+  ja: "Xfce パネルのプロファイル"
+  ka: "Xfce-ის პანელის პროფილები"
+  kk-Cyrl: "Xfce панелінің профильдері"
+  ko: "Xfce 패널 프로파일"
+  la: "Dēscrīptiōnēs tabulae Xfce"
+  lo: "ໂປຣໄຟລ໌ແຜງ Xfce"
+  lt: "Xfce skydelio profiliai"
+  lv: "Xfce paneļa profili"
+  nb: "Xfce Panelprofiler"
+  nl: "Xfce-Werkbalkprofielen"
+  oc: "Perfils de panèl Xfce"
+  pl: "Profile paneli Xfce"
+  pt: "Perfis de Painel Xfce"
+  pt-BR: "Perfis de painel do Xfce"
+  ro: "Profiluri de panou Xfce"
+  ru: "Профили панели Xfce"
+  sk: "Profily panelov XFCE"
+  sl: "Profili Xfce panojev"
+  sq: "Profile Paneli Xfce"
+  sr-Cyrl: "Пресеци полице Иксфцеа"
+  sv: "XFCE panel profiler"
+  th: "โพรไฟล์ของพาเนลของ Xfce"
+  tr: "Xfce Panel Profilleri"
+  ug: "Xfce كۆزنەكچە سەپلىمە ھۆججىتى"
+  uk: "Профілі панелі Xfce"
+  vec: "Profiłi del paneło Xfce"
+  vi: "Hồ sơ bảng điều khiển Xfce"
+  zh-Hans-CN: "Xfce 面板配置文件"
+  zh-Hant-TW: "Xfce 面板設定檔"
+Summary:
+  C: "Application to manage different panel layouts in Xfce"
+  ast: "Aplicación pa xestionar l'aspeutu de los paneles en Xfce"
+  be-Cyrl: "Праграма для кіравання рознымі канфігурацыямі панэляў Xfce"
+  bg: "Приложение за управление на различните подредби на панела на Xfce"
+  ca: "Aplicació per gestionar els diferents dissenys de panells a Xfce"
+  cs: "Aplikace pro správu různých rozvržení panelu v Xfce"
+  da: "Program til at håndtere forskellige panellayouts i Xfce"
+  de: "Anwendung zur Verwaltung verschiedener Leisten-Layouts in Xfce"
+  el: "Εφαρμογή διαχείρισης διατάξεων του ταμπλό στο Xfce"
+  en-AU: "Application to manage different panel layouts in Xfce"
+  en-GB: "Application to manage different panel layouts in Xfce"
+  es: "Aplicación para gestionar diferentes distribuciones de paneles en Xfce"
+  et: "Rakendus, mis võimaldab hallata erinevaid Xfce paneelide paigutusi"
+  eu: "Xfce-n panelen diseinu desberdinak kudeatzeko aplikazioa"
+  fi: "Sovellus eri paneeliasettelujen hallintaan Xfce:ssä"
+  fr: "Application permettant de gérer différentes dispositions de tableau de bord dans Xfce"
+  gl: "Aplicación para xestionar as diferentes disposicións do panel en Xfce"
+  he: "יישום לניהול סידורי לוח שונים ב-Xfce"
+  hi: "विभिन्न पैनल अभिन्यास के प्रबंधन हेतु अनुप्रयोग"
+  hr: "Aplikacija za upravljanje različitim izgledima ploče za Xfce"
+  hu: "Program a különböző Xfce panelbeállítások kezelésére"
+  hy-AM: "Յաւելուած Xfce֊ում տարբեր ընտրացանկերի շարակարգերը կառավարելու համար։"
+  hye: "Յաւելուած Xfce֊ում տարբեր ընտրացանկերի շարակարգերը կառավարելու համար։"
+  id: "Aplikasi pengelola tata letak panel Xfce"
+  ie: "Un application por crear multiplic separat arangeamentes de paneles in Xfce"
+  is: "Forrit til að sýsla með mismunandi uppsetningar á skjástikum í XFCE"
+  it: "Applicazione per gestire differenti configurazioni del pannello in Xfce"
+  ja: "Xfceの異なったパネルレイアウトを管理するアプリケーション"
+  ka: "აპლიკაცია სხვადასხვა პანელების განლაგების სამართავად Xfce-ში"
+  kk-Cyrl: "Xfce панелінің әртүрлі конфигурациясын басқаруға арналған қолданба"
+  ko: "Xfce 의 다양한 패널 레이아웃 관리 프로그램"
+  la: "Applicātiō ad variās dispositiōnēs tabulae in Xfce administrandās"
+  lo: "ແອັບພລິເຄຊັນສຳລັບຈັດການໂຄງຮ່າງແຜງຕ່າງໆໃນ Xfce"
+  lt: "Programa, skirta tvarkyti įvairius Xfce skydelio išdėstymus"
+  lv: "Lietotne dažādu Xfce paneļa izkārtojumu pārvaldībai"
+  ms: "Aplikasi untuk mengurus pelbagai bentangan panel di dalam Xfce"
+  nb: "Et program som behandler ulike paneloppsett i Xfce"
+  nl: "Toepassing om verschillende werkbalkvormgevingen te beheren in Xfce"
+  oc: "Aplicacion per gerir diferentas disposicions de panèl dins Xfce"
+  pl: "Program do zarządzania różnymi układami paneli w Xfce"
+  pt: "Aplicação para gerir diferentes esquemas de painel no Xfce"
+  pt-BR: "Aplicação para gerenciar diferentes layouts de painel no Xfce"
+  ro: "Aplicație pentru gestionarea diferitelor aspecte ale panourilor în Xfce"
+  ru: "Приложения для управления разными расположениями панелей Xfce"
+  sk: "Aplikácia na správu rôznych rozložení panelov prostredia Xfce"
+  sl: "Program za upravljanje različnih razporedov panojev za namizje Xfce"
+  sq: "Aplikacion për administrim skemash të ndryshme paneli në Xfce"
+  sr-Cyrl: "Програм за управљање различитим размештајем полице ИксФЦЕ-а"
+  sv: "Program för att hantera olika panellayouter i Xfce"
+  th: "แอปพลิเคชันสำหรับจัดการผังพาเนลต่างๆ ใน Xfce"
+  tr: "Xfce'deki panel yapılandırmalarını yöneten, yedekleyen uygulama"
+  ug: "پىروگرامما Xfce دىكى پەرقلىق كۆزنەكچە ئورۇنلاشتۇرۇشىنى باشقۇرىدۇ"
+  uk: "Програма керуванням різними розкладками панелей в Xfce"
+  vec: "Aplicasion par zestionar difarenti distribusion dei panełi in Xfce"
+  vi: "Ứng dụng quản lý các bố cục bảng điều khiển khác nhau trong Xfce"
+  zh-Hans-CN: "使用 App 来管理不同的 Xfce 面板布局"
+  zh-Hant-HK: "在Xfce中管理不同面板佈局的應用程序"
+  zh-Hant-TW: "在 Xfce 中管理不同面板的應用程式"
+Description:
+  C: "<p>Multitude of panel layouts can be created using Xfce panel. This tool enables managing different layouts with little effort. Xfce4-panel-profiles makes it possible to backup, restore, import and export panel layouts.</p>"
+  ast: "<p>Col panel de Xfce pueden facese diseños de panel a esgaya ya ensin munchu esfuerciu. Xfce4-panel-profiles fae posible el respaldar, el restaurar, l'importar ya l'esportar los diseños de panel.</p>"
+  bg: "<p>Множество подредби на панели могат да бъдат създадени с помощта на панела на Xfce. Този инструмент позволява управление на различни оформления с малко усилия. Xfce4-panel-profiles дава възможност за архивиране, възстановяване, импортиране и експортиране на оформления на панели.</p>"
+  ca: "<p>Es pot crear multitud de dissenys de panells mitjançant el panell de l'Xfce. Aquesta eina permet gestionar diferents dissenys amb poc esforç. Xfce4-panel-profiles permet realitzar còpies de seguretat, restaurar, importar i exportar els dissenys dels panells.</p>"
+  cs: "<p>V panelu Xfce lze vytvořit řadu různých rozvržení. Tento nástroj umožňuje tato rozvržení jednoduše spravovat. Xfce4-panel-profiles umožňuje rozvržení panelu zálohovat, obnovovat, importovat a exportovat.</p>"
+  da: "<p>Der kan oprettes mange panellayouts med Xfce-panel. Værktøjer gør det let at håndtere forskellige layouts. Xfce4-panel-profiles giver mulighed for at sikkerhedskopiere, gendanne, importere og eksportere panellayouts.</p>"
+  de: "<p>Mit der Xfce-Leiste können eine Vielzahl von Leistenlayouts erstellt werden. Dieses Werkzeug ermöglicht die Verwaltung verschiedener Layouts mit geringem Aufwand. Xfce4-panel-profiles ermöglicht das Sichern, Wiederherstellen, Importieren und Exportieren von Leistenlayouts.</p>"
+  el: "<p>Μπορούν να δημιουργηθούν πολλές διατάξεις ταμπλό στο Xfce. Αυτό το εργαλείο επιτρέπει τη διαχείριση τους με ελάχιστη προσπάθεια. Το Xfce4-panel-profiles παρέχει τη δυνατότητα δημιουργίας αντιγράφων ασφαλείας, επαναφοράς, εισαγωγής και εξαγωγής διατάξεων ταμπλό.</p>"
+  en-GB: "<p>Multitude of panel layouts can be created using Xfce panel. This tool enables managing different layouts with little effort. Xfce4-panel-profiles makes it possible to backup, restore, import and export panel layouts.</p>"
+  es: "<p>Se pueden crear multitud de diseños de paneles usando el panel Xfce. Esta herramienta permite gestionar diferentes diseños con poco esfuerzo. Xfce4-panel-profiles permite realizar copias de seguridad, restaurar, importar y exportar diseños de paneles.</p>"
+  et: "<p>Xfce paneelide jaoks saab luua erinevaid paigutusi. Käesolev töövahend võimaldab vähese vaevaga hallata selliseid erinevaid paigutusi. Xfce4-panel-profiles võimaldab varundada, taastada, importida ja eksportida paneelide paigutusi.</p>"
+  eu: "<p>Xfce panelarekin panel-diseinu ugari sor daitezke. Tresna honek diseinu desberdinak ahalegin handirik gabe kudeatzeko aukera ematen du. Xfce4-panel-profiles-ekin panelen diseinuen babeskopiak egin, leheneratu, inportatu eta esportatu daitezke.</p>"
+  fr: "<p>Une multitude de dispositions de tableaux de bord peuvent être créées à l’aide du tableau de bord Xfce. Cet outil permet de gérer différentes dispositions avec peu d’efforts. Xfce4-panel-profiles permet de sauvegarder, de restaurer, d’importer et d’exporter des présentations de tableau de bord.</p>"
+  gl: "<p>Pode crear multitude de disposicións de panel empregando o panel Xfce. Esta ferramenta permite a xestión de diferentes disposicións con pouco esforzo. O Xfce4-panel-profiles permite facer copias de seguranza, restauración, importación e exportación das disposicións de panel.</p>"
+  he: "<p>מבחר סידורי לוח ניתנים ליצירה עם לוח Xfce. כלי זה מאפשר ניהול של סידורים שונים במאמץ מועט. Xfce4-panel-profiles מאפשר לגבות, לשחזר, לייבא ולייצא סידורי לוח.</p>"
+  id: "<p>Banyak tata letak panel dapat dibuat menggunakan panel Xfce. Alat ini memungkinkan pengelolaan tata letak yang berbeda dengan sedikit usaha. Xfce4-panel-profiles memungkinkan untuk mencadangkan, memulihkan, mengimpor, dan mengekspor tata letak panel.</p>"
+  it: "<p>Con il pannello di Xfce si possono creare diverse configurazioni per i pannelli. Con Xfce4-panel-profiles si possono gestire le diverse configurazioni in modo facile, permettendo di fare backup, ripristinare, importare o esportare configurazioni dei pannelli.</p>"
+  ja: "<p>Xfce パネルを使用することによって、多数のパネルレイアウトを作成できます。このツールは、少しの作業で異なるレイアウトを管理できます。 Xfce4-panel-profiles は、パネルレイアウトのバックアップ、復元、インポート、およびエクスポートを可能にします。</p>"
+  ka: "<p>Xfce-ის პანელით მრავალი განლაგების შექმნა შეგიძლიათ. ეს ხელსაწყო საშუალებას გაძლევთ, სხვადასხვა განლაგება მართოთ. Xfce4-panel-profiles საშუალებას გაძლევთ, დაამარქაფოთ, აღადგინოთ, შემოიტანოთ და გაიტანოთ პანელის განლაგებები.</p>"
+  kk-Cyrl: "<p>Xfce панелінде көптеген жайма жасауға болады. Бұл сайман оларды оңай басқаруға мүмкіндік береді. Xfce4-panel-profiles арқылы панель жаймаларының сақтық көшірмесін жасауға, оларды қалпына келтіруге, импорттауға және экспорттауға болады.</p>"
+  ko: "<p>Xfce 패널을 사용하여 다양한 방식으로 패널을 배치할 수 있습니다. 이 도구는 적은 노력으로 각기 다른 배치를 관리할 수 있습니다. Xfce4-panel-profiles는 패널 배치 설정을 백업, 복원, 가져오기, 내보내기할 수 있습니다.</p>"
+  la: "<p>Multae dispositiōnēs tabulae per tabulam Xfce creārī possunt. Hōc īnstrūmentō variās dispositiōnēs parvō labōre administrāre potes. Xfce4-panel-profiles permittit ut exempla subsidiāria dispositiōnum tabulae servēs, dispositiōnēs restituās, importēs et exportēs.</p>"
+  lo: "<p>ສາມາດສ້າງໂຄງຮ່າງແຜງໄດ້ຫຼາກຫຼາຍໂດຍໃຊ້ແຜງ Xfce. ເຄື່ອງມືນີ້ຊ່ວຍໃຫ້ການຈັດການໂຄງຮ່າງຕ່າງໆເປັນໄປໄດ້ຢ່າງງ່າຍດາຍ. Xfce4-panel-profiles ຊ່ວຍໃຫ້ສາມາດສຳຮອງ, ກູ້ຄືນ, ນຳເຂົ້າ ແລະ ສົ່ງອອກໂຄງຮ່າງແຜງໄດ້.</p>"
+  lt: "<p>Naudojant Xfce skydelį gali būti sukurta daugybė skydelio išdėstymų. Šis įrankis leidžia be pastangų tvarkyti įvairius išdėstymus. Xfce4-panel-profiles suteikia galimybę daryti atsargines kopijas, atkurti ir eksportuoti skydelio išdėstymus.</p>"
+  lv: "<p>Ar Xfce paneli var izveidot daudzus paneļa izkārtojumus. Šis rīks ļauj bez pūlēm pārvaldīt dažādus izkārtojumus. Ar xfce4-panel-profiles paneļa izkārtojumus var dublēt, atjaunot, importēt un eksportēt.</p>"
+  nb: "<p>Man kan utforme Xfce-panelet på mange måter. Dette verktøyet kan enkelt behandle de ulike utformingene. Xfpanel-panel-profiles gjør det mulig å reservekopiere, gjenopprette, importere og eksportere paneloppsett.</p>"
+  nl: "<p>Er kunnen meerdere werkbalkvormgevingen worden gemaakt met Xfce panel. Dit gereedschap maakt het gemakkelijk beheren van meerdere vormgevingen mogelijk. Xfce4-panel-profiles maakt het mogelijk om werkbalkvormgevingen terug te zetten, te importeren, te exporteren en om er reservekopieën van te maken.</p>"
+  oc: "<p>Se pòt crear una multitud de disposicions de panèls amb Xfce panel. Aqueste espleit permet de gerir diferents agençaments amb pauc d'esfòrç. Xfce4-panel-profiles rend possible de salvar, restaurar, importar e exportar de disposicions de panèls.</p>"
+  pl: "<p>Mnogość układów paneli można tworzyć za pomocą panelu Xfce. To narzędzie umożliwia zarządzanie różnymi układami przy niewielkim wysiłku. Xfce4-panel-profiles umożliwia tworzenie kopii zapasowych, przywracanie, importowanie i eksportowanie układów paneli.</p>"
+  pt: "<p>Podem ser criados vários esquemas de painel utilizando o painel do Xfce. Esta ferramenta permite gerir sem esforço diferentes esquemas. O Xfce4-panel-profiles permite efetuar cópias de segurança, restaurar, importar e exportar esquemas de painéis.</p>"
+  pt-BR: "<p>É possível criar diversos layouts de painel usando o painel do Xfce. Esta ferramenta permite gerenciar diferentes layouts com pouco esforço. O xfce4-panel-profiles permite fazer backup, restaurar, importar e exportar layouts de painel.</p>"
+  ro: "<p>Cu ajutorul panoului Xfce se pot crea o multitudine de modele de panouri. Acest instrument permite gestionarea diferitelor modele cu puțin efort. Xfce4-panel-profiles face posibilă salvarea, restaurarea, importul și exportul aranjamentelor de panouri.</p>"
+  ru: "<p>С помощью панели Xfce можно создавать множество макетов панелей. Этот инструмент позволяет управлять различными макетами без особых усилий. Xfce4-panel-profiles позволяет создавать резервные копии, восстанавливать, импортировать и экспортировать макеты панелей.</p>"
+  sk: "<p>Pre panely XFCE možno vytvoriť viacero rozložení. Tento nástroj dovoľuje spravovať rôzne rozloženia s minimálnou námahou. Xfce4-panel-profiles dovoľuje zálohovanie, obnovenie, import a export rozložení panela.</p>"
+  sl: "<p>Z Xfce panel je mogoče ustvariti raznovrstne razporeditve panojev. Orodje omogoča enostavno upravljanje različnih razporedov. Xfce4-panel-profiles omogoča shranjevanje in obnavljanje ter uvoz in izvoz razporedov panojev.</p>"
+  sq: "<p>Duke përdorur panelin Xfce mund të krijohen shumë skema panelesh. Ky mjet lejon administrimin me pak mundim të skemave të ndryshme. Xfce4-panel-profiles bën të mundur të kopjeruhen, rikthehen, importohen dhe eksportohen skema panelesh.</p>"
+  sr-Cyrl: "<p>Више распореда полице може бити образовано коришћењем полице ИксФЦЕ-а. Овај алат омогућава управљање различитим распоредима малим напором. Пресеци полице омогућавају чување, враћање, увоз и извоз распореда полице.</p>"
+  sv: "<p>Mängder av panellayouter kan skapas med Xfce-panelen. Detta verktyg gör det möjligt att hantera olika layouter med liten ansträngning. Xfce4-panel-profiles gör det möjligt att säkerhetskopiera, återställa, importera och exportera panellayouter.</p>"
+  th: "<p>พาเนลของ Xfce สามารถสร้างผังได้หลากหลายรูปแบบมาก เครื่องมือนี้จะช่วยให้คุณจัดการผังต่างๆ โดยไม่ต้องออกแรงมาก Xfce4-panel-profiles ช่วยให้คุณสามารถสำรอง, กู้คืน, นำเข้า และส่งออกผังต่างๆ ของพาเนลได้</p>"
+  tr: "<p>Xfce paneli kullanılarak çok sayıda panel yerleşimi oluşturulabilir. Bu araç, farklı düzenleri kolayca yönetmeyi sağlar. Xfce4-panel-profiles, panel düzenlerini yedekleme, geri yükleme, içe aktarma ve dışa aktarmayı mümkün kılar.</p>"
+  ug: "<p>Xfce كۆزنەكچە ئارقىلىق كۆپ كۆزنەكچە ئورۇنلاشتۇرۇشىنى قۇرغىلى بولىدۇ. بۇ قورال پەرقلىق ئورۇنلاشتۇرۇشنى باشقۇرۇشنى تېخىمۇ ئاسانلاشتۇرىدۇ. Xfce4-panel-profiles زاپاسلاش، ئەسلىگە كەلتۈرۈش ئەكىرىش ۋە چىقىرىش ئىمكانىيىتىنى يارىتىدۇ.</p>"
+  uk: "<p>За допомогою панелі Xfce можна створити безліч розкладок панелей. Цей інструмент дозволяє керувати різними компонуваннями без особливих зусиль. Xfce4-panel-profiles дозволяє створювати резервні копії, відновлювати, імпортувати та експортувати компонування панелей.</p>"
+  vec: "<p>Se połe crear vari dizegni de panełi doparando el paneło Xfce. Sto instrumento el permete de zestionar difarenti dizegni co poco sforso. Xfce4-panel-profiles el permete far còpie de seguresa (backup), restaurar, inportar e esportar dizegni dei panełi.</p>"
+  vi: "<p>Xfce cho phép tạo rất nhiều bố cục bảng điều khiển khác nhau. Công cụ này giúp quản lý các bố cục đó một cách dễ dàng. Xfce4-panel-profiles cho phép sao lưu, khôi phục, nhập và xuất các bố cục bảng điều khiển.</p>"
+  zh-Hans-CN: "<p>Xfce 面板能创建出多个不同的布局配置。该小工具能使管理这些布局变得更加便捷。Xfce4-panel-profiles 使得备份，还原以及导入导出面板布局皆为可能。</p>"
+  zh-Hant-TW: "<p>可以使用 Xfce 面板建立多種佈局。這個工具可以輕鬆管理不同的佈局。Xfce4-panel-profiles 讓它可以備份、還原、匯入與匯出面板佈局。</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Url:
+  homepage: "https://docs.xfce.org/apps/xfce4-panel-profiles/start"
+  bugtracker: "https://gitlab.xfce.org/apps/xfce4-panel-profiles/"
+  contact: "https://docs.xfce.org/contribute/dev/start#communication_with_the_xfce_development_team"
+Icon:
+  cached:
+    - name: "org.xfce.PanelProfiles.png"
+      width: 48
+      height: 48
+    - name: "org.xfce.PanelProfiles.png"
+      width: 64
+      height: 64
+    - name: "org.xfce.PanelProfiles.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "xfce4-panel-profiles/icons/48x48/org.xfce.PanelProfiles.png"
+      width: 48
+      height: 48
+    - url: "xfce4-panel-profiles/icons/64x64/org.xfce.PanelProfiles.png"
+      width: 64
+      height: 64
+    - url: "xfce4-panel-profiles/icons/128x128/org.xfce.PanelProfiles.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "org.xfce.PanelProfiles.desktop"
+Provides:
+  binaries:
+    - "xfce4-panel-profiles"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.xfce.screenshooter"
+Package: "xfce4-screenshooter"
+Name:
+  C: "xfce4-screenshooter"
+  bg: "xfce4-screenshooter"
+  ca: "xfce4-screenshooter"
+  cs: "xfce4-screenshooter"
+  da: "xfce4-screenshooter"
+  de: "xfce4-screenshooter"
+  el: "xfce4-screenshooter"
+  en-GB: "xfce4-screenshooter"
+  es: "Capturador de pantalla de xfce4"
+  et: "xfce4-screenshooter"
+  eu: "xfce4-screenshooter"
+  fr: "xfce4-screenshooter"
+  gl: "xfce4-screenshooter"
+  he: "xfce4-screenshooter"
+  hu: "xfce4-screenshooter"
+  id: "xfce4-screenshooter"
+  it: "xfce4-screenshooter"
+  ja: "xfce4-screenshooter"
+  ka: "xfce4-screenshooter"
+  kk-Cyrl: "xfce4-screenshooter"
+  ko: "xfce4-screenshooter"
+  lo: "xfce4-screenshooter"
+  lt: "xfce4-screenshooter"
+  lv: "xfce4-screenshooter"
+  nb: "xfce4-screenshooter"
+  nl: "xfce4-schermafdrukker"
+  oc: "capturador d’ecran-wfce4"
+  pl: "xfce4-screenshooter"
+  pt: "xfce4-screenshooter"
+  pt-BR: "xfce4-screenshooter"
+  ro: "xfce4-screenshooter"
+  ru: "xfce4-screenshooter"
+  sk: "xfce4-screenshooter"
+  sl: "xfce4-screenshooter"
+  sq: "xfce4-screenshooter"
+  sr-Cyrl: "Сликар радне површи иксфцеа4"
+  sv: "xfce4-screenshooter"
+  th: "xfce4-screenshooter"
+  tr: "xfce4-screenshooter"
+  ug: "xfce4-screenshooter"
+  uk: "xfce4-screenshooter"
+  vi: "xfce4-screenshooter"
+  zh-Hans-CN: "xfce4-screenshooter"
+  zh-Hant-TW: "xfce4-screenshooter"
+Summary:
+  C: "Application and panel plugin to take screenshots"
+  bg: "Приложение и добавка за панела за правене на екранни снимки"
+  ca: "Aplicació i complement del panell per fer captures de pantalla"
+  cs: "Aplikace a zásuvný modul panelu pro pořizování snímků obrazovky"
+  da: "Program og panelplugin til at tage skærmbilleder"
+  de: "Anwendung und Panel-Plugin zur Aufnahme von Bildschirmfotos"
+  el: "Εφαρμογή και πρόσθετο στο ταμπλό για τη λήψη στιγμιότυπου της οθόνης"
+  en-GB: "Application and panel plugin to take screenshots"
+  es: "Complemento de aplicación y panel para realizar capturas de pantalla"
+  et: "Rakendus ja ribaplugin kuvatõmmiste tegemiseks"
+  eu: "Aplikazioa eta paneleko plugina pantaila-argazkiak ateratzeko"
+  fi: "Sovellus ja paneeliliitännäinen kuvakaappauksien ottamiseksi"
+  fr: "Greffon d’application et de panneau pour prendre des captures d’écran"
+  gl: "Aplicación e engadido de panel para tomar capturas de pantalla"
+  he: "ישום ותוסף לוח לביצוע צילום מסך"
+  hu: "Képernyőképek készítésére szolgáló alkalmazás és panelbővítmény"
+  id: "Aplikasi dan plugin panel untuk mengambil tangkapan layar"
+  it: "Applicazione e componente aggiuntivo per il pannello per cattuare instantanee"
+  ja: "スクリーンショットを撮るためのアプリケーションとパネルプラグイン"
+  kk-Cyrl: "Скриншоттарды түсіруге арналған қолданба және панель плагині"
+  ko: "스크린샷을 촬영하는 프로그램과 패널 플러그인"
+  lo: "ແອັບພລິເຄຊັນ ແລະ ປລັກອິນແຖບພາເນລສຳລັບຖ່າຍຮູບໜ້າຈໍ"
+  lt: "Programa ir skydelio įskiepis, skirti daryti ekrano kopijas"
+  lv: "Lietotne un paneļa spraudnis ekrānattēlu uzņemšanai"
+  nb: "Program og paneltillegg for å ta skjermbilder"
+  nl: "Toepassing en werkbalkinvoegsel om schermafdrukken te maken"
+  oc: "Aplicacion e empeuton de panèl per prendre de capturas d’ecran"
+  pl: "Program i wtyczka panelu do przechwytywania obrazu"
+  pt: "Plugin de aplicação e painel para tirar capturas de ecrã"
+  pt-BR: "Aplicativo e plugin de painel para tirar capturas de tela"
+  ro: "Aplicație și modul plugin pentru panou pentru a face capturi de ecran"
+  ru: "Приложение и модуль панели для создания снимков экрана"
+  sk: "Aplikácia a doplnok panela na zachytenie snímok obrazovky"
+  sl: "Program za zajem slike zaslona"
+  sq: "Aplikacion dhe shtojcë paneli për të bërë foto ekrani"
+  sr-Cyrl: "Програм и прикључак полице за сликање радне површи"
+  sv: "Program och panelinsticksmodul för att ta skärmbilder"
+  th: "แอปพลิเคชันและปลั๊กอินของพาเนลสำหรับใช้จับภาพหน้าจอ"
+  tr: "Ekran görüntüsü alacak uygulama ve panel eklentisi"
+  ug: "ئېكران كەسمىسى تۇتىدىغان پىروگرامما ۋە كۆزنەكچە قىستۇرمىسى"
+  uk: "Програма та розширення панелі для створення знімків екрану"
+  vi: "Ứng dụng và phần mở rộng bảng điều khiển để chụp màn hình"
+  zh-Hans-CN: "用于截屏的应用程序和面板插件"
+  zh-Hant-TW: "用來拍攝螢幕截圖的應用程式與面板外掛程式"
+Description:
+  C: "<p>Allows you to capture the entire screen, the active window or a selected region. You can set the delay that elapses before the screenshot is taken and the action that will be done with the screenshot: save it to a file, copy it to the clipboard, open it using another application, or use your creativity with custom actions.</p>"
+  bg: "<p>Позволява ви да заснемете целия екран, активния прозорец или избрана област. Можете да зададете забавянето, което изтича преди заснемането на екранната снимка, и действието, което ще бъде извършено с екранната снимка: запишете я във файл, копирайте я в клипборда, отворете я с друго приложение или използвайте креативността си с персонализирани действия.</p>"
+  ca: "<p>Permet capturar tota la pantalla, la finestra activa o una regió seleccionada. Podeu establir el retard que transcorre abans que es faci la captura i l'acció que se'n farà: deseu-la en un fitxer, copieu-la al porta-retalls, obriu-la amb una altra aplicació o useu la vostra creativitat amb accions personalitzades.</p>"
+  cs: "<p>Umožňuje zachytit celou obrazovku, aktivní okno nebo vybranou oblast. Můžete nastavit prodlevu před pořízením snímku a akci, která se provede na snímku obrazovky: uložení snímku do souboru, zkopírování do schránky, otevření v jiné aplikaci nebo zpracování pomocí vlastních akcí.</p>"
+  da: "<p>Lader dig indfange hele skærmen, det aktive vindue eller et udvalgt område. Du kan indstille forsinkelsen før billedet tages samt hvad der gøres med billedet når det er taget: gem det som en fil, kopier det til udklipsholderen, åbn det med et andet program eller brug din kreativitet med tilpasset handlinger.</p>"
+  de: "<p>Ermöglicht die Aufnahme des gesamten Bildschirms, des aktiven Fensters oder eines ausgewählten Bereichs. Sie können die Verzögerung einstellen, die vergeht, bevor das Bildschirmfoto gemacht wird, und die Aktion, die mit dem Bildschirmfoto durchgeführt wird: Speichern Sie es in eine Datei, kopieren Sie es in die Zwischenablage, öffnen Sie es mit einer anderen Anwendung oder oder lassen Sie Ihrer Kreativität freien Lauf mit benutzerdefinierten Aktionen.</p>"
+  el: "<p>Σας επιτρέπει να αποτυπώσετε ολόκληρη την οθόνη, το ενεργό παράθυρο ή μια επιλεγμένη περιοχή. Μπορείτε να ρυθμίσετε την χρονική καθυστέρηση πριν από την λήψη καθώς και την ενέργεια που θα ακολουθήσει: αποθήκευση σε αρχείο, αντιγραφή στο πρόχειρο, άνοιγμα με άλλη εφαρμογή ή χρησιμοποιήστε τη δημιουργικότητά σας με προσαρμοσμένες ενέργειες.</p>"
+  en-GB: "<p>Allows you to capture the entire screen, the active window or a selected region. You can set the delay that elapses before the screenshot is taken and the action that will be done with the screenshot: save it to a file, copy it to the clipboard, open it using another application, or use your creativity with custom actions.</p>"
+  es: "<p>Le permite capturar la pantalla completa, la ventana activa o una región seleccionada. Puede configurar el retraso que transcurre antes de que se tome la captura de pantalla y la acción que se realizará con la captura de pantalla: guardarla en un archivo, copiarla al portapapeles, abrirla usando otra aplicación o usar su creatividad con acciones personalizadas.</p>"
+  et: "<p>Võimaldab sul jäädvustada pildiks tervet ekraani, aktiivset aknent või valitud ala. Sa saad määrata viivituse enne pildi jäädvustamist ning tegevuse, mida soovid teha pärast seda. Selleks võib olla salvestamine failina, kopeerimine lõikelauale või avamine muu rakendusega. Lisaks saad vastavalt oma vajadustele luua erinevaid uusi pildistusjärgseid tegevusi.</p>"
+  eu: "<p>Pantaila osoa, leiho aktiboa edo hautatutako eremu bat kapturatzeko aukera ematen du. Pantaila-argazkia atera aurretik igarotzen den atzerapena eta pantaila-argazkiarekin egingo den ekintza ezar ditzakezu: fitxategi batean gorde, arbelera kopiatu, beste aplikazio batekin ireki edo zure sormena erabili ekintza pertsonalizatuekin.</p>"
+  fr: "<p>Permet de capturer l’écran entier, la fenêtre active ou une zone sélectionnée. Vous pouvez définir le délai qui s’écoule avant la capture d’écran et l’action qui sera effectuée avec la capture d’écran : l’enregistrer dans un fichier, la copier dans le presse-papiers, l’ouvrir dans une autre application ou faire preuve de créativité avec des actions personnalisées.</p>"
+  gl: "<p>Permite capturar toda a pantalla, a xanela activa ou unha rexión seleccionada. Pode estabelecer o atraso que transcorre antes de que se tome a captura de pantalla e a acción que se fará coa captura de pantalla: gardala nun ficheiro, copiala no portapapeis, abrila mediante outra aplicación ou utilizar a súa creatividade con accións personalizadas.</p>"
+  he: "<p>מאפשר לך לצלם את כל המסך, החלון הפעיל או איזור נבחר. אתה יכול לקבוע את ההשהיה לפני ביצוע צילום המסך ואת הפעולה שתבוצע עם הצילום: לשמור אותו לקובץ, להעתיק אותו ללוח הגזירים, לפתוח אותו עם ישום אחר, או להשתמש ביצירתיות שלך עם פעולות מותאמות אישית.</p>"
+  hu: "<p>Lehetővé teszi képernyőkép készítését a teljes képernyőről, az aktív ablakról vagy egy kiválasztott területről. Megadhatja a képernyőkép elkészítése előtti várakozás idejét és a a képernyőkép elkészítése után végrehajtandó műveletet: mentés PNG-fájlba, másolás vágólapra, megnyitás egy másik alkalmazással, vagy használja a kreativitását az egyéni műveletekkel.</p>"
+  id: "<p>Memungkinkan Anda untuk menangkap seluruh layar, jendela aktif, atau wilayah yang dipilih. Anda dapat mengatur penundaan yang berlalu sebelum tangkapan layar diambil dan tindakan yang akan dilakukan dengan tangkapan layar: menyimpannya ke berkas, menyalinnya ke papan klip, membukanya menggunakan aplikasi lain, atau menggunakan kreativitas Anda dengan tindakan kustom.</p>"
+  it: "<p>Permette di catturare l'intero schermo, la finestra attiva o una parte selezionata. Si può impostare il ritardo di acquisizione e l'azione da compiere con l'istantanea: salvarla come file, copiarla negli appunti, aprirla con un'altra applicazione, oppure usare delle azioni personalizzate.</p>"
+  ja: "<p>画面全体、アクティブウィンドウ、選択した領域をキャプチャできます。スクリーンショットを撮るまでの遅延時間と、スクリーンショットに実行するアクションを設定できます。ファイルに保存、クリップボードにコピー、別のアプリケーションで開く、カスタム アクションを実行、などができます。</p>"
+  kk-Cyrl: "<p>Бүкіл экранды, белсенді терезені немесе таңдалған аймақты түсіруге мүмкіндік береді. Скриншотты түсіргенге дейінгі кідірісті және скриншотпен орындалатын әрекетті орнатуға болады: оны файлға сақтау, алмасу буферіне көшіру, басқа қолданба арқылы ашу немесе таңдауыңызша әрекеттермен шығармашылығыңызды пайдалану.</p>"
+  ko: "<p>전체 화면, 활성 창 또는 선택한 영역을 캡처할 수 있습니다. 스크린샷을 찍기 전 지연 시간과 스크린샷을 처리할 작업을 설정할 수 있습니다. 파일로 저장하거나, 클립보드에 복사하거나, 다른 애플리케이션에서 열거나, 사용자 지정 작업을 통해 창의적인 작업을 수행할 수도 있습니다.</p>"
+  lo: "<p>ຊ່ວຍໃຫ້ທ່ານສາມາດຖ່າຍຮູບໜ້າຈໍທັງໝົດ, ໜ້າຕ່າງທີ່ໃຊ້ງານຢູ່ ຫຼື ຂົງເຂດທີ່ເລືອກ. ທ່ານສາມາດຕັ້ງເວລາປະວິງກ່ອນຈະຖ່າຍ ແລະ ກຳນົດສິ່ງທີ່ຈະເຮັດກັບຮູບໜ້າຈໍໄດ້: ບັນທຶກເປັນໄຟລ໌, ສຳເນົາໄປຍັງຄລິບບອດ, ເປີດດ້ວຍແອັບພລິເຄຊັນອື່ນ ຫຼື ໃຊ້ຄວາມຄິດສ້າງສັນຂອງທ່ານກັບການດຳເນີນການກຳນົດເອງ.</p>"
+  lt: "<p>Leidžia jums daryti viso ekrano, aktyvaus lango ar pasirinktos srities ekrano kopijas. Galite nustatyti delsą, po kurios bus padaryta ekrano kopija ir su ekrano kopija atliekamas veiksmas: įrašyti į failą, kopijuoti į iškarpinę, atverti naudojant kitą programą, arba išreikškite savo kūrybingumą naudodami tinkintus veiksmus.</p>"
+  lv: "<p>Ļauj uzņemt visu ekrānu, aktīvo logu vai atlasītu apgabalu. Varat iestatīt aizturi pirms ekrānattēla uzņemšanas un darbību, kas tiks veikta ar ekrānattēlu: saglabāt datnē, kopēt starpliktuvē, atvērt citā lietotnē vai izmantot savu radošumu ar pielāgotām darbībām.</p>"
+  nb: "<p>Gjør det mulig å fange hele skjermen, det aktive vinduet eller et utvalgt område. Du kan velge tidsforsinkelse før skjermbildet tas og handlingen som skal utføres etterpå: Lagre til en bildefil, kopiere til utklippstavlen, åpne med et annet program, eller være kreativ med selvvalgte handlinger.</p>"
+  nl: "<p>Stelt u in staat om een schermafdruk te maken van het gehele scherm, het actieve venster of een gekozen gedeelte van het scherm. U kunt de vertraging instellen voordat de schermafdruk wordt gemaakt, alsook de actie die met de schermafdruk zal worden ondernomen: sla hem op als een bestand, kopieer hem naar het klembord, open hem met een andere toepassing of gebruik uw creativiteit met eigen acties.</p>"
+  oc: "<p>Permet de capturar l'ecran entièr, la fenèstra activa o una region seleccionada. Podètz definir lo retard que passa abans que la captura d'ecran siá presa e l'accion que serà faita amb la captura d'ecran : l'enregistrar dins un fichièr, la copiar dins lo quichapapièrs, la dobrir en utilizant una autra aplicacion, o utilizar vòstra creativitat amb d'accions personalizadas.</p>"
+  pl: "<p>Pozwala na przechwycenie całego ekranu, aktywnego okna lub zaznaczonego obszaru. Możesz ustawić opóźnienie, które musi upłynąć przed wykonaniem zrzutu ekranu, oraz czynności, które będą podjęte z wykonanym zrzutem ekranu: zapisanie do pliku, skopiowanie do schowka, otworzenie za pomocą innego programu lub użycie kreatywności poprzez niestandardowe czynności.</p>"
+  pt: "<p>Permite-lhe capturar o ecrã inteiro, a janela ativa ou uma região selecionada. Pode definir o atraso que decorre antes de a captura de ecrã ser tirada e a ação que será executada com a captura de ecrã: guardá-la num ficheiro, copiá-la para a área de transferência, abri-la noutra aplicação ou usar a sua criatividade com ações personalizadas.</p>"
+  pt-BR: "<p>Permite capturar a tela inteira, a janela ativa ou uma região selecionada. Você pode definir o atraso que decorre antes da captura de tela ser feita e a ação que será realizada com a captura de tela: salvá-la em um arquivo, copiá-la para a área de transferência, abri-la usando outro aplicativo ou usar sua criatividade com ações personalizadas.</p>"
+  ro: "<p>Vă permite să capturați întregul ecran, fereastra activă sau o regiune selectată. Puteți stabili întârzierea care se scurge înainte ca captura de ecran să fie făcută și acțiunea care va fi efectuată cu captura de ecran: salvați-o într-un fișier, copiați-o în clipboard, deschideți-o utilizând o altă aplicație sau folosiți-vă creativitatea cu acțiuni personalizate.</p>"
+  ru: "<p>Позволяет захватывать весь экран, активное окно или выбранную область. Вы можете задать задержку, которая проходит до того, как будет сделан снимок экрана, и действие, которое будет выполнено со снимком экрана: сохранить его в файл, скопировать в буфер обмена, открыть с помощью другого приложения или использовать свое творчество для пользовательских действий.</p>"
+  sk: "<p>Umožňuje zachytiť celú obrazovku, aktívne okno alebo vybranú oblasť. Môžete nastaviť oneskorenie, ktoré uplynie pred snímaním obrazovky a akciu, ktorá sa uskutoční pomocou snímky obrazovky: Uložte ju do súboru, skopírujte ju do schránky, otvorte ju pomocou inej aplikácie alebo použite svoju kreativitu s vlastnými akciami.</p>"
+  sq: "<p>Ju lejon të regjistroni krejt ekranin, dritaren aktive, ose një zonë që përzgjidhni. Mund të caktoni vonesën që ndodh para se të bëhet fotoja e ekranit dhe veprimit që do të kryhet me foton e ekranit: ruajtje në një kartelë, kopjim në të papastër, hapje me një tjetër aplikacion, ose përdorim të frymës tuaj krijuese përmes veprimesh vetjake.</p>"
+  sr-Cyrl: "<p>Омогућава сликање целог заслона, радног прозора или одређене области. Можете поставити одгоду до тренутка сликања и дејство над готовом сликом: сачувати је у датотеку, умножити је у спремиште исечака, отворити је неким програмом, или користите своје стваралаштво за одређивање произвољне радње.</p>"
+  sv: "<p>Tillåter dig att fånga hela skärmen, det aktiva fönstret eller en vald region. Du kan ställa in fördröjningen som ska gå innan skärmdumpen tas och åtgärden som kommer att göras med skärmdumpen: spara den i en fil, kopiera den till urklipp, öppna den med ett annat program eller använd din kreativitet med anpassade åtgärder.</p>"
+  th: "<p>ให้คุณสามารถจับภาพทั้งหน้าจอ หรือภาพหน้าต่างที่แอคทีฟ หรือพื้นที่ที่เลือก คุณสามารถกำหนดให้หน่วงเวลาก่อนที่จะจับภาพ และกำหนดการกระทำที่จะทำกับภาพหน้าจอที่จับได้: บันทึกลงในแฟ้ม, คัดลอกลงในคลิปบอร์ด, เปิดด้วยแอปพลิเคชันอื่น, หรือใช้ความคิดสร้างสรรค์ของคุณกำหนดการกระทำเอง</p>"
+  tr: "<p>Tüm ekranı, etkin pencereyi veya seçili bölgeyi yakalamanızı sağlar. Ekran görüntüsü alınmadan önce geçecek gecikmeyi ve ekran görüntüsüyle yapılacak eylemi ayarlayabilirsiniz: bir dosyaya kaydedin, panoya kopyalayın, başka bir uygulamayı kullanarak açın veya özel eylemlerle yaratıcılığınızı kullanın.</p>"
+  ug: "<p>پۈتكۈل ئېكران، ئاكتىپ كۆزنەك ۋە تاللانغان دائىرىدىن سۈرەت تۇتۇشقا يول قويىدۇ. ئېكراندىن سۈرەت تۇتۇشتىن ئىلگىرى كېچىكتۈرىدىغان ۋاقىت ۋە ئېكران كەسمىسىنى تۇتقاندىن كېيىن ئىجرا قىلىدىغان مەشغۇلاتنى تەڭشىيەلەيسىز: ئۇنى ھۆججەتكە ساقلاپ، چاپلاش تاختىسىغا كۆچۈرۈپ، باشقا پىروگراممىدا ئېچىپ ياكى ئىجادچانلىقىڭىزنى جارى قىلدۇرۇپ ئىختىيارى مەشغۇلات ئېلىپ بارالايسىز.</p>"
+  uk: "<p>Дозволяє захопити весь екран, активне вікно або вибрану область. Ви можете задати затримку перед створенням знімка екрана і дію, яка буде виконана зі знімком: зберегти його у файл, скопіювати в буфер обміну, відкрити за допомогою іншої програми або проявити свою творчість, застосувавши власні дії.</p>"
+  vi: "<p>Cho phép chụp toàn bộ màn hình, cửa sổ đang kích hoạt hoặc vùng chọn. Bạn có thể đặt độ trễ trước khi chụp và hành động sau khi chụp: lưu vào tập tin, sao chép vào bộ đệm, mở bằng ứng dụng khác, hoặc dùng hành động tùy chỉnh.</p>"
+  zh-Hans-CN: "<p>允许您捕捉整个屏幕，活动窗口或选定区域。您可以设置屏幕截图之前经过的延迟时间和屏幕截图后所执行的操作：将其保存到 PNG 文件，将其复制到剪贴板，使用其他应用程序打开它，或者发挥您的创造力来定制动作。</p>"
+  zh-Hant-TW: "<p>讓您可以截取整個螢幕、作用中的視窗或是選定的範圍。您可以設定在螢幕截圖前所要經過的延遲時間與螢幕截圖後所要進行的動作：將其儲存為檔案、複製到剪貼簿、使用其他應用程式開啟它，或透過自訂動作發揮您的創造力。</p>"
+ProjectLicense: "GPL-2.0+"
+Url:
+  homepage: "https://docs.xfce.org/apps/screenshooter/start"
+  bugtracker: "https://gitlab.xfce.org/apps/xfce4-screenshooter"
+  help: "https://docs.xfce.org/apps/screenshooter/start"
+  donation: "https://docs.xfce.org/contribute/start#donations"
+  translate: "https://www.transifex.com/xfce/xfce-apps/xfce4-screenshooter/"
+Icon:
+  cached:
+    - name: "org.xfce.screenshooter.png"
+      width: 48
+      height: 48
+    - name: "org.xfce.screenshooter.png"
+      width: 64
+      height: 64
+    - name: "org.xfce.screenshooter.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "xfce4-screenshooter/icons/48x48/org.xfce.screenshooter.png"
+      width: 48
+      height: 48
+    - url: "xfce4-screenshooter/icons/64x64/org.xfce.screenshooter.png"
+      width: 64
+      height: 64
+    - url: "xfce4-screenshooter/icons/128x128/org.xfce.screenshooter.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "xfce4-screenshooter.desktop"
+Provides:
+  binaries:
+    - "xfce4-screenshooter"
+---
+Type: desktop
+ID: "org.xfce.xfdashboard.desktop"
+Package: "xfdashboard"
+Name:
+  C: "xfdashboard"
+  be-Cyrl: "xfdashboard"
+  bg: "xfdashboard"
+  ca: "xfdashboard"
+  cs: "xfdashboard"
+  da: "xfdashboard"
+  de: "xfdashboard"
+  el: "xfdashboard"
+  en-GB: "xfdashboard"
+  es: "Xfdashboard"
+  et: "xfdashboard"
+  eu: "xfdashboard"
+  fr: "xfdashboard"
+  gl: "xfdashboard"
+  he: "xfdashboard"
+  id: "xfdashboard"
+  ie: "xfdashboard"
+  it: "xfdashboard"
+  ja: "xfdashboard"
+  ko: "xfdashboard"
+  lt: "xfdashboard"
+  nb: "xfdashboard"
+  nl: "xfdashboard"
+  oc: "xfdashboard"
+  pl: "xfdashboard"
+  pt: "xfdashboard"
+  pt-BR: "xfdashboard"
+  ro: "xfdashboard"
+  ru: "xfdashboard"
+  sk: "xfdashboard"
+  sl: "xfdashboard"
+  sq: "xfdashboard"
+  sr-Cyrl: "полетник иксфцеа"
+  sv: "xfdashboard"
+  tr: "xfdashboard"
+  uk: "xfdashboard"
+  zh-Hans-CN: "xfdashboard"
+Summary:
+  C: "Maybe a Gnome shell like dashboard for Xfce"
+  be-Cyrl: "Інтэрфейс Gnome shell для абалонкі Xfce"
+  bg: "Табло за управление за Xfce подобно на „Gnome Shell“"
+  ca: "Potser un tauler de control similar a Gnome Shell per a Xfce"
+  cs: "Řídicí panel pro Xfce podobný tomu z prostředí Gnome"
+  da: "Måske et instrumentbræt til Xfce i stil med det der findes i GNOME Shell"
+  de: "Ein Gnome Shell ähnliches Dashboard für Xfce"
+  el: "Ενδεχομένως ένα ταμπλό δραστηριοτήτων όμοιο με αυτό του κελύφους Gnome για το Xfce"
+  en-GB: "Maybe a Gnome shell like dashboard for Xfce"
+  es: "Un tablero para Xfce similar al de GNOME Shell"
+  et: "Gnome Shell'i sarnane töölaud Xfce4 jaoks"
+  eu: "Agian Gnome shell antzeko aginte-taula bat Xfcerako"
+  fr: "Peut-être un tableau de bord façon Gnome pour Xfce"
+  gl: "Un panel de control parecido ao intérprete de ordes Gnome para Xfce"
+  he: "אולי לוח מחוונים דומה Gnome עבור Xfce"
+  id: "Sebuah dasbor mirip Gnome shell untuk Xfce"
+  ie: "Un panel de control por Xfce in li stil de Gnome shell"
+  it: "Una dashboard per Xfce simile a Gnome shell"
+  ja: "Gnome シェル のような Xfce 向けダッシュボード"
+  ko: "xfce용 그놈 셸 유사 대시보드"
+  lt: "Galbūt, į Gnome apvalkalą panašus skydelis, skirtas Xfce"
+  nb: "Et oversiktsprogram for Xfce som kanskje ligner på Gnome-skallet"
+  nl: "Een bedieningspaneel voor Xfce dat lijkt op dat van Gnome Shell."
+  oc: "Benlèu una inspiracion de Gnome shell per Xfce"
+  pl: "Pulpit nawigacyjny dla Xfce podobny do powłoki Gnome"
+  pt: "Talvez um painel de controlo como o Gnome shell para o Xfce"
+  pt-BR: "Talvez um painel semelhante ao shell do Gnome para o Xfce"
+  ro: "Poate că un shell Gnome ca tablou de bord pentru Xfce"
+  ru: "Интерфейс GNOME shell, для среды Xfce"
+  sk: "Dashboard pre Xfce podobný Gnome shellu"
+  sl: "Morda nadzorna plošča podobna Gnome lupini za Xfce"
+  sq: "Një pult për Xfce-në, i ngjashëm ndoshta me shellin Gnome"
+  sr-Cyrl: "Полетник Иксфце-а који подсећа на Гномову шкољку"
+  sv: "Kanske en Gnome shell liknande dashboard för Xfce"
+  tr: "Xfce için belki Gnome shell'e benzeyen kumanda paneli"
+  uk: "Інтерфейс Gnome shell для середовища Xfce"
+  zh-Hans-CN: "也许是一个适用于 Xfce，像仪表板的 Gnome shell"
+Description:
+  C: "<p>Xfdashboard provides a GNOME shell dashboard like interface for use with Xfce desktop.</p><p>It can be configured to run to any keyboard shortcut and when executed provides an overview of applications currently open enabling the user to switch between different applications. The search feature works like Xfce's app finder which makes it convenient to search for and start applications.</p>"
+  be-Cyrl: "<p>Xfdashboard падае панэль інструментаў GNOME як інтэрфейс для XFCE.</p><p>Яе можна наладзіць для запуску любым спалучэннем клавіш. Пасля запуску забяспечваецца магчымасць прагляду запушчаных праграм і пераключэння паміж рознымі праграмамі. Функцыя пошуку працуе як Хfce App finder.</p>"
+  bg: "<p>Xfdashboard предлага GNOME shell подобно табло за управление, предназначено за Xfce.</p><p>Той може да бъде конфигуриран да стартира всеки на пряк път и когато се изпълни предоставя преглед на приложенията, които в момента са отворени, което позволява на потребителя да превключва между различни приложения. Функцията за търсене работи като търсачката на програми на Xfce, което го прави удобен за търсене и стартиране на приложения.</p>"
+  ca: "<p>Xfdashboard proporciona una interfície de tauler de control similar a Gnome Shell per utilitzar amb l'escriptori Xfce.</p><p>Pot configurar-se per a ésser executar amb qualsevol drecera de teclat i proporciona una vista ràpida de les aplicacions actualment obertes, permetent a l'usuari canviar entre elles. L'opció de cerca funciona com el cercador d'aplicacions de l'Xfce, cosa que la fa convenient per a buscar i iniciar aplicacions.</p>"
+  cs: "<p>Xfdashboard poskytuje řídicí panel podobně jako v prostředí GNOME pro použití v pracovním prostředí Xfce.</p><p>Lze jej konfigurovat ke spuštění libovolnou klávesovou zkratkou a při spuštění poskytuje přehled aktuálně otevřených aplikací, což uživateli umožňuje přepínat se mezi různými aplikacemi. Funkce hledání pracuje jako hledač aplikací pro Xfce, je tak vhodný pro hledání a spouštění aplikací.</p>"
+  da: "<p>Xfdashboard giver en grænseflade med et instrumentbræt til Xfce-skrivebordet i stil med det der findes i GNOME Shell.</p><p>Det kan konfigureres til at køre med en hvilken som helst tastaturgenvej og når den udføres vises en oversigt med programmer som er åbne så brugeren kan skifte mellem dem. Søgefunktionaliteten virker ligesom i Xfce's programfinder hvilket gør det nemt at søge efter og starte programmer.</p>"
+  de: "<p>Xfdashboard bietet ein GNOME Shell ähnliches Dashboard Interface für die Benützung mit dem Xfce Desktop an.</p><p>Es kann so konfiguriert werden, dass es auf jedem beliebigen Tastenkürzel läuft und bei der Ausführung einen Überblick über die derzeit geöffneten Anwendungen bietet, so dass der Benutzer zwischen verschiedenen Anwendungen wechseln kann. Die Suchfunktion funktioniert wie der App-Finder von Xfce, was das Suchen und Starten von Anwendungen bequem macht.</p>"
+  el: "<p>To xfdashboard παρέχει μια διεπαφή όμοια με την επισκόπηση δραστηριοτήτων του κελύφους GNOME προς χρήση με το περιβάλλον εργασίας Xfce.</p><p>Μπορεί να ρυθμιστεί για να εκτελείται με οποιαδήποτε συντόμευση του πληκτολογίου και όταν εκτελείται, παρέχει μια επισκόπηση των ανοιχτών εφαρμογών επιτρέποντας στο χρήστη τη δυνατότητα εναλλαγής μεταξύ των διαφορετικών εφαρμογών. Η λειτουργία αναζήτησης λειτουργεί όπως η εύρεση εφαρμογών του Xfce πράγμα που καθιστά βολική την αναζήτηση και την εκκίνηση εφαρμογών.</p>"
+  en-GB: "<p>Xfdashboard provides a GNOME shell dashboard like interface for use with Xfce desktop.</p><p>It can be configured to run to any keyboard shortcut and when executed provides an overview of applications currently open enabling the user to switch between different applications. The search feature works like Xfce's app finder which makes it convenient to search for and start applications.</p>"
+  es: "<p>Xfdashboard provee una interfaz similar al tablero de GNOME Shell para el escritorio Xfce.</p><p>Se puede configurar para que se ejecute con cualquier atajo de teclado. Al ejecutarse proporciona una vista general de las aplicaciones abiertas y permite al usuario cambiar entre diferentes aplicaciones. La función de búsqueda funciona como el buscador de aplicaciones de Xfce, lo que facilita la búsqueda y el inicio de aplicaciones.</p>"
+  et: "<p>Xfdashboard on Gnome Shell'i sarnane töölaud kasutamiseks Xfce4 graafilises liideses.</p><p>Seda võid seadistada kasutama iga klahvistiku kiirklahvi. Käivitamisel saad ülevaate kõikidest töös olevatest rakendustest, mis võimaldab sul neid hallata ning mugavalt nende vahel liikuda. Otsingufunktsionaalsus toimib sarnaselt Xfce rakenduste otsinguga ning see annab sulle mugava võimaluse rakendusi otsida ja käivitada.</p>"
+  eu: "<p>Xfdashboard GNOME shell interfazearen antzeko aginte-mahai bat hornitzen du Xfce mahaigainean erabiltzeko.</p><p>Edozein teklatu lasterbide exekutatzeko konfiguratu daiteke eta exekutatzerakoan unean irekitako aplikazioen ikuspegia ematen du, erabiltzaileari aplikazioen aldatzeko aukera emanez. Bilaketa ezaugarriak Xfceren aplikazio bilatzailea bezala funtzionatzen du, aplikazioak bilatzea eta abiaraztea erraztuz.</p>"
+  fr: "<p>Xfdashboard fournit une interface de tableau de bord façon GNOME Shell pour une utilisation avec le bureau Xfce.</p><p>Il peut être configuré pour fonctionner avec n’importe quel raccourci clavier et lorsqu’il est exécuté donne un aperçu des applications actuellement ouvertes permettant à l’utilisateur de basculer entre différentes applications. La fonction de recherche fonctionne comme l’application Finder de Xfce qui le rend pratique pour rechercher et démarrer des applications.</p>"
+  gl: "<p>O Xfdashboard fornece un interprete de ordes de panel de control Gnome para usar no escritorio Xfce</p><p>Pode configurarse para se executar con calquera atallo de teclado e cando se executa fornece unha visión xeral das aplicacións que están abertas permitindo ao usuario cambiar entre diferentes aplicacións. A función de busca funciona como buscador de aplicacións do Xfce o que fai que sexa útil para buscar e iniciar aplicacións.</p>"
+  he: "<p>Xfdashboard מספק ממשק דומה ללוח מחוונים של מעטפת GNOME לשימוש עם שולחן עבודה Xfce.</p><p>הוא ניתן להגדרה כך שירוץ מכל קיצור דרך במקלדת וכאשר מופעל הוא מספק סקירה של ישומים שכרגע פתוחים ומאפשר למשתמש לעבור בין ישומים שונים. תכונת החיפוש עובדת כמו מוצא הישומים של Xfce והופכת לנח חיפוש והתחלה של ישומים.</p>"
+  id: "<p>Xfdashboard menyediakan sebuah antarmuka mirip dasbor GNOME shell untuk digunakan dengan desktop Xfce.</p><p>Xfdashboard dapat dikonfigurasi untuk dijalankan melalui suatu pintasan papan tik, dan ketika dijalankan, akan menyediakan sebuah ikhtisar aplikasi-aplikasi yang sedang terbuka, memungkinkan pengguna untuk berpindah antar aplikasi yang berbeda. Fitur pencarian bekerja seperti pencari aplikasi Xfce yang memudahkan untuk mencari dan menjalankan aplikasi.</p>"
+  it: "<p>Xfdashboard fornisce una dashboard simile a GNOME shell che può essere utilizzata nell'ambiente Xfce.</p><p>Può essere configurato per essere avviato con qualunque scorciatoia da tastiera per provvedere una panoramica delle applicazioni aperte e l'abilità di passare da un'applicazione all'altra. La funzione di ricerca agisce come l'app finder di Xfce rendendola comoda per la ricerca e l'avvio delle applicazioni.</p>"
+  ja: "<p>Xfdashboard は GNOME shell ダッシュボードのような Xfce デスクトップで使用するためのインターフェースを提供します。</p><p>任意のショートカットキーで実行するように構成でき、実行すると現在アプリケーションの概要が表示され、ユーザーはさまざまなアプリケーションを切り替えることができます。検索機能は Xfce のアプリファインダーのように機能し、アプリケーションの検索と起動が便利になります。</p>"
+  ko: "<p>xf대시보드는 Xfce 데스크톱용 그놈 셸 대시보드 유사 인터페이스를 제공합니다.</p><p>실행할 바로가기 키를 설정할 수 있고 제각기 다른 프로그램을 전환할 수 있게 현재 열린 프로그램의 미리보기 화면을 보여줍니다. 검색 기능은 Xfce 앱 검색기처럼 동작하며, 검색을 간편하게 수행하고 프로그램을 쉽게 시작할 수 있게 해줍니다.</p>"
+  lt: "<p>Xfdashboard pateikia į Gnome apvalkalo skydelį panašią sąsają, skirtą naudoti Xfce darbalaukyje.</p><p>Skydelis gali būti susietas su bet kuriuo sparčiuoju klavišu, o jį paleidus, skydelis pateikia esamu metu atvertų programų apžvalgą, taip leisdamas naudotojui perjungti tarp įvairių programų. Paieškos ypatybė veikia taip pat, kaip ir Xfce programų paieška, dėl to, ją patogu naudoti programų paieškai bei paleidimui.</p>"
+  nb: "<p>Xfdashboard er et oversiktsprogram som ligner på GNOME-skallet, og kan brukes sammen med skrivebordsmiljøet Xfce.</p><p>Det kan settes opp til å kjøre programmer med hurtigtaster. Når oversiktsprogrammet starter viser det en liste over åpne programmer slik at man kan bytte mellom dem. Søkefunksjonen tilsvarer programfinneren i Xfce, og gjør det enkelt å søke etter og starte programmer.</p>"
+  nl: "<p>Xfdashboard is vergelijkbaar met het GNOME Shell-dashboard.</p><p>Het kan worden ingesteld om elke gewenste sneltoets uit te voeren en biedt een overzicht van thans geopende toepassingen, zodat de gebruiker tussen verschillende toepassingen kan schakelen. De zoekfunctie werkt als de toepassingenzoeker van Xfce, wat het makkelijk maakt om toepassingen te zoeken en te starten.</p>"
+  oc: "<p>Xfdashboard fornís una interfàcia de tablèu de bòrd inspirada de GNOME shell d’utilizar amb lo burèu Xfce.</p><p>Pòt èsser configurat per foncionar sus quin acorchi de clavièr que siá e quand es executat provesís una vista generala de las aplicacions actualament dobèrtas permetent a l'utilizaire de bascular entre diferentas aplicacions. La foncionalitat de recèrca fonciona coma lo cercador d'aplicacions de Xfce çò que fa venir aisit de la recèrca e aviada d'aplicacions.</p>"
+  pl: "<p>Xfdashboard dostarcza interfejs wzorowany na panelu powłoki GNOME do użycia w Xfce.</p><p>Może zostać skonfigurowany do uruchomienia pod dowolnym skrótem klawiszowym. Kiedy uruchomiony, wyświetla podgląd uruchomionych programów i pozwala na przełączanie pomiędzy nimi. Funkcja wyszukiwania działa podobnie do Wyszukiwarka programów Xfce, pozwalając szybciej uruchomić programy.</p>"
+  pt: "<p>O Xfdashboard fornece uma interface semelhante ao painel de controlo do GNOME para utilização com o ambiente de trabalho Xfce.</p><p>Pode ser configurado para executar qualquer tecla de atalho e quando executado, fornece uma visão geral das aplicações abertas no momento, permitindo ao utilizador trocar entre as diferentes aplicações. O recurso de pesquisa funciona como o localizador de aplicações do Xfce, o que torna mais conveniente pesquisar e iniciar aplicações.</p>"
+  pt-BR: "<p>O xfdashboard fornece um painel do shell do GNOME como interface para uso com a área de trabalho do Xfce.</p><p>Ele pode ser configurado para ser executado em qualquer atalho do teclado e, quando executado, fornece uma visão geral dos aplicativos atualmente abertos, permitindo que o usuário alterne entre diferentes aplicativos. O recurso de pesquisa funciona como o localizador de aplicativos do Xfce, o que facilita a pesquisa e o início de aplicativos.</p>"
+  ro: "<p>Xfdashboard oferă o interfață asemănătoare tabloului de bord GNOME shell pentru utilizarea cu mediul grafic de birou Xfce.</p><p>Acesta poate fi configurat pentru a rula la orice comandă rapidă de la tastatură și, atunci când este executat, oferă o prezentare generală a aplicațiilor deschise în prezent, permițând utilizatorului să comute între diferite aplicații. Funcția de căutare funcționează ca și căutătorul de aplicații al Xfce, ceea ce face ca căutarea și pornirea aplicațiilor să fie convenabilă.</p>"
+  ru: "<p>Xfdashboard представляет собой аналог обзорного режима GNOME shell для использования в окружении Xfce.</p><p>Он может быть сконфигурирован для работы с любым сочетанием клавиш и при выполнении обеспечивает обзор приложений открытых в настоящее время, позволяет пользователю переключаться между различными приложениями. Функция поиска работает как xfce App finder, что делает его удобным для поиска и запуска приложений.</p>"
+  sk: "<p>Xfdashboard poskytuje desktopu Xfce rozhranie podobné dashboardu GNOME shellu.</p><p>Môže byť nakonfigurovaný tak, aby sa spúšťal pomocou ľubovoľnej klávesovej skratky a po spustení poskytuje prehľad aktuálne otvorených aplikácií, čo umožňuje používateľovi prepínať medzi rôznymi aplikáciami. Funkcia vyhľadávania funguje ako vyhľadávač aplikácií Xfce, čo uľahčuje vyhľadávanie a spúšťanie aplikácií.</p>"
+  sl: "<p>Xfdashboard za namizje Xfce ponuja vmesnik v obliki nadzorne plošče, ki je podobna GNOME lupini</p><p>Mogoče ga je nastaviti za zaganjanje poljubnih bližnjic na tipkovnici in ko je zagnan ponuja pregled nad trenutno odprtimi aplikacijami, kar omogoča preklapljanje med njimi. Iskalnik deluje kot Xfce iskalnik programov in je primeren za iskanje in zagon programov.</p>"
+  sq: "<p>Xfdashboard furnizon një pult të ngjashëm me shellin GNOME për përdorim me desktopin Xfce.</p><p>Mund të formësohet për t’u vënë në punë me çfarëdo shkurtoreje tastiere dhe, kur ekzekutohet, furnizon një përmbledhje të aplikacioneve aktualisht të hapura, duke i bërë të mundur përdoruesit të kalojë nga një aplikacion në tjetrin. Veçoria e kërkimit funksionon në mënyrë të ngjashme me gjetësin e aplikacioneve të Xfce-së, çka e bën të lehtë kërkimin dhe nisjen e aplikacioneve.</p>"
+  sr-Cyrl: "<p>Полетник Иксфце-а је сучеље попут Гномове шкољке за употребу на радној површи Иксфце-а.</p><p>Може се подесити да се покреће на било коју пречицу дугмади, и када се изврши даје преглед тренутно отворених програма, омогућујући кориснику да прелази са једног програма на други. Претрага ради попут претраживача програма за Иксфце што чини полетника згодним за претрагу и покретање програма.</p>"
+  sv: "<p>Xfdashboard tillhandahåller ett GNOME shell liknande gränssnitt för användning med Xfce-skrivbordet.</p><p>Det kan konfigureras till att köra godtyckliga tangentbordsgenvägar, och ger vid körning en översikt av öppna program, vilket låter användaren växla mellan olika program. Sökfunktionen fungerar precis som Xfces programsökning, vilket gör det smidigt att söka efter och starta program.</p>"
+  tr: "<p>Xfdashboard, Xfce masaüstüyle kullanmak için GNOME kabuğu kumanda paneli benzeri arayüz sağlar.</p><p>Başlatıldığında, açık uygulamaları göstererek kullanıcının farklı uygulamalar arasında geçiş yapmasını sağlar ve herhangi bir klavye kısayolunu çalıştırmak üzere yapılandırılabilir. Arama özelliği, Xfce'nin uygulama bulucusu gibi çalışır, böylece uygulamaları başlatmak ve aramak kolaylaşır.</p>"
+  uk: "<p>Xfdashboard надає інтерфейс, схожий на панель оболонки GNOME, для використання з робочим столом Xfce.</p><p>Його можна налаштувати для запуску на будь-яку комбінацію клавіш і під час виконання надає можливість огляду програм, які зараз відкриті, що дозволяє користувачеві перемикатися між різними програмами. Функція пошуку працює як пошук додатків Xfce, що робить його зручним для пошуку та запуску програм.</p>"
+  zh-Hans-CN: "<p>Xfdashboard 提供了一个 GNOME shell 仪表盘的接口，用于与Xfce桌面使用。</p><p>可以将其配置为运行到任何键盘快捷键，并且在执行时可以概述当前打开的应用程序，从而使用户可以在不同的应用程序之间进行切换。 搜索功能的作用类似于 Xfce 的 app finder，它使搜索和启动应用程序变得非常方便。</p>"
+ProjectLicense: "GPL-2.0+"
+Url:
+  homepage: "https://docs.xfce.org/apps/xfdashboard/start/"
+  bugtracker: "https://gitlab.xfce.org/apps/xfdashboard/-/issues"
+  bugtracker: "https://github.com/gmc-holle/xfdashboard/issues"
+  help: "https://docs.xfce.org/apps/xfdashboard/manual"
+Keywords:
+  C:
+    - "window management"
+    - "application management"
+    - "organize"
+    - "search tool"
+    - "search"
+Icon:
+  cached:
+    - name: "org.xfce.xfdashboard.png"
+      width: 48
+      height: 48
+    - name: "org.xfce.xfdashboard.png"
+      width: 64
+      height: 64
+    - name: "org.xfce.xfdashboard.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "xfdashboard/icons/48x48/org.xfce.xfdashboard.png"
+      width: 48
+      height: 48
+    - url: "xfdashboard/icons/64x64/org.xfce.xfdashboard.png"
+      width: 64
+      height: 64
+    - url: "xfdashboard/icons/128x128/org.xfce.xfdashboard.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "org.xfce.xfdashboard.desktop"
+Provides:
+  binaries:
+    - "xfdashboard"
+Releases:
+  - version: "1.0.0"
+    type: stable
+    unix-timestamp: 1660301987
+    description:
+      C: "<p>This stable release is the first major one :)</p>"
+  - version: "0.9.91"
+    type: stable
+    unix-timestamp: 1657872321
+    description:
+      C: "<p>This release candidate adds a new last-minute feature with adding new actions for key binding as weill as lots of bug fixes.</p>"
+  - version: "0.9.90"
+    type: stable
+    unix-timestamp: 1646385254
+    description:
+      C: "<p>This release candidate adds a new property \"visibility\" to all actors and fixes compiler warnings.</p>"
+  - version: "0.9.5"
+    type: stable
+    unix-timestamp: 1633152304
+    description:
+      C: "<p>This unstable development version fixes the mode to run in background.</p>"
+  - version: "0.9.4"
+    type: stable
+    unix-timestamp: 1632293693
+    description:
+      C: "<p>This unstable development version introduces a new plugin to pin windows on secondary monitors automatically.</p>"
+  - version: "0.9.3"
+    type: stable
+    unix-timestamp: 1619428997
+    description:
+      C: "<p>This unstable development version improves window placement and a new search plugin looking for matches against the recently used documents.</p>"
+  - version: "0.9.2"
+    type: stable
+    unix-timestamp: 1617869265
+    description:
+      C: "<p>This unstable development version completes gradients with linear gradients for outline and background filling.</p>"
+  - version: "0.9.1"
+    type: stable
+    unix-timestamp: 1616140047
+    description:
+      C: "<p>This unstable development version introduces completes turning libxfdashboard into a real library and introduces path gradients for outlines.</p>"
+  - version: "0.9.0"
+    type: stable
+    unix-timestamp: 1614942988
+    description:
+      C: "<p>This unstable development version introduces nothing user visible but begin moving libxfdashboard into a real library.</p>"
+  - version: "0.8.1"
+    type: stable
+    unix-timestamp: 1614859879
+    description:
+      C: "<p>This stable version fixes a bug and replaces AppInfo with AppStream metainfo.</p>"
+  - version: "0.8.0"
+    type: stable
+    unix-timestamp: 1608711235
+    description:
+      C: "<p>This stable version introduces lots of new features like animations, pop-up menus, multiple backend and support for jumplists etc. It also includes lots of new and updated translations.</p>"
+  - version: "0.6.1"
+    type: stable
+    unix-timestamp: 1482422594
+    description:
+      C: "<p>This stable version fixes a bug setting the correct default applications at first use.</p>"
+  - version: "0.6.0"
+    type: stable
+    unix-timestamp: 1463772864
+    description:
+      C: "<p>This stable version introduces lots of new features like plugins and application tracker. It also contains a huge collection of other larger and smaller improvements.</p>"

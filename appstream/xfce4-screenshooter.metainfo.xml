@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2014 Eric Koegel <eric.koegel@gmail.com> -->
+<!-- Copyright 2014 Simon Steinbeiss <simon@xfce.org> -->
+<!-- Copyright 2019 Andre Miranda <andreldm@xfce.org> -->
+<component type="desktop-application">
+  <id>org.xfce.screenshooter</id>
+  <metadata_license>CC-BY-3.0</metadata_license>
+  <project_license>GPL-2.0+</project_license>
+  <name>xfce4-screenshooter</name>
+  <name xml:lang="zh-Hant-TW">xfce4-screenshooter</name>
+  <name xml:lang="zh-Hans-CN">xfce4-screenshooter</name>
+  <name xml:lang="vi">xfce4-screenshooter</name>
+  <name xml:lang="uk">xfce4-screenshooter</name>
+  <name xml:lang="ug">xfce4-screenshooter</name>
+  <name xml:lang="tr">xfce4-screenshooter</name>
+  <name xml:lang="th">xfce4-screenshooter</name>
+  <name xml:lang="sv">xfce4-screenshooter</name>
+  <name xml:lang="sr-Cyrl">Сликар радне површи иксфцеа4</name>
+  <name xml:lang="sq">xfce4-screenshooter</name>
+  <name xml:lang="sl">xfce4-screenshooter</name>
+  <name xml:lang="sk">xfce4-screenshooter</name>
+  <name xml:lang="ru">xfce4-screenshooter</name>
+  <name xml:lang="ro">xfce4-screenshooter</name>
+  <name xml:lang="pt">xfce4-screenshooter</name>
+  <name xml:lang="pt-BR">xfce4-screenshooter</name>
+  <name xml:lang="pl">xfce4-screenshooter</name>
+  <name xml:lang="oc">capturador d’ecran-wfce4</name>
+  <name xml:lang="nl">xfce4-schermafdrukker</name>
+  <name xml:lang="nb">xfce4-screenshooter</name>
+  <name xml:lang="lv">xfce4-screenshooter</name>
+  <name xml:lang="lt">xfce4-screenshooter</name>
+  <name xml:lang="lo">xfce4-screenshooter</name>
+  <name xml:lang="ko">xfce4-screenshooter</name>
+  <name xml:lang="kk-Cyrl">xfce4-screenshooter</name>
+  <name xml:lang="ka">xfce4-screenshooter</name>
+  <name xml:lang="ja">xfce4-screenshooter</name>
+  <name xml:lang="it">xfce4-screenshooter</name>
+  <name xml:lang="id">xfce4-screenshooter</name>
+  <name xml:lang="hu">xfce4-screenshooter</name>
+  <name xml:lang="he">xfce4-screenshooter</name>
+  <name xml:lang="gl">xfce4-screenshooter</name>
+  <name xml:lang="fr">xfce4-screenshooter</name>
+  <name xml:lang="eu">xfce4-screenshooter</name>
+  <name xml:lang="et">xfce4-screenshooter</name>
+  <name xml:lang="es">Capturador de pantalla de xfce4</name>
+  <name xml:lang="en-GB">xfce4-screenshooter</name>
+  <name xml:lang="el">xfce4-screenshooter</name>
+  <name xml:lang="de">xfce4-screenshooter</name>
+  <name xml:lang="da">xfce4-screenshooter</name>
+  <name xml:lang="cs">xfce4-screenshooter</name>
+  <name xml:lang="ca">xfce4-screenshooter</name>
+  <name xml:lang="bg">xfce4-screenshooter</name>
+  <summary>Application and panel plugin to take screenshots</summary>
+  <summary xml:lang="zh-Hant-TW">用來拍攝螢幕截圖的應用程式與面板外掛程式</summary>
+  <summary xml:lang="zh-Hans-CN">用于截屏的应用程序和面板插件</summary>
+  <summary xml:lang="vi">Ứng dụng và phần mở rộng bảng điều khiển để chụp màn hình</summary>
+  <summary xml:lang="uk">Програма та розширення панелі для створення знімків екрану</summary>
+  <summary xml:lang="ug">ئېكران كەسمىسى تۇتىدىغان پىروگرامما ۋە كۆزنەكچە قىستۇرمىسى</summary>
+  <summary xml:lang="tr">Ekran görüntüsü alacak uygulama ve panel eklentisi</summary>
+  <summary xml:lang="th">แอปพลิเคชันและปลั๊กอินของพาเนลสำหรับใช้จับภาพหน้าจอ</summary>
+  <summary xml:lang="sv">Program och panelinsticksmodul för att ta skärmbilder</summary>
+  <summary xml:lang="sr-Cyrl">Програм и прикључак полице за сликање радне површи</summary>
+  <summary xml:lang="sq">Aplikacion dhe shtojcë paneli për të bërë foto ekrani</summary>
+  <summary xml:lang="sl">Program za zajem slike zaslona</summary>
+  <summary xml:lang="sk">Aplikácia a doplnok panela na zachytenie snímok obrazovky</summary>
+  <summary xml:lang="ru">Приложение и модуль панели для создания снимков экрана</summary>
+  <summary xml:lang="ro">Aplicație și modul plugin pentru panou pentru a face capturi de ecran</summary>
+  <summary xml:lang="pt">Plugin de aplicação e painel para tirar capturas de ecrã</summary>
+  <summary xml:lang="pt-BR">Aplicativo e plugin de painel para tirar capturas de tela</summary>
+  <summary xml:lang="pl">Program i wtyczka panelu do przechwytywania obrazu</summary>
+  <summary xml:lang="oc">Aplicacion e empeuton de panèl per prendre de capturas d’ecran</summary>
+  <summary xml:lang="nl">Toepassing en werkbalkinvoegsel om schermafdrukken te maken</summary>
+  <summary xml:lang="nb">Program og paneltillegg for å ta skjermbilder</summary>
+  <summary xml:lang="lv">Lietotne un paneļa spraudnis ekrānattēlu uzņemšanai</summary>
+  <summary xml:lang="lt">Programa ir skydelio įskiepis, skirti daryti ekrano kopijas</summary>
+  <summary xml:lang="lo">ແອັບພລິເຄຊັນ ແລະ ປລັກອິນແຖບພາເນລສຳລັບຖ່າຍຮູບໜ້າຈໍ</summary>
+  <summary xml:lang="ko">스크린샷을 촬영하는 프로그램과 패널 플러그인</summary>
+  <summary xml:lang="kk-Cyrl">Скриншоттарды түсіруге арналған қолданба және панель плагині</summary>
+  <summary xml:lang="ja">スクリーンショットを撮るためのアプリケーションとパネルプラグイン</summary>
+  <summary xml:lang="it">Applicazione e componente aggiuntivo per il pannello per cattuare instantanee</summary>
+  <summary xml:lang="id">Aplikasi dan plugin panel untuk mengambil tangkapan layar</summary>
+  <summary xml:lang="hu">Képernyőképek készítésére szolgáló alkalmazás és panelbővítmény</summary>
+  <summary xml:lang="he">ישום ותוסף לוח לביצוע צילום מסך</summary>
+  <summary xml:lang="gl">Aplicación e engadido de panel para tomar capturas de pantalla</summary>
+  <summary xml:lang="fr">Greffon d’application et de panneau pour prendre des captures d’écran</summary>
+  <summary xml:lang="fi">Sovellus ja paneeliliitännäinen kuvakaappauksien ottamiseksi</summary>
+  <summary xml:lang="eu">Aplikazioa eta paneleko plugina pantaila-argazkiak ateratzeko</summary>
+  <summary xml:lang="et">Rakendus ja ribaplugin kuvatõmmiste tegemiseks</summary>
+  <summary xml:lang="es">Complemento de aplicación y panel para realizar capturas de pantalla</summary>
+  <summary xml:lang="en-GB">Application and panel plugin to take screenshots</summary>
+  <summary xml:lang="el">Εφαρμογή και πρόσθετο στο ταμπλό για τη λήψη στιγμιότυπου της οθόνης</summary>
+  <summary xml:lang="de">Anwendung und Panel-Plugin zur Aufnahme von Bildschirmfotos</summary>
+  <summary xml:lang="da">Program og panelplugin til at tage skærmbilleder</summary>
+  <summary xml:lang="cs">Aplikace a zásuvný modul panelu pro pořizování snímků obrazovky</summary>
+  <summary xml:lang="ca">Aplicació i complement del panell per fer captures de pantalla</summary>
+  <summary xml:lang="bg">Приложение и добавка за панела за правене на екранни снимки</summary>
+  <description>
+    <p>Allows you to capture the entire screen, the active window
+        or a selected region. You can set the delay that elapses before the screenshot
+        is taken and the action that will be done with the screenshot: save it to a file,
+        copy it to the clipboard, open it using another application, or use your
+        creativity with custom actions.
+    </p>
+    <p xml:lang="zh-Hant-TW">讓您可以截取整個螢幕、作用中的視窗或是選定的範圍。您可以設定在螢幕截圖前所要經過的延遲時間與螢幕截圖後所要進行的動作：將其儲存為檔案、複製到剪貼簿、使用其他應用程式開啟它，或透過自訂動作發揮您的創造力。</p>
+    <p xml:lang="zh-Hans-CN">允许您捕捉整个屏幕，活动窗口或选定区域。您可以设置屏幕截图之前经过的延迟时间和屏幕截图后所执行的操作：将其保存到 PNG 文件，将其复制到剪贴板，使用其他应用程序打开它，或者发挥您的创造力来定制动作。</p>
+    <p xml:lang="vi">Cho phép chụp toàn bộ màn hình, cửa sổ đang kích hoạt hoặc vùng chọn. Bạn có thể đặt độ trễ trước khi chụp và hành động sau khi chụp: lưu vào tập tin, sao chép vào bộ đệm, mở bằng ứng dụng khác, hoặc dùng hành động tùy chỉnh.</p>
+    <p xml:lang="uk">Дозволяє захопити весь екран, активне вікно або вибрану область. Ви можете задати затримку перед створенням знімка екрана і дію, яка буде виконана зі знімком: зберегти його у файл, скопіювати в буфер обміну, відкрити за допомогою іншої програми або проявити свою творчість, застосувавши власні дії.</p>
+    <p xml:lang="ug">پۈتكۈل ئېكران، ئاكتىپ كۆزنەك ۋە تاللانغان دائىرىدىن سۈرەت تۇتۇشقا يول قويىدۇ. ئېكراندىن سۈرەت تۇتۇشتىن ئىلگىرى كېچىكتۈرىدىغان ۋاقىت ۋە ئېكران كەسمىسىنى تۇتقاندىن كېيىن ئىجرا قىلىدىغان مەشغۇلاتنى تەڭشىيەلەيسىز: ئۇنى ھۆججەتكە ساقلاپ، چاپلاش تاختىسىغا كۆچۈرۈپ، باشقا پىروگراممىدا ئېچىپ ياكى ئىجادچانلىقىڭىزنى جارى قىلدۇرۇپ ئىختىيارى مەشغۇلات ئېلىپ بارالايسىز.</p>
+    <p xml:lang="tr">Tüm ekranı, etkin pencereyi veya seçili bölgeyi yakalamanızı sağlar. Ekran görüntüsü alınmadan önce geçecek gecikmeyi ve ekran görüntüsüyle yapılacak eylemi ayarlayabilirsiniz: bir dosyaya kaydedin, panoya kopyalayın, başka bir uygulamayı kullanarak açın veya özel eylemlerle yaratıcılığınızı kullanın.</p>
+    <p xml:lang="th">ให้คุณสามารถจับภาพทั้งหน้าจอ หรือภาพหน้าต่างที่แอคทีฟ หรือพื้นที่ที่เลือก คุณสามารถกำหนดให้หน่วงเวลาก่อนที่จะจับภาพ และกำหนดการกระทำที่จะทำกับภาพหน้าจอที่จับได้: บันทึกลงในแฟ้ม, คัดลอกลงในคลิปบอร์ด, เปิดด้วยแอปพลิเคชันอื่น, หรือใช้ความคิดสร้างสรรค์ของคุณกำหนดการกระทำเอง</p>
+    <p xml:lang="sv">Tillåter dig att fånga hela skärmen, det aktiva fönstret eller en vald region. Du kan ställa in fördröjningen som ska gå innan skärmdumpen tas och åtgärden som kommer att göras med skärmdumpen: spara den i en fil, kopiera den till urklipp, öppna den med ett annat program eller använd din kreativitet med anpassade åtgärder.</p>
+    <p xml:lang="sr-Cyrl">Омогућава сликање целог заслона, радног прозора или одређене области. Можете поставити одгоду до тренутка сликања и дејство над готовом сликом: сачувати је у датотеку, умножити је у спремиште исечака, отворити је неким програмом, или користите своје стваралаштво за одређивање произвољне радње.</p>
+    <p xml:lang="sq">Ju lejon të regjistroni krejt ekranin, dritaren aktive, ose një zonë që përzgjidhni. Mund të caktoni vonesën që ndodh para se të bëhet fotoja e ekranit dhe veprimit që do të kryhet me foton e ekranit: ruajtje në një kartelë, kopjim në të papastër, hapje me një tjetër aplikacion, ose përdorim të frymës tuaj krijuese përmes veprimesh vetjake.</p>
+    <p xml:lang="sk">Umožňuje zachytiť celú obrazovku, aktívne okno alebo vybranú oblasť. Môžete nastaviť oneskorenie, ktoré uplynie pred snímaním obrazovky a akciu, ktorá sa uskutoční pomocou snímky obrazovky: Uložte ju do súboru, skopírujte ju do schránky, otvorte ju pomocou inej aplikácie alebo použite svoju kreativitu s vlastnými akciami.</p>
+    <p xml:lang="ru">Позволяет захватывать весь экран, активное окно или выбранную область. Вы можете задать задержку, которая проходит до того, как будет сделан снимок экрана, и действие, которое будет выполнено со снимком экрана: сохранить его в файл, скопировать в буфер обмена, открыть с помощью другого приложения или использовать свое творчество для пользовательских действий.</p>
+    <p xml:lang="ro">Vă permite să capturați întregul ecran, fereastra activă sau o regiune selectată. Puteți stabili întârzierea care se scurge înainte ca captura de ecran să fie făcută și acțiunea care va fi efectuată cu captura de ecran: salvați-o într-un fișier, copiați-o în clipboard, deschideți-o utilizând o altă aplicație sau folosiți-vă creativitatea cu acțiuni personalizate.</p>
+    <p xml:lang="pt">Permite-lhe capturar o ecrã inteiro, a janela ativa ou uma região selecionada. Pode definir o atraso que decorre antes de a captura de ecrã ser tirada e a ação que será executada com a captura de ecrã: guardá-la num ficheiro, copiá-la para a área de transferência, abri-la noutra aplicação ou usar a sua criatividade com ações personalizadas.</p>
+    <p xml:lang="pt-BR">Permite capturar a tela inteira, a janela ativa ou uma região selecionada. Você pode definir o atraso que decorre antes da captura de tela ser feita e a ação que será realizada com a captura de tela: salvá-la em um arquivo, copiá-la para a área de transferência, abri-la usando outro aplicativo ou usar sua criatividade com ações personalizadas.</p>
+    <p xml:lang="pl">Pozwala na przechwycenie całego ekranu, aktywnego okna lub zaznaczonego obszaru. Możesz ustawić opóźnienie, które musi upłynąć przed wykonaniem zrzutu ekranu, oraz czynności, które będą podjęte z wykonanym zrzutem ekranu: zapisanie do pliku, skopiowanie do schowka, otworzenie za pomocą innego programu lub użycie kreatywności poprzez niestandardowe czynności.</p>
+    <p xml:lang="oc">Permet de capturar l'ecran entièr, la fenèstra activa o una region seleccionada. Podètz definir lo retard que passa abans que la captura d'ecran siá presa e l'accion que serà faita amb la captura d'ecran : l'enregistrar dins un fichièr, la copiar dins lo quichapapièrs, la dobrir en utilizant una autra aplicacion, o utilizar vòstra creativitat amb d'accions personalizadas.</p>
+    <p xml:lang="nl">Stelt u in staat om een schermafdruk te maken van het gehele scherm, het actieve venster of een gekozen gedeelte van het scherm. U kunt de vertraging instellen voordat de schermafdruk wordt gemaakt, alsook de actie die met de schermafdruk zal worden ondernomen: sla hem op als een bestand, kopieer hem naar het klembord, open hem met een andere toepassing of gebruik uw creativiteit met eigen acties.</p>
+    <p xml:lang="nb">Gjør det mulig å fange hele skjermen, det aktive vinduet eller et utvalgt område. Du kan velge tidsforsinkelse før skjermbildet tas og handlingen som skal utføres etterpå: Lagre til en bildefil, kopiere til utklippstavlen, åpne med et annet program, eller være kreativ med selvvalgte handlinger.</p>
+    <p xml:lang="lv">Ļauj uzņemt visu ekrānu, aktīvo logu vai atlasītu apgabalu. Varat iestatīt aizturi pirms ekrānattēla uzņemšanas un darbību, kas tiks veikta ar ekrānattēlu: saglabāt datnē, kopēt starpliktuvē, atvērt citā lietotnē vai izmantot savu radošumu ar pielāgotām darbībām.</p>
+    <p xml:lang="lt">Leidžia jums daryti viso ekrano, aktyvaus lango ar pasirinktos srities ekrano kopijas. Galite nustatyti delsą, po kurios bus padaryta ekrano kopija ir su ekrano kopija atliekamas veiksmas: įrašyti į failą, kopijuoti į iškarpinę, atverti naudojant kitą programą, arba išreikškite savo kūrybingumą naudodami tinkintus veiksmus.</p>
+    <p xml:lang="lo">ຊ່ວຍໃຫ້ທ່ານສາມາດຖ່າຍຮູບໜ້າຈໍທັງໝົດ, ໜ້າຕ່າງທີ່ໃຊ້ງານຢູ່ ຫຼື ຂົງເຂດທີ່ເລືອກ. ທ່ານສາມາດຕັ້ງເວລາປະວິງກ່ອນຈະຖ່າຍ ແລະ ກຳນົດສິ່ງທີ່ຈະເຮັດກັບຮູບໜ້າຈໍໄດ້: ບັນທຶກເປັນໄຟລ໌, ສຳເນົາໄປຍັງຄລິບບອດ, ເປີດດ້ວຍແອັບພລິເຄຊັນອື່ນ ຫຼື ໃຊ້ຄວາມຄິດສ້າງສັນຂອງທ່ານກັບການດຳເນີນການກຳນົດເອງ.</p>
+    <p xml:lang="ko">전체 화면, 활성 창 또는 선택한 영역을 캡처할 수 있습니다. 스크린샷을 찍기 전 지연 시간과 스크린샷을 처리할 작업을 설정할 수 있습니다. 파일로 저장하거나, 클립보드에 복사하거나, 다른 애플리케이션에서 열거나, 사용자 지정 작업을 통해 창의적인 작업을 수행할 수도 있습니다.</p>
+    <p xml:lang="kk-Cyrl">Бүкіл экранды, белсенді терезені немесе таңдалған аймақты түсіруге мүмкіндік береді. Скриншотты түсіргенге дейінгі кідірісті және скриншотпен орындалатын әрекетті орнатуға болады: оны файлға сақтау, алмасу буферіне көшіру, басқа қолданба арқылы ашу немесе таңдауыңызша әрекеттермен шығармашылығыңызды пайдалану.</p>
+    <p xml:lang="ja">画面全体、アクティブウィンドウ、選択した領域をキャプチャできます。スクリーンショットを撮るまでの遅延時間と、スクリーンショットに実行するアクションを設定できます。ファイルに保存、クリップボードにコピー、別のアプリケーションで開く、カスタム アクションを実行、などができます。</p>
+    <p xml:lang="it">Permette di catturare l'intero schermo, la finestra attiva o una parte selezionata. Si può impostare il ritardo di acquisizione e l'azione da compiere con l'istantanea: salvarla come file, copiarla negli appunti, aprirla con un'altra applicazione, oppure usare delle azioni personalizzate.</p>
+    <p xml:lang="id">Memungkinkan Anda untuk menangkap seluruh layar, jendela aktif, atau wilayah yang dipilih. Anda dapat mengatur penundaan yang berlalu sebelum tangkapan layar diambil dan tindakan yang akan dilakukan dengan tangkapan layar: menyimpannya ke berkas, menyalinnya ke papan klip, membukanya menggunakan aplikasi lain, atau menggunakan kreativitas Anda dengan tindakan kustom.</p>
+    <p xml:lang="hu">Lehetővé teszi képernyőkép készítését a teljes képernyőről, az aktív ablakról vagy egy kiválasztott területről. Megadhatja a képernyőkép elkészítése előtti várakozás idejét és a a képernyőkép elkészítése után végrehajtandó műveletet: mentés PNG-fájlba, másolás vágólapra, megnyitás egy másik alkalmazással, vagy használja a kreativitását az egyéni műveletekkel.</p>
+    <p xml:lang="he">מאפשר לך לצלם את כל המסך, החלון הפעיל או איזור נבחר. אתה יכול לקבוע את ההשהיה לפני ביצוע צילום המסך ואת הפעולה שתבוצע עם הצילום: לשמור אותו לקובץ, להעתיק אותו ללוח הגזירים, לפתוח אותו עם ישום אחר, או להשתמש ביצירתיות שלך עם פעולות מותאמות אישית.</p>
+    <p xml:lang="gl">Permite capturar toda a pantalla, a xanela activa ou unha rexión seleccionada. Pode estabelecer o atraso que transcorre antes de que se tome a captura de pantalla e a acción que se fará coa captura de pantalla: gardala nun ficheiro, copiala no portapapeis, abrila mediante outra aplicación ou utilizar a súa creatividade con accións personalizadas.</p>
+    <p xml:lang="fr">Permet de capturer l’écran entier, la fenêtre active ou une zone sélectionnée. Vous pouvez définir le délai qui s’écoule avant la capture d’écran et l’action qui sera effectuée avec la capture d’écran : l’enregistrer dans un fichier, la copier dans le presse-papiers, l’ouvrir dans une autre application ou faire preuve de créativité avec des actions personnalisées.</p>
+    <p xml:lang="eu">Pantaila osoa, leiho aktiboa edo hautatutako eremu bat kapturatzeko aukera ematen du. Pantaila-argazkia atera aurretik igarotzen den atzerapena eta pantaila-argazkiarekin egingo den ekintza ezar ditzakezu: fitxategi batean gorde, arbelera kopiatu, beste aplikazio batekin ireki edo zure sormena erabili ekintza pertsonalizatuekin.</p>
+    <p xml:lang="et">Võimaldab sul jäädvustada pildiks tervet ekraani, aktiivset aknent või valitud ala. Sa saad määrata viivituse enne pildi jäädvustamist ning tegevuse, mida soovid teha pärast seda. Selleks võib olla salvestamine failina, kopeerimine lõikelauale või avamine muu rakendusega. Lisaks saad vastavalt oma vajadustele luua erinevaid uusi pildistusjärgseid tegevusi.</p>
+    <p xml:lang="es">Le permite capturar la pantalla completa, la ventana activa o una región seleccionada. Puede configurar el retraso que transcurre antes de que se tome la captura de pantalla y la acción que se realizará con la captura de pantalla: guardarla en un archivo, copiarla al portapapeles, abrirla usando otra aplicación o usar su creatividad con acciones personalizadas.</p>
+    <p xml:lang="en-GB">Allows you to capture the entire screen, the active window or a selected region. You can set the delay that elapses before the screenshot is taken and the action that will be done with the screenshot: save it to a file, copy it to the clipboard, open it using another application, or use your creativity with custom actions.</p>
+    <p xml:lang="el">Σας επιτρέπει να αποτυπώσετε ολόκληρη την οθόνη, το ενεργό παράθυρο ή μια επιλεγμένη περιοχή. Μπορείτε να ρυθμίσετε την χρονική καθυστέρηση πριν από την λήψη καθώς και την ενέργεια που θα ακολουθήσει: αποθήκευση σε αρχείο, αντιγραφή στο πρόχειρο, άνοιγμα με άλλη εφαρμογή ή χρησιμοποιήστε τη δημιουργικότητά σας με προσαρμοσμένες ενέργειες.</p>
+    <p xml:lang="de">Ermöglicht die Aufnahme des gesamten Bildschirms, des aktiven Fensters oder eines ausgewählten Bereichs. Sie können die Verzögerung einstellen, die vergeht, bevor das Bildschirmfoto gemacht wird, und die Aktion, die mit dem Bildschirmfoto durchgeführt wird: Speichern Sie es in eine Datei, kopieren Sie es in die Zwischenablage, öffnen Sie es mit einer anderen Anwendung oder oder lassen Sie Ihrer Kreativität freien Lauf mit benutzerdefinierten Aktionen.</p>
+    <p xml:lang="da">Lader dig indfange hele skærmen, det aktive vindue eller et udvalgt område. Du kan indstille forsinkelsen før billedet tages samt hvad der gøres med billedet når det er taget: gem det som en fil, kopier det til udklipsholderen, åbn det med et andet program eller brug din kreativitet med tilpasset handlinger.</p>
+    <p xml:lang="cs">Umožňuje zachytit celou obrazovku, aktivní okno nebo vybranou oblast. Můžete nastavit prodlevu před pořízením snímku a akci, která se provede na snímku obrazovky: uložení snímku do souboru, zkopírování do schránky, otevření v jiné aplikaci nebo zpracování pomocí vlastních akcí.</p>
+    <p xml:lang="ca">Permet capturar tota la pantalla, la finestra activa o una regió seleccionada. Podeu establir el retard que transcorre abans que es faci la captura i l'acció que se'n farà: deseu-la en un fitxer, copieu-la al porta-retalls, obriu-la amb una altra aplicació o useu la vostra creativitat amb accions personalitzades.</p>
+    <p xml:lang="bg">Позволява ви да заснемете целия екран, активния прозорец или избрана област. Можете да зададете забавянето, което изтича преди заснемането на екранната снимка, и действието, което ще бъде извършено с екранната снимка: запишете я във файл, копирайте я в клипборда, отворете я с друго приложение или използвайте креативността си с персонализирани действия.</p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://docs.xfce.org/_media/apps/screenshooter/xfce4-screenshooter-dialog1.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://docs.xfce.org/apps/screenshooter/start</url>
+  <url type="bugtracker">https://gitlab.xfce.org/apps/xfce4-screenshooter</url>
+  <url type="help">https://docs.xfce.org/apps/screenshooter/start</url>
+  <url type="donation">https://docs.xfce.org/contribute/start#donations</url>
+  <url type="translate">https://www.transifex.com/xfce/xfce-apps/xfce4-screenshooter/</url>
+  <provides>
+    <binary>xfce4-screenshooter</binary>
+  </provides>
+  <project_group>Xfce</project_group>
+  <update_contact>xfce4-dev@xfce.org</update_contact>
+  <translation type="gettext">xfce4-screenshooter</translation>
+  <launchable type="desktop-id">xfce4-screenshooter.desktop</launchable>
+</component>

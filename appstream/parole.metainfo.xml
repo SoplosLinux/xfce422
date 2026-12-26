@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2014-2020 Sean Davis <bluesabre@xfce.org> and Simon Steinbeiß <simon@xfce.org> -->
+<component type="desktop-application">
+  <id>org.xfce.Parole</id>
+  <metadata_license>CC-BY-3.0</metadata_license>
+  <project_license>GPL-2.0+</project_license>
+  <name>Parole</name>
+  <name xml:lang="zh-Hant-TW">Parole</name>
+  <name xml:lang="zh-Hans-CN">Parole</name>
+  <name xml:lang="vi">Parole</name>
+  <name xml:lang="uk">Parole</name>
+  <name xml:lang="ug">Parole</name>
+  <name xml:lang="tr">Parole</name>
+  <name xml:lang="th">Parole</name>
+  <name xml:lang="sv">Parole</name>
+  <name xml:lang="sr-Cyrl">Часноречац</name>
+  <name xml:lang="sq">Parole</name>
+  <name xml:lang="sl">Parole</name>
+  <name xml:lang="sk">Parole</name>
+  <name xml:lang="ru">Parole</name>
+  <name xml:lang="ro">Parole</name>
+  <name xml:lang="pt">Parole</name>
+  <name xml:lang="pt-BR">Parole</name>
+  <name xml:lang="pl">Parole</name>
+  <name xml:lang="oc">Parole</name>
+  <name xml:lang="nl">Parole</name>
+  <name xml:lang="nb">Parole</name>
+  <name xml:lang="lv">Parole</name>
+  <name xml:lang="lt">Parole</name>
+  <name xml:lang="lo">Parole</name>
+  <name xml:lang="ko">빠롤</name>
+  <name xml:lang="kk-Cyrl">Parole</name>
+  <name xml:lang="ka">Parole</name>
+  <name xml:lang="ja">Parole</name>
+  <name xml:lang="it">Parole</name>
+  <name xml:lang="hr">Parole</name>
+  <name xml:lang="he">Parole</name>
+  <name xml:lang="gl">Parole</name>
+  <name xml:lang="fr">Parole</name>
+  <name xml:lang="fi">Parole</name>
+  <name xml:lang="eu">Parole</name>
+  <name xml:lang="et">Parole</name>
+  <name xml:lang="es">Parole</name>
+  <name xml:lang="en-GB">Parole</name>
+  <name xml:lang="el">Parole</name>
+  <name xml:lang="de">Parole</name>
+  <name xml:lang="da">Parole</name>
+  <name xml:lang="cs">Parole</name>
+  <name xml:lang="ca">Parole</name>
+  <name xml:lang="bg">Parole</name>
+  <summary>Modern and simple media player</summary>
+  <summary xml:lang="zh-Hant-TW">現代且簡潔的媒體播放程式</summary>
+  <summary xml:lang="zh-Hans-CN">现代且简约的媒体播放器</summary>
+  <summary xml:lang="vi">Trình phát media hiện đại và đơn giản</summary>
+  <summary xml:lang="uk">Сучасний і простий медіапрогравач</summary>
+  <summary xml:lang="ug">زامانىۋى ۋە ئاددىي ۋاسىتە قويغۇچ</summary>
+  <summary xml:lang="tr">Modern ve basit medya oynatıcısı</summary>
+  <summary xml:lang="th">โปรแกรมเล่นสื่อที่ทันสมัยและเรียบง่าย</summary>
+  <summary xml:lang="sv">Modern och simpel mediaspelare</summary>
+  <summary xml:lang="sr-Cyrl">Савремен и једноставан извођач снимака</summary>
+  <summary xml:lang="sq">Lojtës modern dhe i thjeshtë mediash </summary>
+  <summary xml:lang="sl">Sodoben in preprost predvajalnik vsebin</summary>
+  <summary xml:lang="sk">Moderný a jednoduchý prehrávač médií</summary>
+  <summary xml:lang="ru">Современный и простой медиапроигрыватель</summary>
+  <summary xml:lang="ro">Reproducător multimedia simplu și modern</summary>
+  <summary xml:lang="pt">Reprodutor multimédia moderno e simples</summary>
+  <summary xml:lang="pt-BR">Reprodutor multimídia moderno e simples</summary>
+  <summary xml:lang="pl">Nowoczesny i prosty odtwarzacz multimedialny</summary>
+  <summary xml:lang="oc">Lector multimèdia modèrne e simple</summary>
+  <summary xml:lang="nl">Eigentijdse en eenvoudige mediaspeler</summary>
+  <summary xml:lang="nb">Moderne og enkel mediespiller</summary>
+  <summary xml:lang="lv">Moderns un vienkāršs multivides atskaņotājs</summary>
+  <summary xml:lang="lt">Šiuolaikinė ir paprasta medijos leistuvė</summary>
+  <summary xml:lang="lo">ຕົວຫຼິ້ນມີເດຍທີ່ທັນສະໄໝ ແລະ ລຽບງ່າຍ</summary>
+  <summary xml:lang="ko">단순한 최신 미디어 재생 프로그램</summary>
+  <summary xml:lang="kk-Cyrl">Заманауи және қарапайым медиа плеер</summary>
+  <summary xml:lang="ka">სუფთა, მარტივი და თანამედროვე მედიადამკვრელი</summary>
+  <summary xml:lang="ja">モダンでシンプルなメディアプレーヤー</summary>
+  <summary xml:lang="it">Lettore musicale moderno e semplice</summary>
+  <summary xml:lang="hr">Moderan i jednostavan izvođač medija</summary>
+  <summary xml:lang="he">נגן מדיה פשוט ומודרני</summary>
+  <summary xml:lang="gl">Reprodutor multimedia moderno e sinxelo</summary>
+  <summary xml:lang="fr">Lecteur multimédia moderne et simple</summary>
+  <summary xml:lang="fi">Nykyaikainen ja yksinkertainen mediasoitin</summary>
+  <summary xml:lang="eu">Multimedia erreproduzigailu moderno eta sinplea</summary>
+  <summary xml:lang="et">Moodne ja lihtne meediamängija</summary>
+  <summary xml:lang="es">Reproductor multimedia moderno y sencillo</summary>
+  <summary xml:lang="en-GB">Modern and simple media player</summary>
+  <summary xml:lang="el">Σύγχρονη και απλή εφαρμογή αναπαραγωγής πολυμέσων</summary>
+  <summary xml:lang="de">Moderner und einfacher Media Player</summary>
+  <summary xml:lang="da">Moderne og enkel medieafspiller</summary>
+  <summary xml:lang="cs">Moderní a jednoduchý přehrávač médií</summary>
+  <summary xml:lang="ca">Reproductor multimèdia modern i senzill</summary>
+  <summary xml:lang="bg">Модерен и опростен мултимедиен плеър</summary>
+  <translation type="gettext">parole</translation>
+  <description>
+    <p>Parole is a modern simple media player based on the GStreamer
+       framework and written to fit well in the Xfce desktop. It is
+       designed with simplicity, speed and resource usage in mind.
+    </p>
+    <p xml:lang="zh-Hant-TW">Parole 是一個現代且簡潔的媒體播放器，基於 GStreamer 框架並以符合 Xfce 桌面設計概念的方式編寫。它的設計力求簡潔、快速與低資源消耗。</p>
+    <p xml:lang="zh-Hans-CN">Parole 是一个现代且简洁的媒体播放器，基于 GStreamer 的框架并以符合 Xfce 桌面设计理念的方式编写。它的设计力求简洁，快速与低资源消耗。</p>
+    <p xml:lang="vi">Parole là trình phát media đơn giản, hiện đại, dựa trên khung GStreamer và được viết để phù hợp tốt với môi trường desktop Xfce. Nó được thiết kế với tính đơn giản, tốc độ và khả năng sử dụng tài nguyên thấp.</p>
+    <p xml:lang="uk">Parole є сучасним простим медіа програвачем на базі GStreamer і чудово вписується в середовище Xfce.</p>
+    <p xml:lang="ug">Parole زامانىۋى ۋە ئاددىي ۋاسىتە قويغۇچ، ئۇ GStreamer قۇرۇلمىسى ئاساسىدا Xfce ئۈستەلئۈستى مۇھىتىغا ماسلاشتۇرۇلۇپ يېزىلغان. ئۇنىڭ لايىھەسى ئاددىي، تېز ۋە ئاز مەنبە سەرپىياتىنى ئويلاشقان.</p>
+    <p xml:lang="tr">Parole, GStreamer yapısına dayanan ve Xfce masaüstüne uyumlu biçimde yazılan basit ortam oynatıcısıdır.</p>
+    <p xml:lang="th">Parole เป็นโปรแกรมเล่นสื่อที่ทันสมัยและใช้งานง่าย โดยอาศัยกรอบงาน GStreamer และสร้างมาเพื่อให้เหมาะกับเดสก์ท็อป Xfce ออกแบบโดยเน้นที่ความเรียบง่าย ความเร็ว และการใช้ทรัพยากร</p>
+    <p xml:lang="sv">Parole är en modern enkel mediaspelare baserad på GStreamer-ramverket och skriven för att passa bra in i Xfce-skrivbordet. Den är utformad med enkelhet, snabbhet och resursanvändning i åtanke.</p>
+    <p xml:lang="sr-Cyrl">Часноречац је савремени једноставни извођач садржаја заснован на Гстримеру и написан са циљем да се лепо уклопи у окружење ИксФЦЕ. Обликован је са замислима да буде једноставан, брз и лаган.</p>
+    <p xml:lang="sq">Parole është një lojtës mediash modern, i thjeshtë, i bazuar në platformën GStreamer dhe shkruar që të puqet mirë me desktopin Xfce. Është konceptuar duke pasur në mendje thjeshtësinë, shpejtësinë dhe shfrytëzimin e efektshëm të burimeve.</p>
+    <p xml:lang="sl">Parole je moderen in preprost predvajalnik, ki temelji na GStreamer okvirju in je napisan, da se dobro zlije z Xfce namizjem. Načrtovan je z mislijo na enostavnost, hitrost in varčevanje z viri.</p>
+    <p xml:lang="sk">Parole je moderný jednoduchý multimediálny prehrávač založený na rozhraní GStreamer a napísaný tak, aby vyhovoval prostrediu Xfce. Je navrhnutý tak, aby bol jednoduchý, rýchly a nenáročný na prostriedky.</p>
+    <p xml:lang="ru">Parole — простой и современный медиапроигрыватель, основанный на инфраструктуре GStreamer и созданный для соответствия окружению рабочего стола Xfce, с учётом простоты, скорости и использования ресурсов.</p>
+    <p xml:lang="ro">Parole este un reproducător media simplu și modern bazat pe motorul GStreamer și scris pentru a se potrivi bine în mediul grafic de birou Xfce. Acesta este proiectat ținând cont de simplitate, viteză și utilizarea resurselor.</p>
+    <p xml:lang="pt">O Parole é um simples e moderno leitor de multimédia baseado na plataforma GStreamer e escrito para integrar-se bem no ambiente de trabalho Xfce. É desenhado tendo em mente, a simplicidade, velocidade e uso de recursos.</p>
+    <p xml:lang="pt-BR">Parole é um reprodutor de mídia simples e moderno, baseado no framework GStreamer e escrito para se encaixar bem no desktop Xfce. Ele foi projetado com simplicidade, velocidade e uso de recursos em mente.</p>
+    <p xml:lang="pl">Parole jest nowoczesnym i prostym odtwarzaczem mediów opartym o szkielet GStreamer i napisanym, aby jak najlepiej pasować do pulpitu Xfce. Jest zaprojektowany z myślą o prostocie, szybkości i niskim zużyciu zasobów systemu.</p>
+    <p xml:lang="oc">Parole es un lector multimèdia simple e modèrne basat sul quadre logicial GStreamer e escrich per s'integrar plan dins lo burèu Xfce. Es concebut en tenent compte de la simplicitat, de la velocitat e de l'utilizacion de las ressorsas.</p>
+    <p xml:lang="nl">Parole is een moderne eenvoudige mediaspeler, gebaseerd op GStreamer en gemaakt om goed te passen in de Xfce-werkomgeving. Hij is ontworpen met het oog op eenvoud, snelheid en laag systeemkrachtgebruik.</p>
+    <p xml:lang="nb">Parole er en moderne, enkel mediaspiller basert på GStreamer-rammeverket og skrevet for å passe godt inn i Xfce-skrivebordet. Det er tuftet på enkelhet, fart og ressursbruk.</p>
+    <p xml:lang="ms">Parole adalah pemain media ringkas yang modern berasaskan pada bingkai kerja GStreamer dan ditulis untuk disesuaikan dengan desktop Xfce. Ia direka berdasarkan keringkasan, kelajuan dan penggunaan sumber yang efisyen.</p>
+    <p xml:lang="lv">Parole ir moderns, vienkāršs multivides atskaņotājs, kas balstīts uz GStreamer ietvaru un veidots tā, lai labi iederētos Xfce darbvirsmā. Tas izstrādāts, domājot par vienkāršību, ātrumu un resursu lietojumu.</p>
+    <p xml:lang="lt">Parole yra šiuolaikinė paprasta medijos leistuvė, pagrįsta GStreamer karkasu ir sukurta taip, kad pritaptų prie Xfce darbalaukio. Ji sukurta, turint omenyje paprastumą, greitį ir išteklių naudojimą.</p>
+    <p xml:lang="lo">Parole ແມ່ນຕົວຫຼິ້ນມີເດຍທີ່ທັນສະໄໝ ແລະ ລຽບງ່າຍ ໂດຍອີງໃສ່ໂຄງຮ່າງ GStreamer ແລະ ຂຽນຂຶ້ນເພື່ອໃຫ້ເໝາະສົມກັບເດັສທັອບ Xfce. ມັນຖືກອອກແບບໂດຍຄຳນຶງເຖິງຄວາມລຽບງ່າຍ, ຄວາມໄວ ແລະ ການໃຊ້ຊັບພະຍາກອນ.</p>
+    <p xml:lang="ko">빠롤은 지스트리머 프레임워크를 기반으로 한 간단한 최신 미디어 플레이어이며, Xfce 데스크톱에 적합하게 작성했습니다. 단순함, 속도, 자원 활용을 염두에 두고 설계했습니다.</p>
+    <p xml:lang="kk-Cyrl">Parole — GStreamer негізінде Xfce жұмыс үстелі ортасына арнап жасалған заманауи әрі қарапайым медиа плеер. Оны әзірлеу кезінде қолдану ыңғайлылығына, жылдамдыққа және ресурстарды үнемдеуге баса назар аударылды.</p>
+    <p xml:lang="ka">Parole წარმოადგენს თანამედროვე და მარტივ მედიადამკვრელს, რომელიც იყენებს GStreamer-ის ბიბლიოთეკებს და დაწერილია Xfce-ისთვის. მისი მიზანია იყოს მარტივი, ჩქარი და ხარჯოს რაც შეიძლება ნაკლები რესურსი.</p>
+    <p xml:lang="ja">Parole は Xfce デスクトップと調和するよう開発された GStreamer フレームワークベースのシンプルなメディアプレイヤーです。シンプルで、軽快で、リソースの消費に考慮して設計されています。</p>
+    <p xml:lang="it">Parole è un riproduttore di file multimediali semplice e moderno basato su GStreamer, scritto per l'ambiente Xfce. È progettato per essere semplice, veloce e leggero.</p>
+    <p xml:lang="is">Parole er einfaldur nútímalegur margmiðlunarspilari byggður á GStreamer kerfinu, sem er skrifaður til að passa vel inn í Xfce skjáborðsumhverfið. Hann er hannaður með einfaldleika, hraða og afköst í huga.</p>
+    <p xml:lang="ie">Parole es un modern, simplic reproductor de medies que usa li infrastructura GStreamer e que acorda al ambientie Xfce. It esset designat con cuida por simplicitá, velocitá e sparniada de ressurses.</p>
+    <p xml:lang="id">Parole adalah pemutar media sederhana modern berdasarkan kerangka kerja GStreamer dan ditulis agar sesuai dengan baik di desktop Xfce. Hal ini dirancang dengan kesederhanaan, kecepatan dan penggunaan sumber daya.</p>
+    <p xml:lang="hye">Parole֊ն ժամանակակից պարզ նուագարկիչ է, որը հիմնուած է GStreamer framework ֊ի վրայ եւ գրուած է հարմարացնելու Xfce աշխատասեղանը։ Այն ձեւաւորուած է պարզ, արագ եւ միջոցների աւգտագործման համար։</p>
+    <p xml:lang="hy-AM">Parole֊ն ժամանակակից պարզ նուագարկիչ է, որը հիմնուած է GStreamer framework ֊ի վրայ եւ գրուած է հարմարացնելու Xfce աշխատասեղանը։ Այն ձեւաւորուած է պարզ, արագ եւ միջոցների աւգտագործման համար։</p>
+    <p xml:lang="hu">A Parole egy modern, egyszerű médialejátszó a GStreamer keretrendszer alapján, és arra íródott, hogy jól illeszkedjen az Xfce asztalba. Az egyszerűség, sebesség és erőforrás-használatot szem előtt tartva lett tervezve.</p>
+    <p xml:lang="hr">Parole je moderan i jednostavan svirač medije zasnovan na GStreamer frameworku i napisan tako da se dobro uklapa u Xfce radno okruženje. Jednostavnost, brzina i mala upotreba resursa su principi pri dizajnu ove aplikacije.</p>
+    <p xml:lang="he">‏Parole הינו נגן מדיה פשוט המבוסס על מערכת GStreamer וחובר כדי להיות תואם באופן מיטבי בתוך שולחן העבודה Xfce. נגן זה תוכנן תוך הקפדה על פשטות, מהירות וניצול משאבים.</p>
+    <p xml:lang="gl">Parole é un reprodutor multimedia simple baseado na infraestrutura GStreamer escrito para axustarse ben ao escritorio Xfce. Está deseñado tendo na mente a simplicidade, a velocidade e uso dos recursos.</p>
+    <p xml:lang="fr">Parole est un lecteur multimédia moderne, simple, basé sur le moteur GStreamer et écrit pour s’intégrer agréablement au bureau Xfce. Il a été conçu pour être facile d’utilisation, rapide et peu gourmand en ressources.</p>
+    <p xml:lang="fi">Parole on moderni ja yksinkertainen mediasoitin, joka perustuu GStreameriin ja joka sopii hyvin yhteen Xfce-työpöytäympäristön kanssa. Se on suunniteltu pitäen yksinkertaisuus, nopeus ja resurssien käyttö mielessä.</p>
+    <p xml:lang="eu">Parole media erreproduzigailu moderno eta sinple bat da, GStreamer lan-inguruan oinarritua eta Xfce mahaiganean ondo ahokatzeko idatzia. Sinpletasuna, abiadura eta baliabideen erabilera aintzat hartuz diseinatu da.</p>
+    <p xml:lang="et">Parole on tänapäevane ja lihtne meediamängija, mis kasutab GStreamer'i multimeedia raamistikku ning on mõeldud ideaalselt sobima kasutamiseks Xfce töölauakeskkonnas. Parole on loodud arvestades lihtsust, kiirust ja ressursikasutust.</p>
+    <p xml:lang="es">Parole es un moderno y sencillo reproductor multimedia basado en el motor  GStreamer y escrito para encajar bien en el escritorio Xfce. Está diseñado teniendo en cuenta la simplicidad, la velocidad y el uso reducido de recursos.</p>
+    <p xml:lang="en-GB">Parole is a modern simple media player based on the GStreamer framework and written to fit well in the Xfce desktop. It is designed with simplicity, speed and resource usage in mind.</p>
+    <p xml:lang="en-AU">Parole is a modern simple media player based on the GStreamer framework and written to fit well in the Xfce desktop. It is designed with simplicity, speed and resource usage in mind.</p>
+    <p xml:lang="el">To Parole είναι μια απλή και σύγχρονη εφαρμογή αναπαραγωγής πολυμέσων βασισμένη στο Gstreamer και γραμμένη κατάλληλα για το περιβάλλον εργασίας Xfce. Σχεδιάστηκε με σκοπό την απλότητα, τη ταχύτητα και τη χρήση πόρων.</p>
+    <p xml:lang="de">Parole ist ein moderner, einfacher Medienspieler, welcher auf dem GStreamer-Framework basiert und geschrieben wurde um sich gut in den Xfce-Schreibtisch einzupassen. Er wurde mit Bedacht auf Einfachheit, Geschwindigkeit und Ressourcen entworfen.</p>
+    <p xml:lang="da">Parole er en simpel, moderne medieafspiller baseret på rammeværktøjet GStreamer. Det er skrevet til at passe godt sammen med Xfce-skrivebordet. Det er designet med fokus på at være enkelt, hurtigt og anvende få ressourcer.</p>
+    <p xml:lang="cs">Parole je moderní přehrávač médií založený na frameworku GStreamer a je napsaný přímo pro prostředí Xfce. Je navržen s důrazem na jednoduchost, rychlost a využití zdrojů.</p>
+    <p xml:lang="ca">Parole és un reproductor de mitjans audiovisuals simple i modern que està basat amb el marc de treball de GStreamer i que està escrit per encaixar bé a l'escriptori Xfce. S'ha dissenyat tenint en compte la simplicitat, la velocitat i l'ús dels recursos.</p>
+    <p xml:lang="bg">Parole е съвременен и опростен мултимедиен плеър, базиран на GStreamer и създаден да се интегрира добре в работната среда Xfce. Той е проектиран за простота, бързина и интелигентно използване на ресурсите.</p>
+    <p xml:lang="be-Cyrl">Parole — просты сучасны медыяпрайгравальнік, заснаваны на GStreamer і створаны для працоўнага асяроддзя Xfce. Распрацаваны з мэтай быць простым, хуткім і лёгкаважным.</p>
+    <p xml:lang="ast">Parole ye un reproductor multimedia simple que ta basáu nel framework GStreamer y escritu pa encaxar bien nel escritoriu Xfce. Ta diseñáu cola simplicidá, velocidá y l'usu de recursos na mente</p>
+    <p>Parole features playback of local media files, including
+       video with subtitles support, Audio CDs, DVDs, and live streams.
+       Parole is also extensible via plugins.
+    </p>
+    <p xml:lang="zh-Hant-TW">Parole 著眼於本機媒體檔案的播放，包含了有字幕影片的支援，音樂 CD、DVD、以及直播串流。Parole 也可以經由插件擴充。</p>
+    <p xml:lang="zh-Hans-CN">Parole 支持本地媒体文件的播放，包含了有字幕影片的支持，音乐 CD，DVD 以及直播流的支持。Parole 也可以使用插件扩充其功能。</p>
+    <p xml:lang="vi">Parole có các tính năng phát lại tập tin media cục bộ, bao gồm video có hỗ trợ phụ đề, Audio CDs, DVDs và luồng trực tiếp. Parole cũng có thể mở rộng thông qua plugin.</p>
+    <p xml:lang="uk">Parole може програвати локальні медіа файли, включаючи відео з підтримкою субтитрів, Аудіо CD, DVD, і потокові медіа. Функціональність Parole можна розширити додатками.</p>
+    <p xml:lang="ug">Parole فىلىم خېتىنى قوللايدىغان سىن، ئۈن CD، DVD ۋە شۇئان ئېقىم تارقىتىشنى ئۆز ئىچىگە ئالغان يەرلىك ۋاسىتە ھۆججىتىنى قويۇشنى قوللايدىغان ئىقتىدارى بار. Parole نىڭ ئىقتىدارىنى قىستۇرما ئارقىلىق كېڭەيتكىلى بولىدۇ.</p>
+    <p xml:lang="tr">Parole; yerel ortam dosyalarını oynatmayı, alt yazıyla birlikte ses CD'lerini, DVD'lerini ve canlı akışları destekler. Ayrıca, eklentiler yoluyla genişletilebilir.</p>
+    <p xml:lang="th">Parole รองรับการเล่นแฟ้มสื่อในเครื่อง รวมถึงวีดิทัศน์พร้อมการรองรับบทบรรยาย, ซีดีเพลง, ดีวีดี, และสตรีมสด นอกจากนี้ Parole ยังสามารถต่อเติมได้ด้วยปลั๊กอินอีกด้วย</p>
+    <p xml:lang="sv">Parole erbjuder uppspelning av lokala mediafiler, inklusive filmer med stöd för undertexter, ljud-CD:s DVD:er, och direktsändningar. Parole går också att bygga ut med insticksprogram.</p>
+    <p xml:lang="sr-Cyrl">Часноречац подржава извођење датотека, укључујући снимке са преводима, звучне ЦД-је, ДВД снимке и живе токове. Могућности Часноречца су прошириве преко прикључака.</p>
+    <p xml:lang="sq">Parole përmban luajtje kartelash media vendore, përfshi video me titra, CD audio, DVD, dhe rrjedha të drejtpërdrejta. Parole gjithashtu mund të thellohet përmes shtojcash.</p>
+    <p xml:lang="sl">Parole omogoča predvajanje lokalnih medijskih datotek, videov s podnapisi, zvočnih zgoščenk, DVDjev in živih tokov. Parole je mogoče tudi nadgraditi s pomočjo vtičnikov.</p>
+    <p xml:lang="sk">Prehrávač Parole umožňuje prehrávanie miestnych multimediálnych súborov, vrátane videí s podporou titulkov, audio CD, DVD a živé prúdy(streamy). Prehrávač Parole je tiež možné rozšíriť pomocou zásuvných modulov.</p>
+    <p xml:lang="ru">Parole воспроизводит локальные медиафайлы, включая видео с субтитрами, аудио-CD, DVD и потоки. Возможности Parole расширяемы модулями.</p>
+    <p xml:lang="ro">Parole permite redarea fișierelor media locale, inclusiv video cu suport pentru subtitrări, CD-uri audio, DVD-uri și fluxuri live. Parole este, de asemenea, extensibil prin intermediul modulelor.</p>
+    <p xml:lang="pt">Com o Parole, consegue reproduzir ficheiros locais, incluindo vídeos com suporte a legendas, CDs áudio, DVDs e emissões web. O Parole também pode ser expandido através dos plugins.</p>
+    <p xml:lang="pt-BR">O Parole apresenta a reprodução de arquivos de mídia locais, incluindo vídeo com suporte a legendas, CDs de áudio, DVDs e transmissões ao vivo. Também é extensível via plugins.</p>
+    <p xml:lang="pl">Parole zapewnia odtwarzanie lokalnych plików mediów, wliczając w to pliki filmowe z napisami, dźwiękowe płyty CD, płyty DVD, oraz strumienie na żywo. Parole może być także rozbudowywany w oparciu o wtyczki.</p>
+    <p xml:lang="oc">Parole permet la lectura de fichièrs multimèdia locals, inclutz la vidèo amb la presa en carga dels sostítols, los CD àudio, los DVD e los fluxes en dirècte. Parole es tanben extensible via de plugins.</p>
+    <p xml:lang="nl">Parole heeft de volgende functies: afspelen van lokale mediabestanden, inclusief video met ondersteuning voor ondertiteling, geluids-CD's, DVD's en rechtstreekse uitzendingen. Parole kan ook worden uitgebreid met invoegsels.</p>
+    <p xml:lang="nb">Parole har avspilling av lokale mediafiler, inkludert videoer med undertitller, lyd-CD-er, DVD-er, og live-strømmer. Parole er også utvidbart via programtillegg.</p>
+    <p xml:lang="ms">Parole fiturkan main balik fail media setempat, termasuklah video dengan sokongan sarikata, CD Audio, DVD, dan strim langsung. Parole juga boleh ditambah baik melalui pemalam.</p>
+    <p xml:lang="lv">Parole atskaņo lokālās multivides datnes, tostarp video ar subtitriem, audio CD, DVD un tiešraides straumes. Parole var paplašināt ar spraudņiem.</p>
+    <p xml:lang="lt">Parole gali atkurti vietinius medijos failus, įskaitant vaizdo įrašus su subtitrų palaikymu, garso įrašus, CD, DVD, bei tiesioginius srautinius siuntimus. Parole taip pat yra išplečiama per įskiepius.</p>
+    <p xml:lang="lo">Parole ມີຄຸນສົມບັດໃນການຫຼິ້ນໄຟລ໌ມີເດຍພາຍໃນເຄື່ອງ, ລວມທັງວິດີໂອທີ່ຮອງຮັບຄຳບັນຍາຍ, Audio CD, DVD ແລະ ການຖ່າຍທອດສົດ. Parole ຍັງສາມາດຂະຫຍາຍຄວາມສາມາດໄດ້ຜ່ານປລັກອິນ.</p>
+    <p xml:lang="ko">빠롤은 자막과 더불어 동영상과 같은 로컬 미디어 파일, 오디오 CD, DVD, 라이브 스트림을 재생합니다. 플러그인을 통해 기능을 확장할 수 있습니다.</p>
+    <p xml:lang="kk-Cyrl">Parole жергілікті медиафайлдарды, соның ішінде субтитрлері бар видеоларды, аудио CD және DVD дискілерін, сондай-ақ тікелей ағындарды ойнатады. Parole мүмкіндіктерін плагиндер арқылы кеңейтуге болады.</p>
+    <p xml:lang="ka">Parole-ს შეუძლია დაუკრას ლოკალური მედიაფაილები, სუბტიტრების მქონე ვიდეოების, აუდიო CD-ების, DVD-ების და ცოცხლი ნაკადების ჩათვლით. ის ასევე გაფართოებადია დამატებების საშუალებით.</p>
+    <p xml:lang="ja">Parole は字幕をサポートする動画を含むローカルメディアファイル、音楽 CD、DVD、およびライブストリームの再生を行えます。また、プラグインによって拡張可能です。</p>
+    <p xml:lang="it">Parole è in grado di riprodurre file multimediali locali, compresi i video sottotitolati, CD audio, DVD, e flussi live. Parole è inoltre estensibile attraverso i componenti aggiuntivi.</p>
+    <p xml:lang="is">Parole sér um afspilun margmiðlunarskráa á tölvunni, þar með talin myndskeið með stuðningi við skjátexta, CD-hljómdiskar, DVD-mynddiskar og netstreymi. Hægt er að útvíkka virkni Parole með viðbótum.</p>
+    <p xml:lang="ie">Parole supporta reproduction de files de medie local, includente videos con subtitules, audio-CDs, DVDs e fluvies in li internet. Parole es anc extensibil per plugines.</p>
+    <p xml:lang="id">Parole menampilkan pemutaran berkas media lokal, termasuk video dengan dukungan teks, Audio CD, DVD, dan siaran langsung. Parole juga bisa diperluas melalui pengaya.</p>
+    <p xml:lang="hye">Parole֊ի տեղային մեդիայ նիշերի իւրահատուկ  նուագարկում, ներառելով տեսանիւթերը ենթագրի ապահովումով, Audio CD֊ներ, DVD֊ներ, եւ ուղիղ եթեր։ Parole֊ն արդենընդլայնուած է ներդրաւների միջոցով։</p>
+    <p xml:lang="hy-AM">Parole֊ի տեղային մեդիայ նիշերի իւրահատուկ  նուագարկում, ներառելով տեսանիւթերը ենթագրի ապահովումով, Audio CD֊ներ, DVD֊ներ, եւ ուղիղ եթեր։ Parole֊ն արդենընդլայնուած է ներդրաւների միջոցով։</p>
+    <p xml:lang="hu">A Parole a helyi médiafájlok (felirat támogatással rendelkező videókat is beleértve), zenei CD-k, DVD-k és élő adatfolyamok lejátszására is képes. A Parole bővítményekkel is kiterjeszthető.</p>
+    <p xml:lang="hr">Parole pruža mogućnost izvođenja lokalnih datoteka uključujući video s podrškom za podnapise, Audio CDa, DVDa te izvođenje strajanja uživo. Parole je također moguće proširiti dodatcima.</p>
+    <p xml:lang="he">‏Parole טומן בחובו ניגון של קבצי מדיה מקומיים, כולל וידאו עם תמיכה בכתוביות, תקליטורי שמע CD, DVD, וזרמים חיים. Parole הינו בר הרחבה דרך תוספים.</p>
+    <p xml:lang="gl">O Parole reproduce os ficheiros multimedia locais, incluído o vídeo con compatibilidade para subtítulos, CDs de son, DVDs e transmisións en directo. O parole tamén é extensíbel a través de complementos.</p>
+    <p xml:lang="fr">Parole permet de lire les fichiers multimédias locaux, incluant les vidéos avec sous-titres, les CD audio, les DVD et les flux en direct. Parole est également extensible par des greffons.</p>
+    <p xml:lang="fi">Parole tukee paikallisten tiedostojen (mukaan lukien tekstitettyjen videoiden), ääni- ja DVD-levyjen toistamista sekä suoratoistoa. Lisäksi se on laajennettavissa lisäosin.</p>
+    <p xml:lang="eu">Parolek media fitxategi lokalak erreproduzitu ditzake, baita bideoak azpitituluekin, audio CDak, DVDak, eta zuzeneko jarioak ere. Paroleren ezaugarriak pluginen bidez luzatu daitezke.</p>
+    <p xml:lang="et">Parole oskab esitada kohalikke meediafaile, sealhulgas videofaile koos subtiitritega, samuti Heli-CD'sid, DVD'sid ja voogedastust võrgust. Parole on ka laiendatav pistikprogrammide abil.</p>
+    <p xml:lang="es">Parole permite la reproducción de archivos multimedia locales, incluyendo vídeo con subtítulos, CD de audio, DVD y transmisiones en directo. Parole también es ampliable a través de complementos.</p>
+    <p xml:lang="en-GB">Parole features playback of local media files, including video with subtitles support, Audio CDs, DVDs, and live streams. Parole is also extensible via plugins.</p>
+    <p xml:lang="en-AU">Parole features playback of local media files, including video with subtitles support, Audio CDs, DVDs, and live streams. Parole is also extensible via plugins.</p>
+    <p xml:lang="el">Το Parole δίνει τη δυνατότητα αναπαραγωγής τοπικών αρχείων πολυμέσων όπως βίντεο με υπότιτλους, μουσικά CDs και DVDs καθώς και διαδικτυακές ροές. Επίσης είναι επεκτάσιμο μέσω πρόσθετων.</p>
+    <p xml:lang="de">Parole unterstützt die Wiedergabe lokaler Mediendateien, einschließlich Filmen mit Untertiteln, Audio-CDs, DVDs und Direktübertragungen. Parole kann zudem durch Erweiterungen erweitert werden.</p>
+    <p xml:lang="da">Parole byder på afspilning af lokale mediefiler, inklusive videoer med understøttelse af undertekster, lyd-cd'er, dvd'er og livestrømme. Parole kan også udvides med plugins.</p>
+    <p xml:lang="cs">Parole nabízí přehrávání lokálních mediálních souborů, včetně videa s podporou titulků, zvukových disků CD, DVD a streamů. Parole je také rozšiřitelný pomocí zásuvných modulů.</p>
+    <p xml:lang="ca">Parole compta amb la reproducció de fitxers locals de mitjans audiovisuals, incloent-hi vídeo amb subtítols, CD d'àudio, DVD i transmissions en viu. Parole també es pot ampliar a través de connectors.</p>
+    <p xml:lang="bg">Parole включва функции за възпроизвеждане на локални медийни файлове, включително видео със поддръжка на субтитри, аудио CD-та, DVD-та, както и предавания на живо. Възможностите на Parole могат да бъдат разширени чрез добавки.</p>
+    <p xml:lang="be-Cyrl">Parole можа прайграваць лакальныя файлы, ўключаючы відэа з субцітрамі, аўдыя-CD, DVD і струменевае відэа. Магчымасці Parole можна пашырыць убудовамі.</p>
+    <p xml:lang="ast">Parole tien como carauterística la reproducción de ficheros multimedia, incluyendo videu con sofitu de sotítulos, CDs, DVD y tresmisiones d'audiu en direuto. Parole ye tamién estensible pente medies de complementos</p>
+  </description>
+  <launchable type="desktop-id">org.xfce.Parole.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Parole playing Big Buck Bunny</caption>
+      <caption xml:lang="zh-Hant-TW">正在播放 Big Buck Bunny 的 Parole</caption>
+      <caption xml:lang="zh-Hans-CN">正在播放大雄兔的 Parole</caption>
+      <caption xml:lang="vi">Parole đang phát Big Buck Bunny</caption>
+      <caption xml:lang="uk">Parole грає Big Buck Bunny</caption>
+      <caption xml:lang="ug">چوڭ ئەركەك بۆجەننى قويۇۋاتقان Parole</caption>
+      <caption xml:lang="tr">Parole Big Buck Bunny oynatılıyor</caption>
+      <caption xml:lang="th">Parole กำลังเล่น Big Buck Bunny</caption>
+      <caption xml:lang="sv">Parole spelandes Big Buck Bunny</caption>
+      <caption xml:lang="sr-Cyrl">Часноречац изводи Зеца великог парајлију</caption>
+      <caption xml:lang="sq">Parole duke luajtur Big Buck Bunny</caption>
+      <caption xml:lang="sl">Parole predvajajo Big Buck Bunny</caption>
+      <caption xml:lang="sk">Parole prehráva Big Buck Bunny</caption>
+      <caption xml:lang="ru">Parole играет Big Buck Bunny</caption>
+      <caption xml:lang="ro">Parole redând Big Buck Bunny</caption>
+      <caption xml:lang="pt">O Parole a reproduzir o Big Buck Bunny</caption>
+      <caption xml:lang="pt-BR">Parole reproduzindo Big Buck Bunny</caption>
+      <caption xml:lang="pl">Parole odtwarzający film „Big Buck Bunny”</caption>
+      <caption xml:lang="oc">Parole a legir Big Buck Bunny</caption>
+      <caption xml:lang="nl">Parole die Big Buck Bunny afspeelt</caption>
+      <caption xml:lang="nb">Parole som spiller Big Buck Bunny</caption>
+      <caption xml:lang="lv">Parole atskaņo „Big Buck Bunny”</caption>
+      <caption xml:lang="lt">Parole atkuria „Big Buck Bunny“</caption>
+      <caption xml:lang="lo">Parole ກຳລັງຫຼິ້ນ Big Buck Bunny</caption>
+      <caption xml:lang="ko">빅 벅 버니를 재생하는 빠롤</caption>
+      <caption xml:lang="kk-Cyrl">Parole Big Buck Bunny-ді ойнатып жатыр</caption>
+      <caption xml:lang="ka">Parole უკრავს Big Buck Bunny-ს</caption>
+      <caption xml:lang="ja">Big Buck Bunny を再生する Parole</caption>
+      <caption xml:lang="it">Parole che riproduce Big Buck Bunny</caption>
+      <caption xml:lang="he">Parole מנגנת Big Buck Bunny</caption>
+      <caption xml:lang="gl">O Parole reproducindo Big Buck Bunny</caption>
+      <caption xml:lang="fr">Parole jouant Big Buck Bunny</caption>
+      <caption xml:lang="fi">Parole toistamassa Big Buck Bunny -lyhytelokuvaa</caption>
+      <caption xml:lang="eu">Parole Big Buck Bunny erreproduzitzen</caption>
+      <caption xml:lang="et">Parole esitamas Big Buck Bunny videot</caption>
+      <caption xml:lang="es">Parole reproduciendo Big Buck Bunny</caption>
+      <caption xml:lang="en-GB">Parole playing Big Buck Bunny</caption>
+      <caption xml:lang="el">Parole αναπαραγωγή Big Buck Bunny</caption>
+      <caption xml:lang="de">Parole spielt Big Buck Bunny</caption>
+      <caption xml:lang="da">Parole afspiller Big Buck Bunny</caption>
+      <caption xml:lang="cs">Parole přehrává Big Buck Bunny</caption>
+      <caption xml:lang="ca">Parole reproduint Big Buck Bunny</caption>
+      <caption xml:lang="bg">Parole възпроизвежда Big Buck Bunny</caption>
+      <image>https://screenshots.bluesabre.org/parole/parole-01.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Parole playing a LAS podcast</caption>
+      <caption xml:lang="zh-Hant-TW">正在播放 LAS podcast 的 Parole</caption>
+      <caption xml:lang="zh-Hans-CN">正在播放 LAS 播客的 Parole</caption>
+      <caption xml:lang="vi">Parole đang phát một podcast LAS</caption>
+      <caption xml:lang="uk">Parole грає подкаст LAS</caption>
+      <caption xml:lang="ug">‫LAS تارقاتقۇنى قويۇۋاتقان Parole</caption>
+      <caption xml:lang="tr">Parole bir LAS podcast oynatıyor</caption>
+      <caption xml:lang="th">Parole กำลังเล่น LAS podcast</caption>
+      <caption xml:lang="sv">Parole spelandes en LAS podcast</caption>
+      <caption xml:lang="sr-Cyrl">Часноречац изводи доводе ЛАС</caption>
+      <caption xml:lang="sq">Parole duke luajtur një “podcast” LAS</caption>
+      <caption xml:lang="sl">Parole predvajajo LAS podkast</caption>
+      <caption xml:lang="sk">Parole prehráva podcast LAS</caption>
+      <caption xml:lang="ru">Parole играет подкаст LAS</caption>
+      <caption xml:lang="ro">Parole redând un podcast LAS</caption>
+      <caption xml:lang="pt">O Parole a reproduzir um podcast LAS</caption>
+      <caption xml:lang="pt-BR">Parole reproduzindo um podcast LAS</caption>
+      <caption xml:lang="pl">Parole odtwarzający podcast LAS</caption>
+      <caption xml:lang="oc">Parole a legir lo podcast LAS</caption>
+      <caption xml:lang="nl">Parole die een LAS-podcast afspeelt</caption>
+      <caption xml:lang="nb">Parole som spiller en LAS-podkast</caption>
+      <caption xml:lang="lv">Parole atskaņo LAS aplādi</caption>
+      <caption xml:lang="lt">Parole atkuria LAS tinklalaidę</caption>
+      <caption xml:lang="lo">Parole ກຳລັງຫຼິ້ນ LAS podcast</caption>
+      <caption xml:lang="ko">LAS 팟캐스트를 재생하는 빠롤</caption>
+      <caption xml:lang="kk-Cyrl">Parole LAS подкастын ойнатып жатыр</caption>
+      <caption xml:lang="ka">Parole უკრავს LAS-ის პოდკასტს</caption>
+      <caption xml:lang="ja">LAS podcast を再生する Parole</caption>
+      <caption xml:lang="it">Parole che riproduce un podcast LAS</caption>
+      <caption xml:lang="he">Parole מנגנת a LAS podcast</caption>
+      <caption xml:lang="gl">O Parole reproducindo un podcast LAS</caption>
+      <caption xml:lang="fr">Parole jouant un podcast LAS</caption>
+      <caption xml:lang="fi">Parole toistamassa LAS-podcastia</caption>
+      <caption xml:lang="eu">Parole LAS podcast-a erreproduzitzen</caption>
+      <caption xml:lang="et">Parole esitamas LAS'i taskuhäälingut</caption>
+      <caption xml:lang="es">Parole reproduciendo un podcast de LAS</caption>
+      <caption xml:lang="en-GB">Parole playing a LAS podcast</caption>
+      <caption xml:lang="el">Parole αναπαραγωγή LAS podcast</caption>
+      <caption xml:lang="de">Parole spielt einen LAS Podcast</caption>
+      <caption xml:lang="da">Parole afspiller en LAS-podcast</caption>
+      <caption xml:lang="cs">Parole přehrává podcast LAS</caption>
+      <caption xml:lang="ca">Parola reproduint un pòdcast de LAS</caption>
+      <caption xml:lang="bg">Parole възпроизвежда LAS подкаст</caption>
+      <image>https://screenshots.bluesabre.org/parole/parole-02.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Parole playing a LAS podcast in Mini Mode (0.9+)</caption>
+      <caption xml:lang="zh-Hant-TW">正在使用迷你模式 (0.9+) 播放 LAS podcast 的 Parole</caption>
+      <caption xml:lang="zh-Hans-CN">正在使用迷你模式 (0.9+) 播放 LAS 播客的 Parole</caption>
+      <caption xml:lang="vi">Parole đang phát một podcast LAS ở chế độ mini (0.9+)</caption>
+      <caption xml:lang="uk">Parole грає подкаст LAS у режимі міні (0.9+)</caption>
+      <caption xml:lang="ug">‫LAS تارقاتقۇنى ئىخچام ھالەت (0.9+) تە قويۇۋاتقان Parole</caption>
+      <caption xml:lang="tr">Parole bir LAS podcast oynatıyor Küçük Modda (0.9+)</caption>
+      <caption xml:lang="th">Parole กำลังเล่น LAS podcast ในโหมดมินิ (0.9+)</caption>
+      <caption xml:lang="sv">Parole spelandes en LAS podcast i miniläge (0.9+)</caption>
+      <caption xml:lang="sr-Cyrl">Часноречац изводи довод ЛАС у малом приказу (0.9+)</caption>
+      <caption xml:lang="sq">Parole duke luajtur një “podcast” LAS nën Mënyrën Mini (0.9+)</caption>
+      <caption xml:lang="sl">Parole predvajajo LAS podkast v mini načinu (0.9+)</caption>
+      <caption xml:lang="sk">Parole prehráva podcast LAS v mini režime (0.9+)</caption>
+      <caption xml:lang="ru">Parole играет подкаст LAS в мини-режиме (0.9+)</caption>
+      <caption xml:lang="ro">Parole redând un podcast LAS în modul mini (0.9+)</caption>
+      <caption xml:lang="pt">O Parole a reproduzir o Big Buck Bunny em Modo miniatura (0.9+)</caption>
+      <caption xml:lang="pt-BR">Parole reproduzindo um podcast LAS no modo mini (0.9+)</caption>
+      <caption xml:lang="pl">Parole odtwarzający podcast LAS w trybie miniaturowym (0.9+)</caption>
+      <caption xml:lang="oc">PArole a legir lo podcast LAS en mode mini (0.9+)</caption>
+      <caption xml:lang="nl">Parole die een LAS-podcast afspeelt in Minimodus (0.9+)</caption>
+      <caption xml:lang="nb">Parole som spiller en LAS-podkast i minimodus (0.9+)</caption>
+      <caption xml:lang="lv">Parole mini režīmā (0.9+) atskaņo LAS aplādi</caption>
+      <caption xml:lang="lt">Parole atkuria LAS tinklalaidę minimalioje veiksenoje (0.9+)</caption>
+      <caption xml:lang="lo">Parole ກຳລັງຫຼິ້ນ LAS podcast ໃນໂໝດຂະໜາດນ້ອຍ (0.9+)</caption>
+      <caption xml:lang="ko">미니 모드(0.9+)로 LAS 팟캐스트를 재생하는 빠롤</caption>
+      <caption xml:lang="kk-Cyrl">Parole LAS подкастын шағын режимде ойнатып жатыр (0.9+)</caption>
+      <caption xml:lang="ka">Parole უკრავს LAS-ის პოდკასტს მინირეჟიმში (0.9+)</caption>
+      <caption xml:lang="ja">ミニモードで LAS podcast を再生する Parole（0.9以上）</caption>
+      <caption xml:lang="it">Parole che riproduce un podcast LAS in modalità minimale (0.9+)</caption>
+      <caption xml:lang="he">Parole מנגנת a LAS podcast in Mini Mode (0.9+)</caption>
+      <caption xml:lang="gl">O Parole reproducindo un podcast LAS no modo Mini (0.9+)</caption>
+      <caption xml:lang="fr">Parole jouant un podcast LAS en mode Mini (0.9+)</caption>
+      <caption xml:lang="fi">Parole toistamassa LAS-podcastia pienoistilassa (0.9+)</caption>
+      <caption xml:lang="eu">Parole LAS podcast-a Mini moduan (0.9+) erreproduzitzen</caption>
+      <caption xml:lang="et">Parole esitamas pisivaates LAS'i taskuhäälingut (0.9+)</caption>
+      <caption xml:lang="es">Parole reproduciendo un podcast de LAS en modo Mini (0.9+)</caption>
+      <caption xml:lang="en-GB">Parole playing a LAS podcast in Mini Mode (0.9+)</caption>
+      <caption xml:lang="el">Parole αναπαραγωγή LAS podcast σε Mini Mode (0.9+)</caption>
+      <caption xml:lang="de">Parole spielt einen LAS Podcast im Mini-Modus (0.9+)</caption>
+      <caption xml:lang="da">Parole afspiller en LAS-podcast i minitilstand (0.9+)</caption>
+      <caption xml:lang="cs">Parole přehrává podcast LAS v režimu Mini (0.9+)</caption>
+      <caption xml:lang="ca">Parole reproduint un pòdcast de LAS en mode mini (0,9+)</caption>
+      <caption xml:lang="bg">Parole възпроизвежда LAS подкаст в Мини режим (0.9+)</caption>
+      <image>https://screenshots.bluesabre.org/parole/parole-03.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://www.xfce.org/</url>
+  <url type="bugtracker">https://gitlab.xfce.org/apps/parole/-/issues</url>
+  <url type="help">https://docs.xfce.org/apps/parole/start</url>
+  <project_group>XFCE</project_group>
+  <provides>
+    <binary>parole</binary>
+  </provides>
+  <releases>
+    <release version="4.15.0" date="2020-12-27">
+      <description>
+        <p>This release refreshes the playlist and dialog look and feel.
+        Shuffling the playlist is more efficient and can be reversed. DVD support
+        has also been improved and will no longer freeze when started.
+        </p>
+      </description>
+    </release>
+    <release version="1.0.5" date="2019-11-15">
+      <description>
+        <p>This release improves thumbnail management and storage and fixes
+        volume hotkeys when viewing fullscreen content.
+        </p>
+      </description>
+    </release>
+    <release version="1.0.4" date="2019-08-11">
+      <description>
+        <p>This release inhibits power management during video playback.
+        </p>
+      </description>
+    </release>
+    <release version="1.0.3" date="2019-07-27">
+      <description>
+        <p>This is a minor bugfix release.
+        </p>
+      </description>
+    </release>
+    <release version="1.0.2" date="2019-04-04">
+      <description>
+        <p>This release adds support for automatic codec installation.
+        </p>
+      </description>
+    </release>
+    <release version="1.0.1" date="2018-04-11">
+      <description>
+        <p>This is a minor translations-only release.
+        </p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2018-02-28">
+      <description>
+        <p>This release marks the first stable release of the 1.0 series. A
+        new Automatic video output option was added to improve usage on
+        virtual machines and low power devices. A large number of bugs were
+        also resolved, making this release suitable for all users.
+        </p>
+      </description>
+    </release>
+    <release version="0.9.2" date="2017-06-03">
+      <description>
+        <p>This development release is a large cleanup of the codebase, making
+        Parole lighter and easier to improve. All URLs have been updated to
+        HTTPS. A large number of bugs have been resolved and a new keyboard
+        shortcuts helper has been introduced.
+        </p>
+      </description>
+    </release>
+    <release version="0.9.1" date="2017-02-26">
+      <description>
+        <p>This development release fixes several bugs, typos, and historical
+        details present in the documentation. Tags are now processed on files
+        delivered over HTTP/S. The clutter video backend is disabled for GTK+
+        3.22 and newer due to significant API changes.
+        </p>
+      </description>
+    </release>
+    <release version="0.9.0" date="2017-02-11">
+      <description>
+        <p>This development release adds a new mini mode and the ability to play
+        or replay content by clicking the circle icons. Theming is simplified
+        and filenames are displayed when no ID3 tags are found.
+        </p>
+      </description>
+    </release>
+    <release version="0.8.1" date="2015-10-15">
+      <description>
+        <p>This release improves the build process and includes several bug fixes.
+        This new stable release is a recommended upgrade for all users.
+        </p>
+      </description>
+    </release>
+    <release version="0.8.0" date="2015-02-28">
+      <description>
+        <p>This release improves the build process and includes several bug fixes.
+        This new stable release is a recommended upgrade for all users.
+        </p>
+      </description>
+    </release>
+    <release version="0.7.0" date="2014-03-29">
+      <description>
+        <p>This unstable development release adds the new clutter backend and cleans up
+        deprecated Gtk3 symbols. It also adds a "go to position" feature and several bugs
+        have been addressed.
+        </p>
+      </description>
+    </release>
+    <release version="0.6.1" date="2014-03-29">
+      <description>
+        <p>This release fixes a problem with detecting DVD drive locations.
+        </p>
+      </description>
+    </release>
+    <release version="0.6.0" date="2014-01-25">
+      <description>
+        <p>This release features the completed transition to the Gtk+3 toolkit, improvements
+        in the user-interface (more streamlined menus), better playlists. Furthermore existing
+        plugins have been improved and a new one has been added (MPRIS2). Most of the artwork
+        has been updated for this release and we use the GStreamer1.0 framework now by default.
+        </p>
+      </description>
+    </release>
+  </releases>
+</component>

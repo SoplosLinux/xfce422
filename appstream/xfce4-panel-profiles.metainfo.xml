@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.xfce.PanelProfiles</id>
+  <metadata_license>CC-BY-3.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Xfce Panel Profiles</name>
+  <name xml:lang="zh-Hant-TW">Xfce 面板設定檔</name>
+  <name xml:lang="zh-Hans-CN">Xfce 面板配置文件</name>
+  <name xml:lang="vi">Hồ sơ bảng điều khiển Xfce</name>
+  <name xml:lang="vec">Profiłi del paneło Xfce</name>
+  <name xml:lang="uk">Профілі панелі Xfce</name>
+  <name xml:lang="ug">Xfce كۆزنەكچە سەپلىمە ھۆججىتى</name>
+  <name xml:lang="tr">Xfce Panel Profilleri</name>
+  <name xml:lang="th">โพรไฟล์ของพาเนลของ Xfce</name>
+  <name xml:lang="sv">XFCE panel profiler</name>
+  <name xml:lang="sr-Cyrl">Пресеци полице Иксфцеа</name>
+  <name xml:lang="sq">Profile Paneli Xfce</name>
+  <name xml:lang="sl">Profili Xfce panojev</name>
+  <name xml:lang="sk">Profily panelov XFCE</name>
+  <name xml:lang="ru">Профили панели Xfce</name>
+  <name xml:lang="ro">Profiluri de panou Xfce</name>
+  <name xml:lang="pt">Perfis de Painel Xfce</name>
+  <name xml:lang="pt-BR">Perfis de painel do Xfce</name>
+  <name xml:lang="pl">Profile paneli Xfce</name>
+  <name xml:lang="oc">Perfils de panèl Xfce</name>
+  <name xml:lang="nl">Xfce-Werkbalkprofielen</name>
+  <name xml:lang="nb">Xfce Panelprofiler</name>
+  <name xml:lang="lv">Xfce paneļa profili</name>
+  <name xml:lang="lt">Xfce skydelio profiliai</name>
+  <name xml:lang="lo">ໂປຣໄຟລ໌ແຜງ Xfce</name>
+  <name xml:lang="la">Dēscrīptiōnēs tabulae Xfce</name>
+  <name xml:lang="ko">Xfce 패널 프로파일</name>
+  <name xml:lang="kk-Cyrl">Xfce панелінің профильдері</name>
+  <name xml:lang="ka">Xfce-ის პანელის პროფილები</name>
+  <name xml:lang="ja">Xfce パネルのプロファイル</name>
+  <name xml:lang="it">Xfce Panel Profiles</name>
+  <name xml:lang="id">Profil Panel Xfce</name>
+  <name xml:lang="hu">Xfce Panel Profilok</name>
+  <name xml:lang="he">פרופילי לוח Xfce </name>
+  <name xml:lang="gl">Perfís do panel de Xfce</name>
+  <name xml:lang="fr">Profils du tableau de bord d’Xfce</name>
+  <name xml:lang="fi">Xfce-paneeliprofiilit</name>
+  <name xml:lang="eu">Xfce panel-profilak</name>
+  <name xml:lang="et">Xfce panel Profiles</name>
+  <name xml:lang="es">Perfiles del panel Xfce</name>
+  <name xml:lang="en-GB">Xfce Panel Profiles</name>
+  <name xml:lang="el">Προφίλ ταμπλό του Xfce</name>
+  <name xml:lang="de">Xfce Panel-Profile</name>
+  <name xml:lang="da">Xfce Panelprofiler</name>
+  <name xml:lang="cs">Profily panelu Xfce</name>
+  <name xml:lang="ca">Perfils del taulell de l'Xfce</name>
+  <name xml:lang="bg">Профили на панела на Xfce</name>
+  <name xml:lang="ast">Perfiles de panel Xfce</name>
+  <summary>Application to manage different panel layouts in Xfce</summary>
+  <summary xml:lang="zh-Hant-TW">在 Xfce 中管理不同面板的應用程式</summary>
+  <summary xml:lang="zh-Hant-HK">在Xfce中管理不同面板佈局的應用程序</summary>
+  <summary xml:lang="zh-Hans-CN">使用 App 来管理不同的 Xfce 面板布局</summary>
+  <summary xml:lang="vi">Ứng dụng quản lý các bố cục bảng điều khiển khác nhau trong Xfce</summary>
+  <summary xml:lang="vec">Aplicasion par zestionar difarenti distribusion dei panełi in Xfce</summary>
+  <summary xml:lang="uk">Програма керуванням різними розкладками панелей в Xfce</summary>
+  <summary xml:lang="ug">پىروگرامما Xfce دىكى پەرقلىق كۆزنەكچە ئورۇنلاشتۇرۇشىنى باشقۇرىدۇ</summary>
+  <summary xml:lang="tr">Xfce'deki panel yapılandırmalarını yöneten, yedekleyen uygulama</summary>
+  <summary xml:lang="th">แอปพลิเคชันสำหรับจัดการผังพาเนลต่างๆ ใน Xfce</summary>
+  <summary xml:lang="sv">Program för att hantera olika panellayouter i Xfce</summary>
+  <summary xml:lang="sr-Cyrl">Програм за управљање различитим размештајем полице ИксФЦЕ-а</summary>
+  <summary xml:lang="sq">Aplikacion për administrim skemash të ndryshme paneli në Xfce</summary>
+  <summary xml:lang="sl">Program za upravljanje različnih razporedov panojev za namizje Xfce</summary>
+  <summary xml:lang="sk">Aplikácia na správu rôznych rozložení panelov prostredia Xfce</summary>
+  <summary xml:lang="ru">Приложения для управления разными расположениями панелей Xfce</summary>
+  <summary xml:lang="ro">Aplicație pentru gestionarea diferitelor aspecte ale panourilor în Xfce</summary>
+  <summary xml:lang="pt">Aplicação para gerir diferentes esquemas de painel no Xfce</summary>
+  <summary xml:lang="pt-BR">Aplicação para gerenciar diferentes layouts de painel no Xfce</summary>
+  <summary xml:lang="pl">Program do zarządzania różnymi układami paneli w Xfce</summary>
+  <summary xml:lang="oc">Aplicacion per gerir diferentas disposicions de panèl dins Xfce</summary>
+  <summary xml:lang="nl">Toepassing om verschillende werkbalkvormgevingen te beheren in Xfce</summary>
+  <summary xml:lang="nb">Et program som behandler ulike paneloppsett i Xfce</summary>
+  <summary xml:lang="ms">Aplikasi untuk mengurus pelbagai bentangan panel di dalam Xfce</summary>
+  <summary xml:lang="lv">Lietotne dažādu Xfce paneļa izkārtojumu pārvaldībai</summary>
+  <summary xml:lang="lt">Programa, skirta tvarkyti įvairius Xfce skydelio išdėstymus</summary>
+  <summary xml:lang="lo">ແອັບພລິເຄຊັນສຳລັບຈັດການໂຄງຮ່າງແຜງຕ່າງໆໃນ Xfce</summary>
+  <summary xml:lang="la">Applicātiō ad variās dispositiōnēs tabulae in Xfce administrandās</summary>
+  <summary xml:lang="ko">Xfce 의 다양한 패널 레이아웃 관리 프로그램</summary>
+  <summary xml:lang="kk-Cyrl">Xfce панелінің әртүрлі конфигурациясын басқаруға арналған қолданба</summary>
+  <summary xml:lang="ka">აპლიკაცია სხვადასხვა პანელების განლაგების სამართავად Xfce-ში</summary>
+  <summary xml:lang="ja">Xfceの異なったパネルレイアウトを管理するアプリケーション</summary>
+  <summary xml:lang="it">Applicazione per gestire differenti configurazioni del pannello in Xfce</summary>
+  <summary xml:lang="is">Forrit til að sýsla með mismunandi uppsetningar á skjástikum í XFCE</summary>
+  <summary xml:lang="ie">Un application por crear multiplic separat arangeamentes de paneles in Xfce</summary>
+  <summary xml:lang="id">Aplikasi pengelola tata letak panel Xfce</summary>
+  <summary xml:lang="hye">Յաւելուած Xfce֊ում տարբեր ընտրացանկերի շարակարգերը կառավարելու համար։</summary>
+  <summary xml:lang="hy-AM">Յաւելուած Xfce֊ում տարբեր ընտրացանկերի շարակարգերը կառավարելու համար։</summary>
+  <summary xml:lang="hu">Program a különböző Xfce panelbeállítások kezelésére</summary>
+  <summary xml:lang="hr">Aplikacija za upravljanje različitim izgledima ploče za Xfce</summary>
+  <summary xml:lang="hi">विभिन्न पैनल अभिन्यास के प्रबंधन हेतु अनुप्रयोग</summary>
+  <summary xml:lang="he">יישום לניהול סידורי לוח שונים ב-Xfce </summary>
+  <summary xml:lang="gl">Aplicación para xestionar as diferentes disposicións do panel en Xfce</summary>
+  <summary xml:lang="fr">Application permettant de gérer différentes dispositions de tableau de bord dans Xfce</summary>
+  <summary xml:lang="fi">Sovellus eri paneeliasettelujen hallintaan Xfce:ssä</summary>
+  <summary xml:lang="eu">Xfce-n panelen diseinu desberdinak kudeatzeko aplikazioa</summary>
+  <summary xml:lang="et">Rakendus, mis võimaldab hallata erinevaid Xfce paneelide paigutusi</summary>
+  <summary xml:lang="es">Aplicación para gestionar diferentes distribuciones de paneles en Xfce</summary>
+  <summary xml:lang="en-GB">Application to manage different panel layouts in Xfce</summary>
+  <summary xml:lang="en-AU">Application to manage different panel layouts in Xfce</summary>
+  <summary xml:lang="el">Εφαρμογή διαχείρισης διατάξεων του ταμπλό στο Xfce</summary>
+  <summary xml:lang="de">Anwendung zur Verwaltung verschiedener Leisten-Layouts in Xfce</summary>
+  <summary xml:lang="da">Program til at håndtere forskellige panellayouts i Xfce</summary>
+  <summary xml:lang="cs">Aplikace pro správu různých rozvržení panelu v Xfce</summary>
+  <summary xml:lang="ca">Aplicació per gestionar els diferents dissenys de panells a Xfce</summary>
+  <summary xml:lang="bg">Приложение за управление на различните подредби на панела на Xfce</summary>
+  <summary xml:lang="be-Cyrl">Праграма для кіравання рознымі канфігурацыямі панэляў Xfce</summary>
+  <summary xml:lang="ast">Aplicación pa xestionar l'aspeutu de los paneles en Xfce</summary>
+  <launchable type="desktop-id">org.xfce.PanelProfiles.desktop</launchable>
+  <description>
+    <p>
+      Multitude of panel layouts can be created using Xfce panel.
+      This tool enables managing different layouts with little effort.
+      Xfce4-panel-profiles makes it possible to backup, restore, import and export panel layouts.
+    </p>
+    <p xml:lang="zh-Hant-TW">可以使用 Xfce 面板建立多種佈局。這個工具可以輕鬆管理不同的佈局。Xfce4-panel-profiles 讓它可以備份、還原、匯入與匯出面板佈局。</p>
+    <p xml:lang="zh-Hans-CN">Xfce 面板能创建出多个不同的布局配置。该小工具能使管理这些布局变得更加便捷。Xfce4-panel-profiles 使得备份，还原以及导入导出面板布局皆为可能。</p>
+    <p xml:lang="vi">Xfce cho phép tạo rất nhiều bố cục bảng điều khiển khác nhau. Công cụ này giúp quản lý các bố cục đó một cách dễ dàng. Xfce4-panel-profiles cho phép sao lưu, khôi phục, nhập và xuất các bố cục bảng điều khiển.</p>
+    <p xml:lang="vec">Se połe crear vari dizegni de panełi doparando el paneło Xfce. Sto instrumento el permete de zestionar difarenti dizegni co poco sforso. Xfce4-panel-profiles el permete far còpie de seguresa (backup), restaurar, inportar e esportar dizegni dei panełi.</p>
+    <p xml:lang="uk">За допомогою панелі Xfce можна створити безліч розкладок панелей. Цей інструмент дозволяє керувати різними компонуваннями без особливих зусиль. Xfce4-panel-profiles дозволяє створювати резервні копії, відновлювати, імпортувати та експортувати компонування панелей.</p>
+    <p xml:lang="ug">Xfce كۆزنەكچە ئارقىلىق كۆپ كۆزنەكچە ئورۇنلاشتۇرۇشىنى قۇرغىلى بولىدۇ. بۇ قورال پەرقلىق ئورۇنلاشتۇرۇشنى باشقۇرۇشنى تېخىمۇ ئاسانلاشتۇرىدۇ. Xfce4-panel-profiles زاپاسلاش، ئەسلىگە كەلتۈرۈش ئەكىرىش ۋە چىقىرىش ئىمكانىيىتىنى يارىتىدۇ.</p>
+    <p xml:lang="tr">Xfce paneli kullanılarak çok sayıda panel yerleşimi oluşturulabilir. Bu araç, farklı düzenleri kolayca yönetmeyi sağlar. Xfce4-panel-profiles, panel düzenlerini yedekleme, geri yükleme, içe aktarma ve dışa aktarmayı mümkün kılar.</p>
+    <p xml:lang="th">พาเนลของ Xfce สามารถสร้างผังได้หลากหลายรูปแบบมาก เครื่องมือนี้จะช่วยให้คุณจัดการผังต่างๆ โดยไม่ต้องออกแรงมาก  Xfce4-panel-profiles ช่วยให้คุณสามารถสำรอง, กู้คืน, นำเข้า และส่งออกผังต่างๆ ของพาเนลได้</p>
+    <p xml:lang="sv">Mängder av panellayouter kan skapas med Xfce-panelen. Detta verktyg gör det möjligt att hantera olika layouter med liten ansträngning. Xfce4-panel-profiles gör det möjligt att säkerhetskopiera, återställa, importera och exportera panellayouter.</p>
+    <p xml:lang="sr-Cyrl">Више распореда полице може бити образовано коришћењем полице ИксФЦЕ-а. Овај алат омогућава управљање различитим распоредима малим напором. Пресеци полице омогућавају чување, враћање, увоз и извоз распореда полице.</p>
+    <p xml:lang="sq">Duke përdorur panelin Xfce mund të krijohen shumë skema panelesh. Ky mjet lejon administrimin me pak mundim të skemave të ndryshme. Xfce4-panel-profiles bën të mundur të kopjeruhen, rikthehen, importohen dhe eksportohen skema panelesh.</p>
+    <p xml:lang="sl">Z Xfce panel je mogoče ustvariti raznovrstne razporeditve panojev. Orodje omogoča enostavno upravljanje različnih razporedov. Xfce4-panel-profiles omogoča shranjevanje in obnavljanje ter uvoz in izvoz razporedov panojev.</p>
+    <p xml:lang="sk">Pre panely XFCE možno vytvoriť viacero rozložení. Tento nástroj dovoľuje spravovať rôzne rozloženia s minimálnou námahou. Xfce4-panel-profiles dovoľuje zálohovanie, obnovenie, import a export rozložení panela.</p>
+    <p xml:lang="ru">С помощью панели Xfce можно создавать множество макетов панелей. Этот инструмент позволяет управлять различными макетами без особых усилий. Xfce4-panel-profiles позволяет создавать резервные копии, восстанавливать, импортировать и экспортировать макеты панелей.</p>
+    <p xml:lang="ro">Cu ajutorul panoului Xfce se pot crea o multitudine de modele de panouri. Acest instrument permite gestionarea diferitelor modele cu puțin efort. Xfce4-panel-profiles face posibilă salvarea, restaurarea, importul și exportul aranjamentelor de panouri.</p>
+    <p xml:lang="pt">Podem ser criados vários esquemas de painel utilizando o painel do Xfce. Esta ferramenta permite gerir sem esforço diferentes esquemas. O Xfce4-panel-profiles permite efetuar cópias de segurança, restaurar, importar e exportar esquemas de painéis.</p>
+    <p xml:lang="pt-BR">É possível criar diversos layouts de painel usando o painel do Xfce. Esta ferramenta permite gerenciar diferentes layouts com pouco esforço. O xfce4-panel-profiles permite fazer backup, restaurar, importar e exportar layouts de painel.</p>
+    <p xml:lang="pl">Mnogość układów paneli można tworzyć za pomocą panelu Xfce. To narzędzie umożliwia zarządzanie różnymi układami przy niewielkim wysiłku. Xfce4-panel-profiles umożliwia tworzenie kopii zapasowych, przywracanie, importowanie i eksportowanie układów paneli.</p>
+    <p xml:lang="oc">Se pòt crear una multitud de disposicions de panèls amb Xfce panel. Aqueste espleit permet de gerir diferents agençaments amb pauc d'esfòrç. Xfce4-panel-profiles rend possible de salvar, restaurar, importar e exportar de disposicions de panèls.</p>
+    <p xml:lang="nl">Er kunnen meerdere werkbalkvormgevingen worden gemaakt met Xfce panel. Dit gereedschap maakt het gemakkelijk beheren van meerdere vormgevingen mogelijk. Xfce4-panel-profiles maakt het mogelijk om werkbalkvormgevingen terug te zetten, te importeren, te exporteren en om er reservekopieën van te maken.</p>
+    <p xml:lang="nb">Man kan utforme Xfce-panelet på mange måter. Dette verktøyet kan enkelt behandle de ulike utformingene. Xfpanel-panel-profiles gjør det mulig å reservekopiere, gjenopprette, importere og eksportere paneloppsett.</p>
+    <p xml:lang="lv">Ar Xfce paneli var izveidot daudzus paneļa izkārtojumus. Šis rīks ļauj bez pūlēm pārvaldīt dažādus izkārtojumus. Ar xfce4-panel-profiles paneļa izkārtojumus var dublēt, atjaunot, importēt un eksportēt.</p>
+    <p xml:lang="lt">Naudojant Xfce skydelį gali būti sukurta daugybė skydelio išdėstymų. Šis įrankis leidžia be pastangų tvarkyti įvairius išdėstymus. Xfce4-panel-profiles suteikia galimybę daryti atsargines kopijas, atkurti ir eksportuoti skydelio išdėstymus.</p>
+    <p xml:lang="lo">ສາມາດສ້າງໂຄງຮ່າງແຜງໄດ້ຫຼາກຫຼາຍໂດຍໃຊ້ແຜງ Xfce. ເຄື່ອງມືນີ້ຊ່ວຍໃຫ້ການຈັດການໂຄງຮ່າງຕ່າງໆເປັນໄປໄດ້ຢ່າງງ່າຍດາຍ. Xfce4-panel-profiles ຊ່ວຍໃຫ້ສາມາດສຳຮອງ, ກູ້ຄືນ, ນຳເຂົ້າ ແລະ ສົ່ງອອກໂຄງຮ່າງແຜງໄດ້.</p>
+    <p xml:lang="la">Multae dispositiōnēs tabulae per tabulam Xfce creārī possunt. Hōc īnstrūmentō variās dispositiōnēs parvō labōre administrāre potes. Xfce4-panel-profiles permittit ut exempla subsidiāria dispositiōnum tabulae servēs, dispositiōnēs restituās, importēs et exportēs.</p>
+    <p xml:lang="ko">Xfce 패널을 사용하여 다양한 방식으로 패널을 배치할 수 있습니다. 이 도구는 적은 노력으로 각기 다른 배치를 관리할 수 있습니다. Xfce4-panel-profiles는 패널 배치 설정을 백업, 복원, 가져오기, 내보내기할 수 있습니다.</p>
+    <p xml:lang="kk-Cyrl">Xfce панелінде көптеген жайма жасауға болады. Бұл сайман оларды оңай басқаруға мүмкіндік береді. Xfce4-panel-profiles арқылы панель жаймаларының сақтық көшірмесін жасауға, оларды қалпына келтіруге, импорттауға және экспорттауға болады.</p>
+    <p xml:lang="ka">Xfce-ის პანელით მრავალი განლაგების შექმნა შეგიძლიათ. ეს ხელსაწყო საშუალებას გაძლევთ, სხვადასხვა განლაგება მართოთ. Xfce4-panel-profiles საშუალებას გაძლევთ, დაამარქაფოთ, აღადგინოთ, შემოიტანოთ და გაიტანოთ პანელის განლაგებები.</p>
+    <p xml:lang="ja">Xfce パネルを使用することによって、多数のパネルレイアウトを作成できます。このツールは、少しの作業で異なるレイアウトを管理できます。 Xfce4-panel-profiles は、パネルレイアウトのバックアップ、復元、インポート、およびエクスポートを可能にします。</p>
+    <p xml:lang="it">Con il pannello di Xfce si possono creare diverse configurazioni per i pannelli. Con Xfce4-panel-profiles si possono gestire le diverse configurazioni in modo facile, permettendo di fare backup, ripristinare, importare o esportare configurazioni dei pannelli.</p>
+    <p xml:lang="id">Banyak tata letak panel dapat dibuat menggunakan panel Xfce. Alat ini memungkinkan pengelolaan tata letak yang berbeda dengan sedikit usaha. Xfce4-panel-profiles memungkinkan untuk mencadangkan, memulihkan, mengimpor, dan mengekspor tata letak panel.</p>
+    <p xml:lang="he">מבחר סידורי לוח ניתנים ליצירה עם לוח Xfce. כלי זה מאפשר ניהול של סידורים שונים במאמץ מועט. Xfce4-panel-profiles מאפשר לגבות, לשחזר, לייבא ולייצא סידורי לוח.</p>
+    <p xml:lang="gl">Pode crear multitude de disposicións de panel empregando o panel Xfce. Esta ferramenta permite a xestión de diferentes disposicións con pouco esforzo. O Xfce4-panel-profiles permite facer copias de seguranza, restauración, importación e exportación das disposicións de panel.</p>
+    <p xml:lang="fr">Une multitude de dispositions de tableaux de bord peuvent être créées à l’aide du tableau de bord Xfce. Cet outil permet de gérer différentes dispositions avec peu d’efforts. Xfce4-panel-profiles permet de sauvegarder, de restaurer, d’importer et d’exporter des présentations de tableau de bord.</p>
+    <p xml:lang="eu">Xfce panelarekin panel-diseinu ugari sor daitezke. Tresna honek diseinu desberdinak ahalegin handirik gabe kudeatzeko aukera ematen du. Xfce4-panel-profiles-ekin panelen diseinuen babeskopiak egin, leheneratu, inportatu eta esportatu daitezke.</p>
+    <p xml:lang="et">Xfce paneelide jaoks saab luua erinevaid paigutusi. Käesolev töövahend võimaldab vähese vaevaga hallata selliseid erinevaid paigutusi. Xfce4-panel-profiles võimaldab varundada, taastada, importida ja eksportida paneelide paigutusi.</p>
+    <p xml:lang="es">Se pueden crear multitud de diseños de paneles usando el panel Xfce. Esta herramienta permite gestionar diferentes diseños con poco esfuerzo. Xfce4-panel-profiles permite realizar copias de seguridad, restaurar, importar y exportar diseños de paneles.</p>
+    <p xml:lang="en-GB">Multitude of panel layouts can be created using Xfce panel. This tool enables managing different layouts with little effort. Xfce4-panel-profiles makes it possible to backup, restore, import and export panel layouts.</p>
+    <p xml:lang="el">Μπορούν να δημιουργηθούν πολλές διατάξεις ταμπλό στο Xfce. Αυτό το εργαλείο επιτρέπει τη διαχείριση τους με ελάχιστη προσπάθεια. Το Xfce4-panel-profiles παρέχει τη δυνατότητα δημιουργίας αντιγράφων ασφαλείας, επαναφοράς, εισαγωγής και εξαγωγής διατάξεων ταμπλό.</p>
+    <p xml:lang="de">Mit der Xfce-Leiste können eine Vielzahl von Leistenlayouts erstellt werden. Dieses Werkzeug ermöglicht die Verwaltung verschiedener Layouts mit geringem Aufwand. Xfce4-panel-profiles ermöglicht das Sichern, Wiederherstellen, Importieren und Exportieren von Leistenlayouts.</p>
+    <p xml:lang="da">Der kan oprettes mange panellayouts med Xfce-panel. Værktøjer gør det let at håndtere forskellige layouts. Xfce4-panel-profiles giver mulighed for at sikkerhedskopiere, gendanne, importere og eksportere panellayouts.</p>
+    <p xml:lang="cs">V panelu Xfce lze vytvořit řadu různých rozvržení. Tento nástroj umožňuje tato rozvržení jednoduše spravovat. Xfce4-panel-profiles umožňuje rozvržení panelu zálohovat, obnovovat, importovat a exportovat.</p>
+    <p xml:lang="ca">Es pot crear multitud de dissenys de panells mitjançant el panell de l'Xfce. Aquesta eina permet gestionar diferents dissenys amb poc esforç. Xfce4-panel-profiles permet realitzar còpies de seguretat, restaurar, importar i exportar els dissenys dels panells.</p>
+    <p xml:lang="bg">Множество подредби на панели могат да бъдат създадени с помощта на панела на Xfce. Този инструмент позволява управление на различни оформления с малко усилия. Xfce4-panel-profiles дава възможност за архивиране, възстановяване, импортиране и експортиране на оформления на панели.</p>
+    <p xml:lang="ast">Col panel de Xfce pueden facese diseños de panel a esgaya ya ensin munchu esfuerciu. Xfce4-panel-profiles fae posible el respaldar, el restaurar, l'importar ya l'esportar los diseños de panel.</p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <image width="960" height="540">https://docs.xfce.org/_media/apps/xfce4-panel-profiles/xfce4-panel-profiles-window.png</image>
+    </screenshot>
+  </screenshots>
+  <translation type="gettext">xfce4-panel-profiles</translation>
+  <url type="homepage">https://docs.xfce.org/apps/xfce4-panel-profiles/start</url>
+  <url type="bugtracker">https://gitlab.xfce.org/apps/xfce4-panel-profiles/</url>
+  <url type="contact">https://docs.xfce.org/contribute/dev/start#communication_with_the_xfce_development_team</url>
+  <update_contact>xfce4-dev@xfce.org</update_contact>
+  <project_group>Xfce</project_group>
+  <provides>
+    <binary>xfce4-panel-profiles</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>
