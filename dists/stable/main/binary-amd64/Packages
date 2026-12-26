@@ -2251,6 +2251,24 @@ MD5sum: a5cf39b9781e1827ff117a3ecd8691da
 Description: Graphical MPD client for Xfce
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
+Package: xfwl4
+Version: 4.21.4-1.0.1
+Architecture: amd64
+Maintainer: Soplos Linux <info@soplos.org>
+Installed-Size: 18272
+Depends: libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdisplay-info3 (>= 0.3.0), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.72.0), libgtk-3-0t64 (>= 3.21.5), libinput10 (>= 1.28.0), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libwayland-client0 (>= 1.11.0), libxfce4ui-2-0 (>= 4.21.11), libxfconf-0-3 (>= 4.21.3), libxkbcommon0 (>= 0.5.0), libegl1, xwayland, xdg-desktop-portal-wlr, python3:any, python3-gi, gir1.2-gtk-3.0
+Recommends: libgl1-mesa-dri, xfce4-screensaver
+Homepage: https://www.xfce.org/
+Priority: optional
+Section: xfce
+Filename: pool/main/x/xfwl4/xfwl4_4.21.4-1.0.1_amd64.deb
+Size: 4722104
+SHA256: 9cc270c6d9704acd5e514dcbce414818c482f517bff03bc221ef23172820987c
+SHA1: 4cf67c09bc2d9854fb0cf31e08a1e1ff87501236
+MD5sum: 3245fd99f2e2917636c8fcd516a0fded
+Description: Wayland compositor for Xfce
+ Part of Xfce 4.22pre1, built from the official Xfce source.
+
 Package: xfwm4
 Version: 4.21.0-0.1
 Architecture: amd64
