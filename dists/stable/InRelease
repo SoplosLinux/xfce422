@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Xfce 4.22
+Label: Xfce 4.22
+Suite: stable
+Codename: stable
+Version: 1.0
+Date: Sat, 26 Dec 2026 00:39:32 UTC
+Architectures: amd64
+Components: main
+Description: Oficial Repo Xfce 4.22 of Tyron
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
+ 363685090b3ce4d924dadc0ae07c1787 145 main/binary-amd64/Release
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
+ d4bb8a922c336c03eeff7337bfccdffff15ae58f 145 main/binary-amd64/Release
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
+ 9a7e0fde34ea22726ff8a3b20872ac012c97626e22af2e7552b18adf0b713a52 145 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEse2g5RRjYQu/N4T7UdfIifD2losFAmsvDMQACgkQUdfIifD2
+lov6dxAAzn00Bm2vAkrjtwZ3FEe7QzCvOnBa0DBB996rKP/NReiqD/gb+Tn+yfqK
+QPplKZzcsqbOgnhJjzhK/uRKcrnUAz9I5EHHFoG48a7I2n6f0Ij4JYvytUduxwoz
+2dotEETrqb2HNNG51eSSOs+WpytzQaiO8YkZpSzRMEgHfXZBE6zlcu/EmJCRkdNw
+TgNVwpmdWyOgtfx91T3s+ZoTWUIjShUcP7I7bQsBf8jxS73Wq4DN6NrASf3zv5K6
+Op4DniDYFfFhdHOU6jj04TI6eWphCyEw+358dPuTkMwjVvAPD/i2fiAC/0zg8iGk
+5GO+go2W2pVWvEVlqpcRFJTHI6YIPPf6swq6H6Z7VoS6N0Nmo8LtlsKVDczzYy8j
+x85WAhBJ/DovZYZAP1yYXUJZoM7sY+ypJZqR/ACM9H/eognai78AtLH+I3gIVW4z
+ulGbGjh7W/qCC/4ZSwDnZefKFaDYNTDKAYQkl+w9/M4LGSOHcAHxjo/F5yCuyDFY
+XcphamGOf+8IIFIGNb84plz4dy19xdBpTDvrYnnYiqGZp2HekQ9PKk5Q5BaHRqQk
+orCQGrAchTuWxin1QlNkrwp4G6g9UfCtMThpLT9Ekb4StpdmcsqfhREhog5tVBTL
+pbW/baeBBJ0wDBwE4nhSTiw+1Ab6gyMuVuc5/tbzYogIfAF9KFU=
+=Wpdb
+-----END PGP SIGNATURE-----
