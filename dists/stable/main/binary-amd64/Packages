@@ -131,20 +131,20 @@ Description: Session manager for Xfce (GObject introspection)
 
 Package: gir1.2-libxfce4ui-2.0
 Source: libxfce4ui
-Version: 4.21.11-0.1
+Version: 4.21.12-0.1
 Architecture: amd64
 Multi-Arch: same
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 69
-Depends: libxfce4ui-2-0 (= 4.21.11-0.1), gir1.2-gtk-3.0, gir1.2-libxfce4util-1.0
+Installed-Size: 70
+Depends: libxfce4ui-2-0 (= 4.21.12-0.1), gir1.2-gtk-3.0, gir1.2-libxfce4util-1.0
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: introspection
-Filename: pool/main/libx/libxfce4ui/gir1.2-libxfce4ui-2.0_4.21.11-0.1_amd64.deb
-Size: 21160
-SHA256: 3ad63eb8dd858300e0ba0778615d182dc53be636dfcd5e6a8d500dbed1ed4abf
-SHA1: 7909ccc7bf1501df67e99a9465f18ba38c7a00e0
-MD5sum: ef5ce6a341fdb103ff3305fa0c362095
+Filename: pool/main/libx/libxfce4ui/gir1.2-libxfce4ui-2.0_4.21.12-0.1_amd64.deb
+Size: 21484
+SHA256: 858dea1aa386d421cb2434908ce32485ba709acb55445887cc812897334760d2
+SHA1: 0c973c37fad189fd936bc43d372976f330d56bd5
+MD5sum: ee1412f66dea981102e85488a85ad92b
 Description: Widget library for Xfce (GObject introspection)
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
@@ -653,77 +653,77 @@ Description: Session manager for Xfce (development files)
 
 Package: libxfce4ui-2-0
 Source: libxfce4ui
-Version: 4.21.11-0.1
+Version: 4.21.12-0.1
 Architecture: amd64
 Multi-Arch: same
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 648
-Depends: libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.33), libcairo2 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libice6 (>= 1:1.0.0), libsm6 (>= 2:1.2.6), libwayland-client0 (>= 1.20.0), libxfce4util7 (>= 4.21.2), libxfconf-0-3 (>= 4.21.3), libxi6 (>= 2:1.2.99.4), libx11-6, libxfce4ui-common
+Installed-Size: 676
+Depends: libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.33), libcairo2 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libice6 (>= 1:1.0.0), libsm6 (>= 2:1.2.6), libwayland-client0 (>= 1.20.0), libxfce4util7 (>= 4.21.2), libxfconf-0-3 (>= 4.21.3), libxi6 (>= 2:1.2.99.4), libxkbcommon0 (>= 0.5.0), libx11-6, libxfce4ui-common
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: libs
-Filename: pool/main/libx/libxfce4ui/libxfce4ui-2-0_4.21.11-0.1_amd64.deb
-Size: 188200
-SHA256: a5c4e3e4a3a2d3e646b5919a437f0d2af0d8d737a0be6c128c9a0a9a4addb343
-SHA1: a04f4c3279fc9f0e40f60ee8cebcc9a13b937bb9
-MD5sum: 9e510701b7283350eda4d88b0adbe842
+Filename: pool/main/libx/libxfce4ui/libxfce4ui-2-0_4.21.12-0.1_amd64.deb
+Size: 197256
+SHA256: 41943bbe01f563b10cabf44a232fae9096e439ba2c13eb764e0d1c15dc000c4c
+SHA1: a2288d5df544c48e02a24a41dffd00ee625bc6a3
+MD5sum: 264ee50e48a92df6564d72671d37ec2d
 Description: Widget library for Xfce (library)
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: libxfce4ui-2-dev
 Source: libxfce4ui
-Version: 4.21.11-0.1
+Version: 4.21.12-0.1
 Architecture: amd64
 Multi-Arch: same
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 675
-Depends: gir1.2-libxfce4ui-2.0 (= 4.21.11-0.1), libxfce4ui-2-0 (= 4.21.11-0.1), libxfce4util-dev (>= 4.21.2), libxfconf-0-dev (>= 4.21.3), libgio-2.0-dev, libgtk-3-dev, libx11-dev, libxi-dev, libsm-dev, libice-dev, libgdk-pixbuf-2.0-dev, libwayland-dev
-Provides: gir1.2-libxfce4kbdprivate-3.0-dev (= 4.21.11-0.1), gir1.2-libxfce4ui-2.0-dev (= 4.21.11-0.1)
+Installed-Size: 689
+Depends: gir1.2-libxfce4ui-2.0 (= 4.21.12-0.1), libxfce4ui-2-0 (= 4.21.12-0.1), libxfce4util-dev (>= 4.21.2), libxfconf-0-dev (>= 4.21.3), libgio-2.0-dev, libgtk-3-dev, libx11-dev, libxi-dev, libsm-dev, libice-dev, libgdk-pixbuf-2.0-dev, libwayland-dev, libxkbcommon-dev
+Provides: gir1.2-libxfce4kbdprivate-3.0-dev (= 4.21.12-0.1), gir1.2-libxfce4ui-2.0-dev (= 4.21.12-0.1)
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: libdevel
-Filename: pool/main/libx/libxfce4ui/libxfce4ui-2-dev_4.21.11-0.1_amd64.deb
-Size: 68912
-SHA256: 7ec74d16f4cf3033603a89fc07d22b33d1d84af3f0ac7680bcf8ff6ec1ca2354
-SHA1: 247503c563e47d3601bfdf3993d8af08bdbd07e4
-MD5sum: b706db0af47843445915ab562201818e
+Filename: pool/main/libx/libxfce4ui/libxfce4ui-2-dev_4.21.12-0.1_amd64.deb
+Size: 70492
+SHA256: 292587a2e6cb6c5bc880159600ac692b1514133b82062902d17baeba9da7cb57
+SHA1: ac12fef351b6975ac77eaabdcae0efb986bf3817
+MD5sum: ce45ecd82f12d98598b1227fcdcf74b7
 Description: Widget library for Xfce (development files)
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: libxfce4ui-common
 Source: libxfce4ui
-Version: 4.21.11-0.1
+Version: 4.21.12-0.1
 Architecture: all
 Multi-Arch: foreign
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 1923
+Installed-Size: 1953
 Provides: xfce-keyboard-shortcuts
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/libx/libxfce4ui/libxfce4ui-common_4.21.11-0.1_all.deb
-Size: 295952
-SHA256: 09509e8ac6173f16672c989956f1fded267d9f00c7c0a7d0588fe669201189a1
-SHA1: 0030aea00ee0cd8ba95166de428e60f9e9b160b6
-MD5sum: 22cdc40e124682a9a3d9d8f5f9445828
+Filename: pool/main/libx/libxfce4ui/libxfce4ui-common_4.21.12-0.1_all.deb
+Size: 302144
+SHA256: 2413da412e289be5a7bb3a1a958a49a6d521152094767fedb22375a447570558
+SHA1: 16fe74846e8fc6a1944df716ce617a0fcb9dd4c0
+MD5sum: 281016fd17261ce60ded732bffd2c0e0
 Description: Widget library for Xfce (common files)
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: libxfce4ui-utils
 Source: libxfce4ui
-Version: 4.21.11-0.1
+Version: 4.21.12-0.1
 Architecture: amd64
 Maintainer: Soplos Linux <info@soplos.org>
 Installed-Size: 334
-Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libgtop-2.0-11 (>= 2.22.3), libgudev-1.0-0 (>= 146), libxfce4ui-2-0 (>= 4.21.11), libxfce4util7 (>= 4.21.2)
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libgtop-2.0-11 (>= 2.22.3), libgudev-1.0-0 (>= 146), libxfce4ui-2-0 (>= 4.21.12), libxfce4util7 (>= 4.21.2)
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/libx/libxfce4ui/libxfce4ui-utils_4.21.11-0.1_amd64.deb
-Size: 102000
-SHA256: bb320ed322a15991c66745b1279d89a142b0051696a0e8471f62130af4c09feb
-SHA1: ca96b1e7a24dfa28a6edd786f90bb14b75f0af10
-MD5sum: e53eef811582d91532e98fa515919394
+Filename: pool/main/libx/libxfce4ui/libxfce4ui-utils_4.21.12-0.1_amd64.deb
+Size: 102120
+SHA256: 9c473e30a73aa5fe752c6ef2e14a2de34cc46b175810b3352c5d6d625e0c3114
+SHA1: 2603eff25d1a0658f9f1d388423f1782cd250768
+MD5sum: aca35058edcbec682e4971eaeb257705
 Description: Utilities of the Xfce widget library
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
@@ -1028,20 +1028,20 @@ Description: File manager for Xfce
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: thunar-archive-plugin
-Version: 0.6.0-0.1
+Version: 0.7.0-0.1
 Architecture: amd64
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 206
+Installed-Size: 218
 Depends: libc6 (>= 2.2.5), libglib2.0-0t64 (>= 2.32.0), libgtk-3-0t64 (>= 3.16.2), libthunarx-3-0 (>= 4.21.9), thunar
 Recommends: xarchiver | ark | file-roller | engrampa
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/t/thunar-archive-plugin/thunar-archive-plugin_0.6.0-0.1_amd64.deb
-Size: 43188
-SHA256: 5d6c114bb8c8536616a2352b2295be5d5559ef02bdf09909437e71156025a0e0
-SHA1: cf25169324d3693530b1a22f8a286cfd2d933f3f
-MD5sum: 8db15fe38e181c53630f5462d24b2f00
+Filename: pool/main/t/thunar-archive-plugin/thunar-archive-plugin_0.7.0-0.1_amd64.deb
+Size: 44840
+SHA256: cefc42ee252bc5f95c71e0d1da8f047a5319bdaca4a283cb83449c425437c36c
+SHA1: c12c29beccab9e4fe3f8ec3c251e24c38429769e
+MD5sum: 0f493bdc73018962eaec7e53a8aafe76
 Description: Archive plugin for the Thunar file manager
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
@@ -1064,54 +1064,54 @@ Description: File manager for Xfce (common files)
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: thunar-media-tags-plugin
-Version: 0.6.0-0.1
+Version: 0.7.0-0.1
 Architecture: amd64
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 341
+Installed-Size: 365
 Depends: libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.14), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.16.2), libtag-c2 (>= 2.0), libthunarx-3-0 (>= 4.21.9), thunar
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/t/thunar-media-tags-plugin/thunar-media-tags-plugin_0.6.0-0.1_amd64.deb
-Size: 65524
-SHA256: 8e4671f461a32397ce9e508e8e6af8d28e614d8e3606189adc13d7674940c532
-SHA1: 74c527eafe079075767fdec8842d2ef31bfcfd1d
-MD5sum: 3f3ce0f2e769333b3014e3d756632326
+Filename: pool/main/t/thunar-media-tags-plugin/thunar-media-tags-plugin_0.7.0-0.1_amd64.deb
+Size: 68620
+SHA256: 75304aea7a6890c9d5e519eae5fe5aabd04d62a6d28cc3f2d11c30fc53a26814
+SHA1: e7a9d9e650d36d3eb12ea4457a73fbc07ffa5cd2
+MD5sum: 4894bb385d9ffe315d853badf9d656ed
 Description: Media tags plugin for the Thunar file manager
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: thunar-shares-plugin
-Version: 0.5.0-0.1
+Version: 0.6.0-0.1
 Architecture: amd64
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 269
+Installed-Size: 303
 Depends: libc6 (>= 2.33), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.16.2), libthunarx-3-0 (>= 4.21.9), libxfconf-0-3 (>= 4.21.3), thunar
 Recommends: samba-common-bin
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/t/thunar-shares-plugin/thunar-shares-plugin_0.5.0-0.1_amd64.deb
-Size: 59568
-SHA256: 77a6f62f8674b1f364d93a32a08e785e831c6e65cefb5070ac12d1b52af90026
-SHA1: bd55f762cc540940f5093a789b2486b6be7c79dc
-MD5sum: 19d506a4672032ed5c9f8c3d2e674dc1
+Filename: pool/main/t/thunar-shares-plugin/thunar-shares-plugin_0.6.0-0.1_amd64.deb
+Size: 64960
+SHA256: d523441fb5a51d86221ef72a8d74ce39ee4083619ecf750befeb68e77aba436d
+SHA1: bed46b5355e3b114b28f6829316ae2f249509fd6
+MD5sum: a24e95d9d62e8ab04a9f9f55aaaada13
 Description: Folder sharing plugin for the Thunar file manager
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: thunar-vcs-plugin
-Version: 0.4.0-0.1
+Version: 0.5.0-0.1
 Architecture: amd64
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 1203
-Depends: libapr1t64 (>= 1.2.7), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.16.2), libpango-1.0-0 (>= 1.14.0), libsvn1 (>= 1.12), libthunarx-3-0 (>= 4.21.9), libxfce4ui-2-0 (>= 4.21.11), libxfce4util7 (>= 4.21.2), thunar
+Installed-Size: 1342
+Depends: libapr1t64 (>= 1.2.7), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.16.2), libpango-1.0-0 (>= 1.14.0), libsvn1 (>= 1.12), libthunarx-3-0 (>= 4.21.9), libxfce4ui-2-0 (>= 4.21.12), libxfce4util7 (>= 4.21.2), thunar
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/t/thunar-vcs-plugin/thunar-vcs-plugin_0.4.0-0.1_amd64.deb
-Size: 222144
-SHA256: 4d118b2c2494427736338ec4c5a02b8f1401fc0c1400e8212da618b69b6f16a1
-SHA1: 7f63fe74049d15ae73e5e5573b43a89c2dd1ac06
-MD5sum: 2e72d09e315f8bd25b2c18839ea56801
+Filename: pool/main/t/thunar-vcs-plugin/thunar-vcs-plugin_0.5.0-0.1_amd64.deb
+Size: 238404
+SHA256: f744f058f8b720000478fd391ed9c1764c5fcdf0f4436226ecf77f0bcd36aad6
+SHA1: 239ea12757f6590925cbf52ab89a0746b2b9b246
+MD5sum: 33c8c3c7e4d49de0d358afb9f29e6a3a
 Description: Git and SVN plugin for the Thunar file manager
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
@@ -1187,10 +1187,10 @@ Description: Additional plugins for the tumbler thumbnailing service
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: xdg-desktop-portal-wlr
-Version: 0.8.5-1.0.1
+Version: 0.9.0-1.0.1
 Architecture: amd64
 Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
-Installed-Size: 163
+Installed-Size: 167
 Depends: libc6 (>= 2.34), libdrm2 (>= 2.4.113), libgbm1 (>= 21.3.0~rc1), libinih1 (>= 40), libpipewire-0.3-0t64 (>= 0.3.34), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), xdg-desktop-portal, pipewire
 Recommends: slurp | wofi | bemenu
 Provides: xdg-desktop-portal-backend
@@ -1198,11 +1198,11 @@ Multi-Arch: foreign
 Homepage: https://github.com/emersion/xdg-desktop-portal-wlr
 Priority: optional
 Section: x11
-Filename: pool/main/x/xdg-desktop-portal-wlr/xdg-desktop-portal-wlr_0.8.5-1.0.1_amd64.deb
-Size: 55452
-SHA256: e32efa831fc08141ab2fc00a020290a4f25d9a4238afa48578be49f00e0da1f3
-SHA1: 1eb8e96d0488da0d631c87cdc90078da12bcb633
-MD5sum: 3e385ffe61d8ba658fa9fe4e8f062900
+Filename: pool/main/x/xdg-desktop-portal-wlr/xdg-desktop-portal-wlr_0.9.0-1.0.1_amd64.deb
+Size: 55380
+SHA256: b1e86681fe372584d4c05e70b014c4ee6c0d2a2568f32457f07242947eb64686
+SHA1: 47ecb9ec972d59ca7aa542fb2dbbbc715592d3d7
+MD5sum: 950b0b886c13a3d078e4bed85fe90379
 Description: xdg-desktop-portal backend for wlroots
  Support for the screenshot, screencast, and possibly remote-desktop
  xdg-desktop-portal interfaces for wlroots based compositors.
@@ -1719,75 +1719,75 @@ Description: Quick access to folders plugin for the Xfce panel
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: xfce4-power-manager
-Version: 4.21.2-0.1
+Version: 4.21.2+git20261230.7f047df-0.1
 Architecture: amd64
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 517
-Depends: xfce4-power-manager-data (= 4.21.2-0.1), libc6 (>= 2.34), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libnotify4 (>= 0.7.0), libupower-glib3 (>= 0.99.8), libwayland-client0 (>= 1.20.0), libxfce4session-client-1-0 (>= 4.21.3), libxfce4ui-2-0 (>= 4.21.11), libxfce4util7 (>= 4.21.2), libxfce4windowing-0-0 (>= 4.21.0), libxfconf-0-3 (>= 4.21.3), libxrandr2 (>= 2:1.2.99.2), libx11-6, libxext6, upower
+Installed-Size: 526
+Depends: xfce4-power-manager-data (= 4.21.2+git20261230.7f047df-0.1), libc6 (>= 2.34), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libnotify4 (>= 0.7.0), libupower-glib3 (>= 0.99.8), libwayland-client0 (>= 1.20.0), libxfce4panel-2.0-4 (>= 4.21.4), libxfce4session-client-1-0 (>= 4.21.3), libxfce4ui-2-0 (>= 4.21.12), libxfce4util7 (>= 4.21.2), libxfce4windowing-0-0 (>= 4.21.0), libxfconf-0-3 (>= 4.21.3), libxrandr2 (>= 2:1.2.99.2), libx11-6, libxext6, upower
 Recommends: default-logind | logind, xfce4-power-manager-plugins
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/x/xfce4-power-manager/xfce4-power-manager_4.21.2-0.1_amd64.deb
-Size: 127684
-SHA256: 2f977f8e27f0c127d1f3c9d1896437d38ae0a1625eae7f1c4efeb50a27e51a3c
-SHA1: b6ba211670c2fc201dcf75fe9b3c8321d8d2cd5f
-MD5sum: de51bf1c50ad3bb2d343c2564d32554b
+Filename: pool/main/x/xfce4-power-manager/xfce4-power-manager_4.21.2+git20261230.7f047df-0.1_amd64.deb
+Size: 129808
+SHA256: 8a851c0230708377d39de3864ccb3ded6c30e00e5795818cae19a2d6a0ac4e3e
+SHA1: b7e18aa85f108d230c706f63da2e348ca31d61f4
+MD5sum: b565862b2117a3e182c65c023dec12b5
 Description: Power manager for Xfce
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: xfce4-power-manager-data
 Source: xfce4-power-manager
-Version: 4.21.2-0.1
+Version: 4.21.2+git20261230.7f047df-0.1
 Architecture: all
 Multi-Arch: foreign
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 3304
+Installed-Size: 3330
 Recommends: librsvg2-common
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/x/xfce4-power-manager/xfce4-power-manager-data_4.21.2-0.1_all.deb
-Size: 469676
-SHA256: 96300be98e833ffb760228bf1e99c6f46cbe55ce5054e2c2fcbe48e1da8eb6b7
-SHA1: d21d419b1567b7a0cb71e98661de085b1d6fdb65
-MD5sum: 448093c4d190ba03eb487176c53186f7
+Filename: pool/main/x/xfce4-power-manager/xfce4-power-manager-data_4.21.2+git20261230.7f047df-0.1_all.deb
+Size: 473076
+SHA256: 949aee9313063b9928f10b8294e5a23ab33a3e734a5baeb8dc3f7da4e3a53023
+SHA1: c93b50b7a248f21f06fe7e1bae2847b1f74f8d35
+MD5sum: 803998f89847275cc6fa9ffeb31c4053
 Description: Power manager for Xfce (common files)
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: xfce4-power-manager-plugins
 Source: xfce4-power-manager
-Version: 4.21.2-0.1
+Version: 4.21.2+git20261230.7f047df-0.1
 Architecture: amd64
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 144
-Depends: xfce4-power-manager (= 4.21.2-0.1), libc6 (>= 2.29), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libupower-glib3 (>= 0.99.8), libwayland-client0 (>= 1.20.0), libxfce4panel-2.0-4 (>= 4.21.4), libxfce4ui-2-0 (>= 4.21.11), libxfce4util7 (>= 4.21.2), libxfconf-0-3 (>= 4.21.3), libxrandr2 (>= 2:1.2.99.2), libx11-6
+Installed-Size: 149
+Depends: xfce4-power-manager (= 4.21.2+git20261230.7f047df-0.1), libc6 (>= 2.29), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libupower-glib3 (>= 0.99.8), libwayland-client0 (>= 1.20.0), libxfce4panel-2.0-4 (>= 4.21.4), libxfce4ui-2-0 (>= 4.21.12), libxfce4util7 (>= 4.21.2), libxfconf-0-3 (>= 4.21.3), libxrandr2 (>= 2:1.2.99.2), libx11-6
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/x/xfce4-power-manager/xfce4-power-manager-plugins_4.21.2-0.1_amd64.deb
-Size: 48320
-SHA256: bff2339d8d795ef3764d2115cceeaecb22938c7cdbe98b05ebfc2015903d9f65
-SHA1: e9cf81b86d55bdda906b726a1c7d737cd38ee599
-MD5sum: cc5fe11dcc1c9dbdd3a2994568b76013
+Filename: pool/main/x/xfce4-power-manager/xfce4-power-manager-plugins_4.21.2+git20261230.7f047df-0.1_amd64.deb
+Size: 48744
+SHA256: aca21caf319080c6fc17d466dd7ad8e24dac8098f052a2cec0fe4f891686b8dc
+SHA1: efe58f0a6cba47369bdb736cd45468f96fe8dc16
+MD5sum: 19021766ab9687f65cc7b0946b5ce03d
 Description: Power manager plugin for the Xfce panel
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: xfce4-pulseaudio-plugin
-Version: 0.5.1-0.1
+Version: 0.5.1+git20261229.be5c81f-0.1
 Architecture: amd64
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 506
-Depends: libc6 (>= 2.2.5), libcairo2 (>= 1.2.4), libcanberra0 (>= 0.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.44.0), libgtk-3-0t64 (>= 3.19.12), libkeybinder-3.0-0 (>= 0.3.0), libnotify4 (>= 0.7.0), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libxfce4panel-2.0-4 (>= 4.21.4), libxfce4ui-2-0 (>= 4.21.11), libxfce4util7 (>= 4.21.2), libxfce4windowing-0-0 (>= 4.21.0), libxfconf-0-3 (>= 4.21.3)
+Installed-Size: 554
+Depends: libc6 (>= 2.2.5), libcairo2 (>= 1.2.4), libcanberra0 (>= 0.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.19.12), libkeybinder-3.0-0 (>= 0.3.0), libnotify4 (>= 0.7.0), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libxfce4panel-2.0-4 (>= 4.21.4), libxfce4ui-2-0 (>= 4.21.12), libxfce4util7 (>= 4.21.2), libxfce4windowing-0-0 (>= 4.21.0), libxfconf-0-3 (>= 4.21.3)
 Recommends: pavucontrol, pipewire-pulse | pulseaudio
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/x/xfce4-pulseaudio-plugin/xfce4-pulseaudio-plugin_0.5.1-0.1_amd64.deb
-Size: 111732
-SHA256: f50f760b147415b5b92d4b31118f8cc702c014228250c6746ef3afcf2f2bacc2
-SHA1: 25ffab535c91a0ce849d37140a82040d1b31319b
-MD5sum: def9f7496a9b1d604af4672143867b3f
+Filename: pool/main/x/xfce4-pulseaudio-plugin/xfce4-pulseaudio-plugin_0.5.1+git20261229.be5c81f-0.1_amd64.deb
+Size: 121348
+SHA256: 6a1596e25eee9942be80470b3c0902608fff99ab5b1a327c52c02f30ec649b4c
+SHA1: 77aee7ebcdbb7614a2fbe4cdcb39346e7ada1714
+MD5sum: 568ef59dfd876fbb4d2c00584bafb2a3
 Description: Volume control plugin for the Xfce panel
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
@@ -2252,20 +2252,20 @@ Description: Graphical MPD client for Xfce
  Part of Xfce 4.22pre1, built from the official Xfce source.
 
 Package: xfwl4
-Version: 4.21.4-1.0.2
+Version: 4.21.4+git20261229.f61c3bc-1.0.2
 Architecture: amd64
 Maintainer: Soplos Linux <info@soplos.org>
-Installed-Size: 18272
-Depends: libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdisplay-info3 (>= 0.3.0), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.72.0), libgtk-3-0t64 (>= 3.21.5), libinput10 (>= 1.28.0), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libwayland-client0 (>= 1.11.0), libxfce4ui-2-0 (>= 4.21.11), libxfconf-0-3 (>= 4.21.3), libxkbcommon0 (>= 0.5.0), libegl1, xwayland, xdg-desktop-portal-wlr, python3:any, python3-gi, gir1.2-gtk-3.0
+Installed-Size: 18588
+Depends: libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdisplay-info3 (>= 0.3.0), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.72.0), libgtk-3-0t64 (>= 3.21.5), libinput10 (>= 1.28.0), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libwayland-client0 (>= 1.11.0), libxfce4ui-2-0 (>= 4.21.12), libxfconf-0-3 (>= 4.21.3), libxkbcommon0 (>= 0.5.0), libegl1, xwayland, xdg-desktop-portal-wlr, python3:any, python3-gi, gir1.2-gtk-3.0
 Recommends: libgl1-mesa-dri, xfce4-screensaver
 Homepage: https://www.xfce.org/
 Priority: optional
 Section: xfce
-Filename: pool/main/x/xfwl4/xfwl4_4.21.4-1.0.2_amd64.deb
-Size: 4721728
-SHA256: e10cc2bd43ff724fb0493d0b2091abea83b6357e85ddaaec5ba3e0121cf2a7da
-SHA1: 9223c238d73f7ecf3d9a185920c71c1c2557b68a
-MD5sum: 94dffd62081879d87d92fed755457e42
+Filename: pool/main/x/xfwl4/xfwl4_4.21.4+git20261229.f61c3bc-1.0.2_amd64.deb
+Size: 4787176
+SHA256: 22ad33d699f612d4ece465ea45cd9205e5c243f1cd08dc9453ff3fee33329227
+SHA1: 1fbb3461ad8ed679db479968f541f44d28f7a5e5
+MD5sum: ba432f482eed851b3d2ada238d644cf2
 Description: Wayland compositor for Xfce
  Part of Xfce 4.22pre1, built from the official Xfce source.
 

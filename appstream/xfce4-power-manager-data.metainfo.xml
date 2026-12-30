@@ -30,9 +30,9 @@
   <name xml:lang="lv">Xfce barošanas pārvaldnieks</name>
   <name xml:lang="lt">Xfce maitinimo tvarkytuvė</name>
   <name xml:lang="lo">ຕົວຈັດການພະລັງງານ Xfce</name>
-  <name xml:lang="la">Adminīstrātor energiae Xfce</name>
+  <name xml:lang="la">Administrātor energiae Xfce</name>
   <name xml:lang="ko">Xfce 전원 관리자</name>
-  <name xml:lang="kk-Cyrl">Xfce эл. қорегін басқарушысы</name>
+  <name xml:lang="kk-Cyrl">Xfce қуат басқарушысы</name>
   <name xml:lang="ka">Xfce-ის ენერგიის მმართველი</name>
   <name xml:lang="ja">Xfce 電源管理</name>
   <name xml:lang="it">Gestore dell'energia di Xfce</name>
@@ -44,6 +44,7 @@
   <name xml:lang="eu">Xfce energia-kudeatzailea</name>
   <name xml:lang="et">Xfce vooluhaldur</name>
   <name xml:lang="es">Gestor de energía de Xfce</name>
+  <name xml:lang="eo">Energiadministrilo de Xfce</name>
   <name xml:lang="en-GB">Xfce power manager</name>
   <name xml:lang="en-CA">Xfce power manager</name>
   <name xml:lang="el">Διαχειριστής ρεύματος Xfce</name>
@@ -78,9 +79,9 @@
   <summary xml:lang="lv">Pārvaldīt un samazināt datora un ierīču enerģijas patēriņu</summary>
   <summary xml:lang="lt">Valdyti ir mažinti kompiuterio ir įrenginių energijos vartojimą</summary>
   <summary xml:lang="lo">ຈັດການ ແລະ ຫຼຸດຜ່ອນການໃຊ້ພະລັງງານຂອງຄອມພິວເຕີ ແລະ ອຸປະກອນຕ່າງໆ</summary>
-  <summary xml:lang="la">Adminīstrā et minue cōnsūmptiōnem energiae computātrī et apparātuum</summary>
+  <summary xml:lang="la">Administrā et minue cōnsūmptiōnem energiae computātrī et apparātuum</summary>
   <summary xml:lang="ko">컴퓨터와 장치의 전력 소비 관리 및 절감</summary>
-  <summary xml:lang="kk-Cyrl">Компьютер және құрылғылардың эл. қорегін тұтынуын басқару және азайту</summary>
+  <summary xml:lang="kk-Cyrl">Компьютер мен құрылғылардың қуат тұтынуын басқару және азайту</summary>
   <summary xml:lang="ka">მართეთ და შეამცირეთ ენერგიის ხარჯვა თქვენი კომპიუტერისთვის და მოწყობილობებისთვის</summary>
   <summary xml:lang="ja">コンピューターとデバイスの消費電力を管理および削減する</summary>
   <summary xml:lang="it">Gestisce e riduce il consumo della memoria del computer e dei dispositivi</summary>
@@ -91,6 +92,7 @@
   <summary xml:lang="eu">Kudeatu eta murriztu ordenagailuaren eta gailuen energia-kontsumoa</summary>
   <summary xml:lang="et">Halda ja vähenda arvutite ning seadmete elektritarbimist</summary>
   <summary xml:lang="es">Administra y reduce el consumo de energía del ordenador y dispositivos.</summary>
+  <summary xml:lang="eo">Administri kaj redukti la energikonsumon de komputilo kaj aparatoj</summary>
   <summary xml:lang="en-GB">Manage and reduce power consumption of computer and devices</summary>
   <summary xml:lang="en-CA">Manage and reduce power consumption of computer and devices</summary>
   <summary xml:lang="el">Διαχείρηση και μείωση της κατανάλωσης ενέργειας υπολογιστή και συσκευών</summary>
@@ -132,10 +134,10 @@
     <p xml:lang="lv">Xfce barošanas pārvaldnieks pārvalda datora barošanas avotus un ierīces, kuras var vadīt, lai samazinātu to enerģijas patēriņu (piemēram, LCD spilgtuma līmenis, monitora iesnaudināšana, CPU frekvences mērogošana).</p>
     <p xml:lang="lt">Xfce maitinimo tvarkytuvė kompiuteryje valdo maitinimo šaltinius bei įrenginius, kurie gali būti valdomi, siekiant sumažinti jų energijos vartojimą (tokius kaip LCD ryškumo lygį, monitoriaus užmigdymą, procesoriaus dažnio keitimą).</p>
     <p xml:lang="lo">ຕົວຈັດການພະລັງງານ Xfce ຈັດການແຫຼ່ງພະລັງງານໃນຄອມພິວເຕີ ແລະ ອຸປະກອນທີ່ສາມາດຄວບຄຸມເພື່ອຫຼຸດການໃຊ້ພະລັງງານໄດ້ (ເຊັ່ນ ລະດັບຄວາມສະຫວ່າງ LCD, ການພັກຈໍພາບ, ການປັບຄວາມຖີ່ CPU).</p>
-    <p xml:lang="la">Adminīstrātor energiae Xfce fontēs energiae computātrī regit. Regit etiam apparātūs quōrum cōnsūmptiō energiae minuī potest (exemplī grātiā: clāritās LCD, somnus monitōriī et moderātiō frequentiae CPU).</p>
+    <p xml:lang="la">Administrātor energiae Xfce fontēs energiae computātrī regit. Regit etiam apparātūs quōrum cōnsūmptiō energiae minuī potest (exemplī grātiā: clāritās LCD, somnus monitōriī et moderātiō frequentiae CPU).</p>
     <p xml:lang="ko">Xfce 전원 관리자는 컴퓨터와 장치의 전원 공급원을 관리하고, LCD 밝기 수준, 모니터 절전, CPU 주파수 조정처럼 전력 소비를 줄일 수 있는 항목을 제어합니다.</p>
     <p xml:lang="kn">Xfce ಪವರ್ ಮ್ಯಾನೇಜರ್ ಕಂಪ್ಯೂಟರ್ನಲ್ಲಿ ವಿದ್ಯುತ್ ಮೂಲಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ಅವುಗಳ ವಿದ್ಯುತ್ ಬಳಕೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ನಿಯಂತ್ರಿಸಬಹುದಾದ ಸಾಧನಗಳನ್ನು (ಉದಾಹರಣೆಗೆ ಎಲ್ಸಿಡಿ ಪ್ರಕಾಶಮಾನ ಮಟ್ಟ, ಮಾನಿಟರ್ ನಿದ್ರೆ, ಸಿಪಿಯು ಆವರ್ತನ ಸ್ಕೇಲಿಂಗ್).</p>
-    <p xml:lang="kk-Cyrl">Xfce эл. қорегін басқарушысы компьютердің эл. қорек көздерін және қоректі тұтынуды баптауға болатын құрылғыларды (LCD экран жарықтылығы, мониторды ұйықтату, процессор жиілігін өзгерту сияқты) басқарады.</p>
+    <p xml:lang="kk-Cyrl">Xfce қуат басқарушысы компьютердің қуат көздері мен құрылғыларын басқарады. Қуат тұтынуды азайту үшін ол LCD экранының жарықтығын реттей алады, мониторды ұйқы режиміне ауыстырады және процессор жиілігін өзгертеді.</p>
     <p xml:lang="ka">Xfce-ის ენერგიის მმართველი მართავს ენერგიის წყაროებს კომპიუტერისთვის და მოწყობილობებისთვის, რომლებიც შეგიძლიათ მართოთ ისე, რომ მათი ენერგიის ხარჯი შეამციროთ (მაგ: LCD ეკრანის სიკაშკაშე, ძილი, CPU-ის სიხშირის მართვა და ა.შ.).</p>
     <p xml:lang="ja">Xfce 電源管理はコンピューターおよび消費電力を制御可能なデバイス (LCD の輝度レベル、モニターのスリープ、CPU の動作周波数など) の電源を管理します。</p>
     <p xml:lang="it">Il gestore dell'energia di Xfce serve a controllare le fonti di energia del computer e dei dispositivi che possono essere regolate per ridurre il loro consumo (come la luminosità dello schermo, lo spegnimento del monitor o la frequenza della CPU).</p>
@@ -152,6 +154,7 @@
     <p xml:lang="eu">Xfce energia-kudeatzaileak ordenagailuko energia-iturriak kudeatzen ditu, baita energia-kontsumoa murrizteko kontrola daitezkeen gailuak ere (adibidez, LCDaren distira-maila, monitorea lotan jartzea, PUZaren maiztasun-eskalatzea).</p>
     <p xml:lang="et">Xfce vooluhaldur haldab arvuti toiteallikaid ning erinevate seadmete voolutarvet (näiteks LCD ekraani eredus, monitori väljalülitamine ning protsessori taktsageduse automaatne muutmine).</p>
     <p xml:lang="es">El gestor de energía de Xfce gestiona las fuentes de energía del equipo y los dispositivos que se pueden controlar para reducir su consumo de energía (como el nivel de brillo de la pantalla, el ahorro de energía del monitor o el escalado de la la frecuencia del procesador).</p>
+    <p xml:lang="eo">La energiadministrilo de Xfce administras la kurentfontojn de la komputilo kaj la aparatojn, kiujn eblas regi por redukti ilian energikonsumon (ekzemple brileco de LCD-ekrano, dormeto de ekrano, frekvenca skalado de ĉefprocesoro).</p>
     <p xml:lang="en-GB">Xfce power manager manages the power sources on the computer and the devices that can be controlled to reduce their power consumption (such as LCD brightness level, monitor sleep, CPU frequency scaling).</p>
     <p xml:lang="en-CA">Xfce power manager manages the power sources on the computer and the devices that can be controlled to reduce their power consumption (such as LCD brightness level, monitor sleep, CPU frequency scaling).</p>
     <p xml:lang="en-AU">Xfce power manager manages the power sources on the computer and the devices that can be controlled to reduce their power consumption (such as LCD brightness level, monitor sleep, CPU frequency scaling).</p>
@@ -196,10 +199,10 @@
     <p xml:lang="lv">Turklāt Xfce barošanas pārvaldnieks nodrošina freedesktop prasībām atbilstošu DBus saskarņu kopu, lai informētu citas lietotnes par pašreizējo enerģijas līmeni un tās varētu pielāgot savu patēriņu, kā arī nodrošina saskarni, ar ko lietotnes caur barošanas pārvaldnieku var neļaut veikt automātiskas miega darbības; piemēram, operētājsistēmas pakotņu pārvaldniekam šī saskarne būtu jāizmanto, kamēr tas veic atjaunināšanu.</p>
     <p xml:lang="lt">Be to, Xfce maitinimo tvarkytuvė parūpina su freedesktop suderinamą DBus sąsajų rinkinį, skirtą informuoti kitas programas apie esamą energijos lygį, suteikiantį programoms galimybę reguliuoti savo energijos vartojimą ir draudimo sąsają, leidžiančią programoms, per maitinimo tvarkytuvę neleisti užmigdymo veiksmų; pavyzdžiui, sistemos paketų tvarkytuvė, atlikdama atnaujinimo operacijas, turėtų pasinaudoti šia sąsaja.</p>
     <p xml:lang="lo">ນອກຈາກນັ້ນ, ຕົວຈັດການພະລັງງານ Xfce ຍັງໃຫ້ບໍລິການ DBus interface ຕາມມາດຕະຖານ freedesktop ເພື່ອແຈ້ງແອັບອື່ນໆກ່ຽວກັບລະດັບພະລັງງານປັດຈຸບັນ ເພື່ອໃຫ້ພວກເຂົາປັບການໃຊ້ພະລັງງານໄດ້, ແລະ ຍັງມີ interface ສຳລັບຢັບຢັ້ງ (inhibit) ເພື່ອໃຫ້ແອັບປ້ອງກັນການພັກເຄື່ອງອັດຕະໂນມັດໄດ້; ຕົວຢ່າງເຊັ່ນ ຕົວຈັດການແພັກເກດຂອງລະບົບຄວນໃຊ້ interface ນີ້ໃນຂະນະທີ່ກຳລັງອັບເດດລະບົບ.</p>
-    <p xml:lang="la">Praetereā, adminīstrātor energiae Xfce praebet interfaciēs D-Bus secundum normās freedesktop. Hae interfaciēs aliās applicātiōnēs dē gradū praesente energiae certiōrēs faciunt, ut cōnsūmptiōnem energiae suam mūtāre possint. Praebet etiam interfaciem quā applicātiōnēs prohibēre possunt nē systēma automāticē somnum ineat. Exemplī grātiā, adminīstrātor sarcinārum systēmatis hāc interfaciē ūtī dēbet dum sarcinās renovat.</p>
+    <p xml:lang="la">Praetereā, administrātor energiae Xfce praebet interfaciēs D-Bus secundum normās freedesktop. Hae interfaciēs aliās applicātiōnēs dē gradū praesente energiae certiōrēs faciunt, ut cōnsūmptiōnem energiae suam mūtāre possint. Praebet etiam interfaciem quā applicātiōnēs prohibēre possunt nē systēma automāticē somnum ineat. Exemplī grātiā, administrātor sarcinārum systēmatis hāc interfaciē ūtī dēbet dum sarcinās renovat.</p>
     <p xml:lang="ko">또한 Xfce 전원 관리자는 다른 애플리케이션이 전력 소비를 조절할 수 있도록 현재 전원 수준을 알려주는 freedesktop 호환 DBus 인터페이스를 제공하며, 애플리케이션이 전원 관리자의 자동 절전 동작을 막을 수 있는 억제 인터페이스도 제공합니다. 예를 들어 운영체제의 패키지 관리자는 업데이트 작업을 수행하는 동안 이 인터페이스를 사용해야 합니다.</p>
     <p xml:lang="kn">ಇದರ ಜೊತೆಗೆ, Xfce ಪವರ್ ಮ್ಯಾನೇಜರ್ ಪ್ರಸ್ತುತ ವಿದ್ಯುತ್ ಶಕ್ತಿಯ ಮಟ್ಟದಲ್ಲಿ ಇತರ ಅನ್ವಯಿಕೆಗಳನ್ನು ತಿಳಿಸಲು ಡೆಸ್ಕ್ಟಾಪ್-ಕಂಪ್ಲೈಂಟ್ DBus ಇಂಟರ್ಫೇಸ್ಗಳ ಒಂದು ಸೆಟ್ ಅನ್ನು ಒದಗಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಅವುಗಳು ತಮ್ಮ ವಿದ್ಯುತ್ ಬಳಕೆಯನ್ನು ಸರಿಹೊಂದಿಸಬಹುದು ಮತ್ತು ವಿದ್ಯುತ್ ಮ್ಯಾನೇಜರ್ ಮೂಲಕ ಸ್ವಯಂಚಾಲಿತ ನಿದ್ರೆ ಕಾರ್ಯಗಳನ್ನು ತಡೆಯಲು ಅಪ್ಲಿಕೇಶನ್ಗಳನ್ನು ಅನುಮತಿಸುವ ಪ್ರತಿಬಂಧಕ ಇಂಟರ್ಫೇಸ್ ಅನ್ನು ಒದಗಿಸುತ್ತದೆ ; ಉದಾಹರಣೆಯಾಗಿ, ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ನ ಪ್ಯಾಕೇಜ್ ಮ್ಯಾನೇಜರ್ ಈ ಇಂಟರ್ಫೇಸ್ ಅನ್ನು ನವೀಕರಣ ಕಾರ್ಯಾಚರಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತಿರುವಾಗ ಬಳಸಬೇಕು.</p>
-    <p xml:lang="kk-Cyrl">Сонымен қатар, Xfce эл. қорегін басқарушысы басқа қолданбаларға ағымдағы эл. қорек деңгейі туралы ақпаратты ұсынуға арналған freedesktop-үйлесімді DBus интерфейстерін қамтамасыз етеді. Оның көмегімен қолданбалар өздерінің қоректі тұтыну деңгейлерін баптап, ұйықтатуға жол бермеу мүмкіндігін пайдалана алады. Мысалы, жүйені жаңартатын дестелер басқарушысы өз жұмысын сәтті аяқтау үшін оны қолдана алады.</p>
+    <p xml:lang="kk-Cyrl">Xfce қуат басқарушысы freedesktop стандартына сай DBus интерфейстері арқылы басқа қолданбаларға ағымдағы заряд деңгейін хабарлайды. Осы ақпаратқа сүйеніп, қолданбалар қуат тұтынуын реттей алады. Сондай-ақ арнайы интерфейс арқылы қолданбалар жүйенің ұйқы режиміне автоматты түрде өтуін уақытша тоқтата алады. Мысалы, операциялық жүйенің дестелер басқарушысы жаңарту кезінде осы интерфейсті қолдануы керек.</p>
     <p xml:lang="ka">დამატებით, Xfce-ის ენერგიის მმართველი მოგაწოდებთ freedesktop-თან თავსებად DBus-ის ინტერფეისს, რომ უთხრათ აპლიკაციებს მიმდინარე ენერგიის დონის შესახებ, რომ მათ თავიანთი ენერგიის ხარჯვა მართონ და ასევე აქვს ინტერფეისი, რომელიც აპლიკაციებს საშუალებას აძლევს გამორთონ ავტომატური ძილი ან გამორთვა. მაგალითად, ეს ინტერფეისი უნდა გამოიყენოს პაკეტების მმართველმა, როცა ის სისტემის განახლებითაა დაკავებული.</p>
     <p xml:lang="ja">さらに、Xfce 電源管理はほかのアプリケーションに現在の電源レベルなどを提供するための freedesktop.org 準拠の DBus インターフェイスも用意しています。これを利用してアプリケーションから消費電力の調整が行えます。ほかに、電源制御が自動で行うスリープの一時的な抑止もできます。例えば、オペレーティングシステムのパッケージ管理がアップデート処理を行っている間などにこの機能を使用するといいでしょう。</p>
     <p xml:lang="it">Inoltre, il gestore dell'energia di Xfce fornisce una serie di interfacce DBus compatibili con freedesktop, utili a passare alle altre applicazioni informazioni sul livello energetico del sistema così da permettere loro di regolarsi in base ad esso. Fornisce anche un'interfaccia che consente alle applicazioni di impedire l'addormentamento automatico del sistema attraverso il gestore dell'energia; ad esempio, il gestore dei pacchetti del sistema dovrebbe utilizzare questa interfaccia durante gli aggiornamenti.</p>
@@ -214,7 +217,8 @@
     <p xml:lang="fi">Lisäksi Xfce:n virranhallinta tarjoaa joitakin freedesktop-yhteensopivia DBus-rajapintoja ilmoittaakseen muille sovelluksille virran tasosta jotta ne voivat säätää omaa virrankulustaan ja jotta automaattinen keskeytys- ja lepotilaan siirtyminen voidaan välttää; esimerkiksi järjestelmän pakettienhallinnan tulisi käyttää tätä rajapintaa suorittaessaan päivitystoimintoja.</p>
     <p xml:lang="eu">Gainera, Xfce energia-kudeatzaileak freedesktop-ekin bateragarriak diren DBus interfaze batzuk eskaintzen ditu beste aplikazioei uneko energia-mailaren berri emateko, haien energia-kontsumoa doitu dezaten. Inhibizio-interfazea ere eskaintzen du, aplikazioek energia-kudeatzailearen bidez lo-ekintza automatikoak eragotz ditzaten; adibidez, sistema eragilearen pakete-kudeatzaileak interfaze hori erabili beharko luke eguneratze-eragiketak egiten ari den bitartean.</p>
     <p xml:lang="et">Lisaks pakub Xfce vooluhaldur teistele rakendustele freedesktop-spetsifikatsiooni järgset DBus liidest, mille abil nad  saavad oma voolutarvet kohendada või blokeerida arvuti jäämise unne. Näiteks operatsioonisüsteemi paketihaldur võib kasutada viimatinimetatud funktsionaalsust süsteemi uuendamise ajal.</p>
-    <p xml:lang="es">Además, el gestor de energía de Xfce proporciona un conjunto de interfaces D-Bus que cumplen las especificaciones de freedesktop.org para informar a otras aplicaciones de los niveles energía, de modo que puedan ajustar su consumo, y proporciona una interfaz de inhibición que permite a las aplicaciones impedir que se ejecuten acciones automáticas de ahorro de energía; ejemplo, el gestor de paquetes del sistema debería usar esta interfaz al ejecutar operaciones de actualización.</p>
+    <p xml:lang="es">Además, el gestor de energía de Xfce proporciona un conjunto de interfaces D-Bus que cumplen las especificaciones de freedesktop.org para informar a otras aplicaciones de los niveles energía, de modo que puedan ajustar su consumo, y proporciona una interfaz de inhibición que permite a las aplicaciones impedir que se ejecuten acciones automáticas de ahorro de energía. Un ejemplo de uso: el gestor de paquetes del sistema debería usar esta interfaz al ejecutar operaciones de actualización.</p>
+    <p xml:lang="eo">Krome la energiadministrilo de Xfce provizas aron da DBus-interfacoj konformaj al freedesktop, por informi aliajn aplikaĵojn pri la nuna energinivelo, tiel ke ili povu adapti sian energikonsumon, kaj ĝi provizas interfacon de malebligo, per kiu aplikaĵoj povas malhelpi aŭtomatajn dormetajn agojn fare de la energiadministrilo; ekzemple la pakaĵadministrilo de la operaciumo uzu tiun interfacon dum ĝisdatigoj.</p>
     <p xml:lang="en-GB">In addition, Xfce power manager provides a set of freedesktop-compliant DBus interfaces to inform other applications about current power level so that they can adjust their power consumption, and it provides the inhibit interface which allows applications to prevent automatic sleep actions via the power manager; as an example, the operating system’s package manager should make use of this interface while it is performing update operations.</p>
     <p xml:lang="en-CA">In addition, Xfce power manager provides a set of freedesktop-compliant DBus interfaces to inform other applications about current power level so that they can adjust their power consumption, and it provides the inhibit interface which allows applications to prevent automatic sleep actions via the power manager; as an example, the operating system’s package manager should make use of this interface while it is performing update operations.</p>
     <p xml:lang="en-AU">In addition, Xfce power manager provides a set of freedesktop-compliant DBus interfaces to inform other applications about current power level so that they can adjust their power consumption, and it provides the inhibit interface which allows applications to prevent automatic sleep actions via the power manager; as an example, the operating system’s package manager should make use of this interface while it is performing update operations.</p>
@@ -256,10 +260,10 @@
     <p xml:lang="lv">Xfce barošanas pārvaldnieks nodrošina arī Xfce un LXDE paneļu spraudni, ar ko vadīt LCD spilgtuma līmeni un uzraudzīt bateriju un ierīču uzlādes līmeni.</p>
     <p xml:lang="lt">Xfce maitinimo tvarkytuvė taip pat parūpina įskiepį, kuris skirtas Xfce ir LXDE skydeliams, ir kuris valdo LCD ryškumo lygius bei stebi akumuliatoriaus ir įrenginio įkrovos lygius.</p>
     <p xml:lang="lo">ຕົວຈັດການພະລັງງານ Xfce ຍັງມີປລັກອິນສຳລັບແຖບພາເນລຂອງ Xfce ແລະ LXDE ເພື່ອຄວບຄຸມລະດັບຄວາມສະຫວ່າງ LCD ແລະ ກວດສອບລະດັບການສາກຂອງແບັດເຕີຣີ ແລະ ອຸປະກອນ.</p>
-    <p xml:lang="la">Adminīstrātor energiae Xfce etiam insertum prō tabulīs Xfce et LXDE praebet, ut clāritātem LCD regās et gradūs oneris pīlārum et apparātuum spectēs.</p>
+    <p xml:lang="la">Administrātor energiae Xfce etiam insertum prō tabulīs Xfce et LXDE praebet, ut clāritātem LCD regās et gradūs replētiōnis pīlārum et apparātuum spectēs.</p>
     <p xml:lang="ko">Xfce 전원 관리자는 LCD 밝기 수준을 조절하고 배터리 및 장치 충전 수준을 모니터링할 수 있는 Xfce 및 LXDE 패널용 플러그인도 제공합니다.</p>
     <p xml:lang="kn">Xfce ಪವರ್ ಮ್ಯಾನೇಜರ್ LCD ಬ್ರೈಟ್ನೆಸ್ ಮಟ್ಟವನ್ನು ನಿಯಂತ್ರಿಸಲು ಮತ್ತು ಬ್ಯಾಟರಿ ಮತ್ತು ಸಾಧನ ಚಾರ್ಜ್ ಮಟ್ಟವನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಲು Xfce ಮತ್ತು LXDE ಪ್ಯಾನೆಲ್ಗಳಿಗೆ ಸಹ ಒಂದು ಪ್ಲಗ್ಇನ್ ಅನ್ನು ಒದಗಿಸುತ್ತದೆ.</p>
-    <p xml:lang="kk-Cyrl">Xfce эл. қорегін басқарушысы LCD экраны жарықтылығын басқару және батарея/құрылғылар заряд шамасын бақылау мүмкіндігін беретін Xfce және LXDE панельдері үшін плагинді ұсынады.</p>
+    <p xml:lang="kk-Cyrl">Xfce қуат басқарушысы Xfce және LXDE панельдеріне арналған плагин де ұсынады. Ол LCD экранының жарықтығын реттеуге және батарея мен құрылғылардың заряд деңгейін бақылауға мүмкіндік береді.</p>
     <p xml:lang="ka">Xfce-ის ენერგიის მმართველი ასევე მოგაწოდებთ დამატებას Xfce და LXDE პანელებისთვის, რომ მართოთ LCD-ის სიკაშკაშე და უყუროთ ელემენტისა და მოწყობილობების მუხტის დონეებს.</p>
     <p xml:lang="ja">また、Xfce パネル用と LXDE パネル用のプラグインも 2 種類提供しています。一つは LCD の輝度レベルを調整するもの、もう一つはバッテリやデバイスの充電レベルを監視するものです。</p>
     <p xml:lang="it">Il gestore dell'energia di Xfce fornisce anche un componente aggiuntivo per il pannello di Xfce e di LXDE che permette di controllare la luminosità dello schermo e monitorare i livelli di carica della batteria del dispositivo.</p>
@@ -275,6 +279,7 @@
     <p xml:lang="eu">Xfce energia-kudeatzaileak Xfce eta LXDE paneletarako plugin bat ere eskaintzen du, LCDaren distira-mailak kontrolatzeko eta bateriaren eta gailuen karga-mailak monitorizatzeko.</p>
     <p xml:lang="et">Xfce vooluhalduri pistikprogramm on kasutusel nii Xfce kui LXDE ribal ning sellega saab kontrollida nii LCD ekraani eredust kui aku laetuse taset.</p>
     <p xml:lang="es">El gestor de energía de Xfce también proporciona un complemento para los paneles de Xfce y LXDE que permite controlar los niveles de brillo de la pantalla y monitorear los niveles de carga de la batería y de los dispositivos.</p>
+    <p xml:lang="eo">La energiadministrilo de Xfce ankaŭ provizas kromprogramon por la paneloj de Xfce kaj LXDE por regi la brilecon de LCD-ekrano kaj observi la ŝargonivelojn de baterio kaj aparatoj.</p>
     <p xml:lang="en-GB">Xfce power manager also provides a plugin for the Xfce and LXDE panels to control LCD brightness levels and to monitor battery and device charge levels.</p>
     <p xml:lang="en-CA">Xfce power manager also provides a plugin for the Xfce and LXDE panels to control LCD brightness levels and to monitor battery and device charge levels.</p>
     <p xml:lang="en-AU">Xfce power manager also provides a plugin for the Xfce and LXDE panels to control LCD brightness levels and to monitor battery and device charge levels.</p>
@@ -316,9 +321,9 @@
       <caption xml:lang="lv">Xfce barošanas pārvaldnieka lietotāja saskarnes ekrānattēls</caption>
       <caption xml:lang="lt">Xfce maitinimo tvarkytuvės naudotojo sąsajos ekrano kopija</caption>
       <caption xml:lang="lo">ພາບໜ້າຈໍຂອງສ່ວນຕິດຕໍ່ຜູ້ໃຊ້ຕົວຈັດການພະລັງງານ Xfce</caption>
-      <caption xml:lang="la">Imāgō scrīniī adminīstrātōris energiae Xfce</caption>
+      <caption xml:lang="la">Imāgō scrīniī administrātōris energiae Xfce</caption>
       <caption xml:lang="ko">Xfce 전원 관리자 사용자 인터페이스 스크린샷</caption>
-      <caption xml:lang="kk-Cyrl">Xfce эл. қорегін басқарушысы пайдаланушы интерфейсінің скриншоты</caption>
+      <caption xml:lang="kk-Cyrl">Xfce қуат басқарушысы интерфейсінің скриншоты</caption>
       <caption xml:lang="ka">Xfce-ის ენერგიის მმართველის ინტერფეისის ეკრანის ანაბეჭდი</caption>
       <caption xml:lang="ja">Xfce 電源管理ユーザーインターフェイスのスクリーンショット</caption>
       <caption xml:lang="it">Istantanea dell'interfaccia utente del gestore dell'energia di Xfce</caption>
@@ -330,6 +335,7 @@
       <caption xml:lang="eu">Xfce energia-kudeatzailearen erabiltzaile-interfazearen pantaila-argazkia</caption>
       <caption xml:lang="et">Xfce vooluhalduri kasutajaliidese ekraanitõmmis</caption>
       <caption xml:lang="es">Captura de pantalla de la interfaz de usuario de Xfce Power Manager</caption>
+      <caption xml:lang="eo">Ekrankopio de la fasado de la energiadministrilo de Xfce</caption>
       <caption xml:lang="en-GB">Screenshot of the Xfce Power Manager User Interface</caption>
       <caption xml:lang="en-CA">Screenshot of the Xfce Power Manager User Interface</caption>
       <caption xml:lang="el">Στιγμιότυπο οθόνης του διαχειριστή ρεύματος Xfce</caption>
